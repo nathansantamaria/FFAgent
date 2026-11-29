@@ -1,86 +1,86 @@
 {
- "fetched_at": "2026-11-29T18:59:54+00:00",
+ "fetched_at": "2026-11-29T22:31:25+00:00",
  "week": 12,
  "games": [
   {
-   "name": "NO @ CIN",
-   "status": "In Progress",
-   "date": "2026-11-29",
-   "score": {
-    "CIN": "6",
-    "NO": "0"
-   }
-  },
-  {
-   "name": "NYG @ IND",
-   "status": "In Progress",
-   "date": "2026-11-29",
-   "score": {
-    "IND": "10",
-    "NYG": "20"
-   }
-  },
-  {
-   "name": "NYJ @ MIA",
-   "status": "In Progress",
-   "date": "2026-11-29",
-   "score": {
-    "MIA": "0",
-    "NYJ": "3"
-   }
-  },
-  {
-   "name": "ATL @ MIN",
-   "status": "In Progress",
-   "date": "2026-11-29",
-   "score": {
-    "MIN": "14",
-    "ATL": "7"
-   }
-  },
-  {
-   "name": "TEN @ JAX",
-   "status": "In Progress",
-   "date": "2026-11-29",
-   "score": {
-    "JAX": "14",
-    "TEN": "7"
-   }
-  },
-  {
-   "name": "BAL @ HOU",
-   "status": "In Progress",
-   "date": "2026-11-29",
-   "score": {
-    "HOU": "3",
-    "BAL": "10"
-   }
-  },
-  {
    "name": "NE @ LAC",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-11-29",
    "score": {
-    "LAC": "0",
-    "NE": "0"
+    "LAC": "7",
+    "NE": "21"
    }
   },
   {
    "name": "WSH @ ARI",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-11-29",
    "score": {
-    "ARI": "0",
-    "WSH": "0"
+    "ARI": "7",
+    "WSH": "7"
    }
   },
   {
    "name": "SEA @ SF",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-11-29",
    "score": {
-    "SF": "0",
-    "SEA": "0"
+    "SF": "3",
+    "SEA": "7"
+   }
+  },
+  {
+   "name": "NO @ CIN",
+   "status": "Final",
+   "date": "2026-11-29",
+   "score": {
+    "CIN": "19",
+    "NO": "9"
+   }
+  },
+  {
+   "name": "NYG @ IND",
+   "status": "Final",
+   "date": "2026-11-29",
+   "score": {
+    "IND": "30",
+    "NYG": "34"
+   }
+  },
+  {
+   "name": "NYJ @ MIA",
+   "status": "Final",
+   "date": "2026-11-29",
+   "score": {
+    "MIA": "12",
+    "NYJ": "23"
+   }
+  },
+  {
+   "name": "ATL @ MIN",
+   "status": "Final",
+   "date": "2026-11-29",
+   "score": {
+    "MIN": "28",
+    "ATL": "14"
+   }
+  },
+  {
+   "name": "TEN @ JAX",
+   "status": "Final",
+   "date": "2026-11-29",
+   "score": {
+    "JAX": "37",
+    "TEN": "20"
+   }
+  },
+  {
+   "name": "BAL @ HOU",
+   "status": "Final",
+   "date": "2026-11-29",
+   "score": {
+    "HOU": "26",
+    "BAL": "23"
    }
   },
   {
