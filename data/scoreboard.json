@@ -1,7 +1,97 @@
 {
- "fetched_at": "2026-11-28T18:41:23+00:00",
+ "fetched_at": "2026-11-29T18:59:54+00:00",
  "week": 12,
  "games": [
+  {
+   "name": "NO @ CIN",
+   "status": "In Progress",
+   "date": "2026-11-29",
+   "score": {
+    "CIN": "6",
+    "NO": "0"
+   }
+  },
+  {
+   "name": "NYG @ IND",
+   "status": "In Progress",
+   "date": "2026-11-29",
+   "score": {
+    "IND": "10",
+    "NYG": "20"
+   }
+  },
+  {
+   "name": "NYJ @ MIA",
+   "status": "In Progress",
+   "date": "2026-11-29",
+   "score": {
+    "MIA": "0",
+    "NYJ": "3"
+   }
+  },
+  {
+   "name": "ATL @ MIN",
+   "status": "In Progress",
+   "date": "2026-11-29",
+   "score": {
+    "MIN": "14",
+    "ATL": "7"
+   }
+  },
+  {
+   "name": "TEN @ JAX",
+   "status": "In Progress",
+   "date": "2026-11-29",
+   "score": {
+    "JAX": "14",
+    "TEN": "7"
+   }
+  },
+  {
+   "name": "BAL @ HOU",
+   "status": "In Progress",
+   "date": "2026-11-29",
+   "score": {
+    "HOU": "3",
+    "BAL": "10"
+   }
+  },
+  {
+   "name": "NE @ LAC",
+   "status": "Scheduled",
+   "date": "2026-11-29",
+   "score": {
+    "LAC": "0",
+    "NE": "0"
+   }
+  },
+  {
+   "name": "WSH @ ARI",
+   "status": "Scheduled",
+   "date": "2026-11-29",
+   "score": {
+    "ARI": "0",
+    "WSH": "0"
+   }
+  },
+  {
+   "name": "SEA @ SF",
+   "status": "Scheduled",
+   "date": "2026-11-29",
+   "score": {
+    "SF": "0",
+    "SEA": "0"
+   }
+  },
+  {
+   "name": "LV @ CLE",
+   "status": "Scheduled",
+   "date": "2026-11-30",
+   "score": {
+    "CLE": "0",
+    "LV": "0"
+   }
+  },
   {
    "name": "GB @ LAR",
    "status": "Final",
@@ -45,96 +135,6 @@
    "score": {
     "PIT": "27",
     "DEN": "5"
-   }
-  },
-  {
-   "name": "NO @ CIN",
-   "status": "Scheduled",
-   "date": "2026-11-29",
-   "score": {
-    "CIN": "0",
-    "NO": "0"
-   }
-  },
-  {
-   "name": "NYG @ IND",
-   "status": "Scheduled",
-   "date": "2026-11-29",
-   "score": {
-    "IND": "0",
-    "NYG": "0"
-   }
-  },
-  {
-   "name": "NYJ @ MIA",
-   "status": "Scheduled",
-   "date": "2026-11-29",
-   "score": {
-    "MIA": "0",
-    "NYJ": "0"
-   }
-  },
-  {
-   "name": "ATL @ MIN",
-   "status": "Scheduled",
-   "date": "2026-11-29",
-   "score": {
-    "MIN": "0",
-    "ATL": "0"
-   }
-  },
-  {
-   "name": "TEN @ JAX",
-   "status": "Scheduled",
-   "date": "2026-11-29",
-   "score": {
-    "JAX": "0",
-    "TEN": "0"
-   }
-  },
-  {
-   "name": "BAL @ HOU",
-   "status": "Scheduled",
-   "date": "2026-11-29",
-   "score": {
-    "HOU": "0",
-    "BAL": "0"
-   }
-  },
-  {
-   "name": "NE @ LAC",
-   "status": "Scheduled",
-   "date": "2026-11-29",
-   "score": {
-    "LAC": "0",
-    "NE": "0"
-   }
-  },
-  {
-   "name": "WSH @ ARI",
-   "status": "Scheduled",
-   "date": "2026-11-29",
-   "score": {
-    "ARI": "0",
-    "WSH": "0"
-   }
-  },
-  {
-   "name": "SEA @ SF",
-   "status": "Scheduled",
-   "date": "2026-11-29",
-   "score": {
-    "SF": "0",
-    "SEA": "0"
-   }
-  },
-  {
-   "name": "LV @ CLE",
-   "status": "Scheduled",
-   "date": "2026-11-30",
-   "score": {
-    "CLE": "0",
-    "LV": "0"
    }
   },
   {
