@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-11-30T01:42:59+00:00",
+ "fetched_at": "2026-11-30T23:55:16+00:00",
  "adds": [
   {
+   "name": "Shedeur Sanders",
+   "count": 222928
+  },
+  {
    "name": "Darren Waller",
-   "count": 459099
+   "count": 206847
   },
   {
    "name": "Michael Mayer",
-   "count": 364860
-  },
-  {
-   "name": "Chris Rodriguez Jr.",
-   "count": 324504
-  },
-  {
-   "name": "Deshaun Watson",
-   "count": 217472
-  },
-  {
-   "name": "DJ Uiagalelei",
-   "count": 190179
-  },
-  {
-   "name": "Josh Cameron",
-   "count": 156318
-  },
-  {
-   "name": "Jakobi Meyers",
-   "count": 150246
-  },
-  {
-   "name": "Sam Roush",
-   "count": 146111
-  },
-  {
-   "name": "Jerry Jeudy",
-   "count": 117774
-  },
-  {
-   "name": "Brenton Strange",
-   "count": 109458
-  },
-  {
-   "name": "Brian Thomas Jr.",
-   "count": 99260
+   "count": 199674
   },
   {
    "name": "Malachi Fields",
-   "count": 89015
+   "count": 193070
+  },
+  {
+   "name": "Sam Roush",
+   "count": 188223
   },
   {
    "name": "Joe Milton",
-   "count": 83764
+   "count": 175032
   },
   {
-   "name": "New England Patriots",
-   "count": 75152
+   "name": "Jerry Jeudy",
+   "count": 164115
   },
   {
-   "name": "Mack Hollins",
-   "count": 69690
-  },
-  {
-   "name": "Geno Smith",
-   "count": 68808
-  },
-  {
-   "name": "Andrei Iosivas",
-   "count": 68481
-  },
-  {
-   "name": "Tai Felton",
-   "count": 66330
-  },
-  {
-   "name": "AJ Barner",
-   "count": 62658
+   "name": "Chris Rodriguez Jr.",
+   "count": 80577
   },
   {
    "name": "Jacory Croskey-Merritt",
-   "count": 62208
+   "count": 54153
+  },
+  {
+   "name": "Konata Mumpfield",
+   "count": 53406
+  },
+  {
+   "name": "Justice Hill",
+   "count": 43821
+  },
+  {
+   "name": "Sam Darnold",
+   "count": 41919
   },
   {
    "name": "Cade Otton",
-   "count": 61218
+   "count": 41508
   },
   {
-   "name": "Hunter Henry",
-   "count": 61017
+   "name": "Marvin Harrison Jr.",
+   "count": 39820
   },
   {
-   "name": "Dylan Sampson",
-   "count": 55635
+   "name": "Makai Lemon",
+   "count": 35812
   },
   {
-   "name": "Dohnte Meyers",
-   "count": 54369
+   "name": "San Francisco 49ers",
+   "count": 31713
   },
   {
-   "name": "Fernando Mendoza",
-   "count": 53112
+   "name": "Tyler Allgeier",
+   "count": 31590
+  },
+  {
+   "name": "Justin Tucker",
+   "count": 28908
+  },
+  {
+   "name": "Devin Singletary",
+   "count": 28809
+  },
+  {
+   "name": "Tampa Bay Buccaneers",
+   "count": 26955
+  },
+  {
+   "name": "Josh Cameron",
+   "count": 24880
+  },
+  {
+   "name": "Kenny Gainwell",
+   "count": 24344
+  },
+  {
+   "name": "Rhamondre Stevenson",
+   "count": 22581
+  },
+  {
+   "name": "Samaje Perine",
+   "count": 22556
+  },
+  {
+   "name": "Andrei Iosivas",
+   "count": 22509
   }
  ]
 }

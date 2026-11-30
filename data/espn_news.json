@@ -1,431 +1,410 @@
 {
- "fetched_at": "2026-11-30T01:42:59+00:00",
+ "fetched_at": "2026-11-30T23:55:16+00:00",
  "articles": [
   {
-   "headline": "NFL Week 12: Big takeaways, questions and fantasy spin from Sunday's games",
-   "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 12.",
+   "headline": "Sources: MRI on Jets star rookie OLB David Bailey's knee comes back fine",
+   "summary": "Jets standout rookie edge rusher David Bailey checked out fine after his MRI on his knee, sources said told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
    "published": "2026-11-30",
-   "url": "https://www.espn.com/nfl/story/_/id/50634590/week-12-sunday-games-takeaways-questions-2026",
-   "players": []
-  },
-  {
-   "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
-   "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026",
-   "players": []
-  },
-  {
-   "headline": "Week 12 winners and losers: Taylor, Robinson deliver while Chase, Allen struggle",
-   "summary": "Jahmyr Gibbs, DeVonta Smith and Jonathan Taylor put fantasy teams on their backs in Week 12, while Ja'Marr Chase, Josh Allen and Derrick Henry disappointed.",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50636092/nfl-week-12-fantasy-football-winners-losers-injuries-rankings-more",
-   "players": [
-    "Jahmyr Gibbs",
-    "Josh Allen",
-    "Cam Ward",
-    "Carnell Tate",
-    "Bijan Robinson",
-    "D'Andre Swift",
-    "Blake Corum",
-    "Javonte Williams",
-    "Jonathan Taylor",
-    "Joe Milton",
-    "DeVonta Smith",
-    "Zay Flowers",
-    "Ja'Marr Chase",
-    "Kirk Cousins",
-    "Derrick Henry",
-    "Chase Brown",
-    "Matthew Golden",
-    "Cam Skattebo",
-    "Patrick Mahomes",
-    "Jaylen Warren",
-    "Rhamondre Stevenson",
-    "Omarion Hampton",
-    "Jayden Daniels"
-   ]
-  },
-  {
-   "headline": "Judging overreactions to NFL Week 12: Could the Texans, Pats be playoff-bound?",
-   "summary": "Are the Texans suddenly on course to make the playoffs? Should the Ravens regret firing John Harbaugh? Are the Pats still alive? We're judging overreactions.",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/nfl/story/_/id/50634702/week-12-overreactions-2026-graziano-texans-john-harbaugh",
-   "players": [
-    "Joe Milton",
-    "Anthony Richardson Sr",
-    "Blake Corum",
-    "Marvin Harrison Jr",
-    "Jaylen Warren",
-    "TJ Hockenson"
-   ]
-  },
-  {
-   "headline": "New York Giants jab Indianapolis Colts multiple times to lead NFL trolls",
-   "summary": "NFL teams around the league stayed petty during the holiday week, led by the New York Giants.",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls",
-   "players": []
-  },
-  {
-   "headline": "Tracking Jaguars CB/WR Travis Hunter's 2026 season: Snaps on offense, defense",
-   "summary": "Every week, we will look at how many snaps the two-way corner/receiver plays on offense and defense. Is there a trend in his usage?",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/nfl/story/_/id/50043976/jacksonville-jaguars-travis-hunter-stats-snaps-tracker",
-   "players": [
-    "Travis Hunter"
-   ]
-  },
-  {
-   "headline": "49ers erase 14-point deficit for thrilling win over the Seahawks",
-   "summary": "49ers erase 14-point deficit for thrilling win over the Seahawks",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/video/clip/_/id/50639938/49ers-erase-14-point-deficit-thrilling-win-seahawks",
-   "players": [
-    "George Kittle",
-    "Sam Darnold",
-    "Christian McCaffrey",
-    "Ji'Ayir Brown",
-    "DeForest Buckner",
-    "Cooper Kupp"
-   ]
-  },
-  {
-   "headline": "Mac Jones rallies the 49ers from 14 points down to beat the Seahawks 20-17",
-   "summary": "\u2014 Mac Jones threw two touchdown passes in the second half in his first start of the season, and the San Francisco 49ers rallied from 14 points down at halftime to beat the Seattle Seahawks 20-17 on Sunday.",
-   "published": "2026-11-30",
-   "url": "http://www.espn.com/nfl/recap?gameId=401873091",
-   "players": []
-  },
-  {
-   "headline": "Commanders shake off slow start, force 6 turnovers in 27-17 win over Cardinals",
-   "summary": "\u2014 Jacory Croskey-Merritt ran for two touchdowns, Washington took advantage of six turnovers by Arizona and the Commanders overcame a slow start for a 27-17 win on Sunday over the Cardinals, who lost a franchise-record 12th straight home game.",
-   "published": "2026-11-30",
-   "url": "http://www.espn.com/nfl/recap?gameId=401873092",
-   "players": []
-  },
-  {
-   "headline": "Why fantasy managers should start Chris Olave as their WR1",
-   "summary": "Why fantasy managers should start Chris Olave as their WR1",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/video/clip/_/id/50639780/why-fantasy-managers-start-chris-olave-their-wr1",
-   "players": [
-    "Chris Olave"
-   ]
-  },
-  {
-   "headline": "Why fantasy managers should start C.J. Stroud during fantasy playoffs",
-   "summary": "Why fantasy managers should start C.J. Stroud during fantasy playoffs",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/video/clip/_/id/50639742/why-fantasy-managers-start-cj-stroud-fantasy-playoffs",
-   "players": [
-    "CJ Stroud"
-   ]
-  },
-  {
-   "headline": "NFL Week 12 arrivals: Fernando Mendoza leads arrivals on his primetime debut",
-   "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/nfl/story/_/id/50588078/nfl-week-12-fashionable-arrivals",
-   "players": []
-  },
-  {
-   "headline": "Rhamondre Stevenson scores 4 TDs, Tommy DeVito shines as Patriots pound Chargers 35-10",
-   "summary": "\u2014 Rhamondre Stevenson sure helped take the pressure off New England backup quarterback ",
-   "published": "2026-11-30",
-   "url": "http://www.espn.com/nfl/recap?gameId=401873093",
-   "players": []
-  },
-  {
-   "headline": "New England Patriots vs. Los Angeles Chargers: Game Highlights",
-   "summary": "New England Patriots vs. Los Angeles Chargers: Game Highlights",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/video/clip/_/id/50639710/game-highlights",
-   "players": [
-    "Rhamondre Stevenson",
-    "Tommy DeVito"
-   ]
-  },
-  {
-   "headline": "Anthony Richardson Sr. makes most of starting nod, ignites Colts' offense in loss",
-   "summary": "In his first start of the season, quarterback Anthony Richardson Sr., a former first-round pick, gave the Colts their largest offensive spark in weeks as they tied their season high in points during a 34-30 loss to the New York Giants.",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/nfl/story/_/id/50639599/despite-loss-anthony-richardson-sr-ignites-colts-offense",
-   "players": [
-    "Anthony Richardson Sr"
-   ]
-  },
-  {
-   "headline": "Bailey hurts knee after setting Jets rookie sack record but optimistic on injury",
-   "summary": "The Jets' David Bailey set the franchise record for most sacks in a season by a rookie but later left the game because of a knee injury.",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/nfl/story/_/id/50639481/david-bailey-hurts-knee-setting-jets-rookie-sack-record",
+   "url": "https://www.espn.com/nfl/story/_/id/50648607/mri-jets-olb-david-bailey-knee-comes-back-fine",
    "players": [
     "David Bailey"
    ]
   },
   {
-   "headline": "Fantasy football Week 12 inactives: Who's in and who's out?",
-   "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+   "headline": "Mike McCarthy says he's not worried about losing Steelers' locker room",
+   "summary": "Mike McCarthy said he didn't have any concerns about losing the Steelers' locker room in the wake of Aaron Rodgers' explosive allegations.",
    "published": "2026-11-30",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50595780/fantasy-football-injuries-nfl-week-12-inactive-active",
+   "url": "https://www.espn.com/nfl/story/_/id/50648472/mike-mccarthy-not-worried-losing-steelers-locker-room",
    "players": []
   },
   {
-   "headline": "Vikings' Kirk Cousins: Didn't play well enough vs. Falcons to deserve ovation",
-   "summary": "U.S. Bank Stadium threw a celebration Sunday for Kirk Cousins in his first home game since returning to the Vikings three weeks ago. But the QB was the first to say he didn't play well enough against the Falcons to deserve the ovation from fans.",
+   "headline": "Seahawks decide to stick with QB Darnold next week vs. Cowboys",
+   "summary": "The Seattle Seahawks will start quarterback Sam Darnold in next week's \"Monday Night Football\" game against the Dallas Cowboys.",
    "published": "2026-11-30",
-   "url": "https://www.espn.com/nfl/story/_/id/50639412/vikings-fans-celebrate-kirk-cousins-return-qb-says-got-earn-right-get-applause",
+   "url": "https://www.espn.com/nfl/story/_/id/50648210/seahawks-decide-stick-qb-darnold-mnf-vs-cowboys",
    "players": [
-    "Kirk Cousins"
+    "Sam Darnold"
    ]
   },
   {
-   "headline": "Jaguars lose three more key players in win over Titans",
-   "summary": "Left tackle Walker Little, tight end Brenton Strange and cornerback Jarrian Jones went down Sunday against the Titans, adding to the Jaguars' growing list.",
+   "headline": "Cardinals to start Kedon Slovis at QB if Carson Beck is out",
+   "summary": "Cardinals quarterback Carson Beck is expected to start Sunday after missing the past two games with back spasms. If Beck can't go, Kedon Slovis would start.",
    "published": "2026-11-30",
-   "url": "https://www.espn.com/nfl/story/_/id/50639379/jaguars-lose-three-more-key-players-win-titans",
+   "url": "https://www.espn.com/nfl/story/_/id/50648036/cardinals-start-kedon-slovis-qb-carson-beck-out",
+   "players": [
+    "Carson Beck",
+    "Kedon Slovis"
+   ]
+  },
+  {
+   "headline": "Vikings waive WR Jauan Jennings, claim WR Cody White",
+   "summary": "The Vikings waived Jauan Jennings on Monday, weeks after he expressed his desire remain with Minnesota after the 49ers tried to reacquire him in a trade.",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/nfl/story/_/id/50647954/vikings-waive-wr-jennings-weeks-trade-talks-49ers",
+   "players": [
+    "Jauan Jennings",
+    "Cody White"
+   ]
+  },
+  {
+   "headline": "Ravens GM Eric DeCosta: 'I have a lot of faith' in coach Jesse Minter",
+   "summary": "Amid the Ravens' seven-game losing streak, general manager Eric DeCosta gave a strong vote of confidence in first-year head coach Jesse Minter.",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/nfl/story/_/id/50647850/ravens-gm-gives-coach-minter-vote-confidence-amid-skid",
+   "players": [
+    "Lamar Jackson"
+   ]
+  },
+  {
+   "headline": "Mike LaFleur: If Beck can't go, Slovis will start for Cardinals",
+   "summary": "Mike LaFleur: If Beck can't go, Slovis will start for Cardinals",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/video/clip/_/id/50647798/beck-go-slovis-start-cardinals",
+   "players": [
+    "Kedon Slovis",
+    "Carson Beck"
+   ]
+  },
+  {
+   "headline": "49ers optimistic QB Purdy will return to practice this week",
+   "summary": "49ers quarterback Brock Purdy could return to practice as early as Wednesday this week, Kyle Shanahan said Monday.",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
+   "players": [
+    "Brock Purdy"
+   ]
+  },
+  {
+   "headline": "Bengals' Joe Burrow (ankle) in line to face Browns, coach Zac Taylor says",
+   "summary": "Zac Taylor said there isn't any concern from his end about whether Joe Burrow will be able to play against the Browns in Cleveland this weekend.",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/nfl/story/_/id/50647418/bengals-joe-burrow-ankle-line-face-browns",
+   "players": [
+    "Joe Burrow",
+    "Tee Higgins"
+   ]
+  },
+  {
+   "headline": "Can Shedeur Sanders dissuade Browns from adding another QB this offseason?",
+   "summary": "With Deshaun Watson out for the year, the second-year QB will have a six-game runway to present a convincing body of work to Cleveland's brass.",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/nfl/story/_/id/50646225/cleveland-browns-shedeur-sanders-deshaun-watson-draft",
+   "players": [
+    "Deshaun Watson",
+    "Shedeur Sanders"
+   ]
+  },
+  {
+   "headline": "Daniel Jones signs with Atlanta Falcons",
+   "summary": "Ian Rapoport details Jones move to the Falcons' practice squad ten days after his release from the Colts.",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/video/clip/_/id/50646972/daniel-jones-signs-atlanta-falcons",
+   "players": []
+  },
+  {
+   "headline": "Why Schefter considers Daniel Jones to Falcons an interesting move",
+   "summary": "Why Schefter considers Daniel Jones to Falcons an interesting move",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/video/clip/_/id/50646955/why-schefter-considers-daniel-jones-falcons-interesting-move",
+   "players": [
+    "Daniel Jones"
+   ]
+  },
+  {
+   "headline": "Seahawks' Macdonald not ready to make call on QB but says OC Fleury's job safe",
+   "summary": "Seahawks coach Mike Macdonald says he's not ready to make a decision about whether to stick with QB Sam Darnold but he's sure he's not firing OC Brian Fleury.",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/nfl/story/_/id/50646900/macdonald-not-ready-make-qb-call-says-oc-fleury-safe",
+   "players": [
+    "Sam Darnold",
+    "Drew Lock"
+   ]
+  },
+  {
+   "headline": "Browns QB Deshaun Watson has tibial fracture, ligament damage, team says",
+   "summary": "Browns quarterback Deshaun Watson suffered a fractured left tibial plateau and ligament damage to his knee during Sunday night's loss.",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/nfl/story/_/id/50646751/browns-qb-deshaun-watson-tibial-fracture-ligament-damage",
+   "players": [
+    "Deshaun Watson"
+   ]
+  },
+  {
+   "headline": "Broncos defensive line coach Jamar Cain dies at 46",
+   "summary": "Denver Broncos defensive line coach Jamar Cain has died, the team announced Monday. He was 46 years old.",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/nfl/story/_/id/50646697/broncos-defensive-line-coach-jamar-cain-dies-46",
+   "players": []
+  },
+  {
+   "headline": "Texans 'optimistic' DE Anderson will play vs. Steelers",
+   "summary": "Texans coach DeMeco Ryans is \"optimistic\" that All-Pro defensive end Will Anderson Jr. will be available to play against the Steelers.",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/nfl/story/_/id/50646626/texans-optimistic-de-anderson-plays-vs-steelers",
+   "players": [
+    "Will Anderson Jr"
+   ]
+  },
+  {
+   "headline": "Former Colts QB Daniel Jones signing with Falcons, sources say",
+   "summary": "The Falcons are signing free agent quarterback Daniel Jones, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/nfl/story/_/id/50646527/former-colts-qb-daniel-jones-signing-falcons-sources-say",
+   "players": [
+    "Daniel Jones",
+    "Michael Penix Jr"
+   ]
+  },
+  {
+   "headline": "Commanders rookie WR Antonio Williams to have surgery on meniscus",
+   "summary": "Commanders rookie wide receiver Antonio Williams is expected to have surgery on his meniscus in his right knee in the coming days.",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/nfl/story/_/id/50646261/sources-commanders-wr-williams-surgery-meniscus",
+   "players": [
+    "Antonio Williams",
+    "Brandon Aiyuk"
+   ]
+  },
+  {
+   "headline": "Dolphins 3rd-year WR Malik Washington suffered torn ACL in loss to Jets",
+   "summary": "Dolphins wide receiver Malik Washington tore an ACL in Sunday's 23-12 loss to the Jets, coach Jeff Hafley announced Monday.",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/nfl/story/_/id/50645695/dolphins-third-year-wr-malik-washington-suffered-torn-acl",
+   "players": [
+    "Malik Washington"
+   ]
+  },
+  {
+   "headline": "Why Field Yates thinks Rhamondre Stevenson just does 'well' for fantasy",
+   "summary": "Why Field Yates thinks Rhamondre Stevenson just does 'well' for fantasy ",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/video/clip/_/id/50645457/why-field-yates-thinks-rhamondre-stevenson-just-does-well-fantasy",
+   "players": [
+    "Rhamondre Stevenson"
+   ]
+  },
+  {
+   "headline": "Field Yates: This season has been too rollercoastery for Ja'Marr Chase",
+   "summary": "Field Yates: This season has been too rollercoastery for Ja'Marr Chase",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/video/clip/_/id/50645395/season-too-rollercoastery-jamarr-chase",
+   "players": [
+    "Ja'Marr Chase"
+   ]
+  },
+  {
+   "headline": "Why Stephen A.'s takeaway for Steelers is misery after win vs. Broncos",
+   "summary": "Why Stephen A.'s takeaway for Steelers is misery after win vs. Broncos",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/video/clip/_/id/50645394/why-stephen-takeaway-steelers-misery-win-vs-broncos",
+   "players": []
+  },
+  {
+   "headline": "Has Josh Allen been worth a high fantasy draft pick this season?",
+   "summary": "Has Josh Allen been worth a high fantasy draft pick this season?",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/video/clip/_/id/50645373/has-josh-allen-worth-high-fantasy-draft-pick-season",
+   "players": [
+    "Josh Allen"
+   ]
+  },
+  {
+   "headline": "NFL Week 13 odds for every game: Nine road teams favored",
+   "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals",
+   "players": []
+  },
+  {
+   "headline": "Stephen A. doubts Shedeur Sanders can carry the Browns to the postseason",
+   "summary": "Stephen A. doubts Shedeur Sanders can carry the Browns to the postseason",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/video/clip/_/id/50645313/stephen-doubts-shedeur-sanders-carry-browns-postseason",
+   "players": [
+    "Shedeur Sanders"
+   ]
+  },
+  {
+   "headline": "Why Jahmyr Gibbs has been the best player in fantasy this season",
+   "summary": "Why Jahmyr Gibbs has been the best player in fantasy this season",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/video/clip/_/id/50645311/why-jahmyr-gibbs-best-player-fantasy-season",
+   "players": [
+    "Jahmyr Gibbs"
+   ]
+  },
+  {
+   "headline": "Michael Irvin's Cowboys' loyalty has him seeking help in skit on Stephen A.'s couch",
+   "summary": "Michael Irvin's Cowboys' loyalty has him seeking help in skit on Stephen A.'s couch",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/video/clip/_/id/50645064/michael-irvin-cowboys-loyalty-seeking-help-skit-stephen-couch",
+   "players": []
+  },
+  {
+   "headline": "Early bets for Week 13: Vikings stay in NFC North hunt, Cowboys hang with Seahawks?",
+   "summary": "Which Week 13 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50644668/nfl-week-13-betting-odds-props-early-picks-predictions",
+   "players": []
+  },
+  {
+   "headline": "Stephen A. and Orlovsky get heated during Sam Darnold debate",
+   "summary": "Stephen A. and Orlovsky get heated during Sam Darnold debate",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/video/clip/_/id/50645005/stephen-orlovsky-get-heated-sam-darnold-debate",
+   "players": [
+    "Sam Darnold"
+   ]
+  },
+  {
+   "headline": "Fantasy football buzz: Who got the ball in Week 12?",
+   "summary": "Which players saw more opportunities in Week 12 and which running backs in split backfields can you trust?",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+   "players": [
+    "Travis Etienne Jr",
+    "D'Andre Swift",
+    "Jordyn Tyson",
+    "DeVonta Smith",
+    "Omarion Hampton",
+    "Jonah Coleman",
+    "Samaje Perine",
+    "Stefon Diggs",
+    "Rome Odunze",
+    "Emmett Johnson",
+    "Blake Corum",
+    "Jonathan Taylor",
+    "Konata Mumpfield",
+    "Sam Roush",
+    "Luther Burden III",
+    "Will Shipley",
+    "Makai Lemon",
+    "Rashee Rice",
+    "Jaylen Warren",
+    "DK Metcalf",
+    "Braelon Allen",
+    "Drake London",
+    "Aaron Jones Sr",
+    "Josh Cameron",
+    "David Montgomery",
+    "Woody Marks",
+    "Zach Charbonnet",
+    "Dylan Sampson"
+   ]
+  },
+  {
+   "headline": "Fantasy football free agent pickups: Can Joe Milton repeat Week 12's success?",
+   "summary": "Eric Karabell lists the top available players worth adding for the week ahead.",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50643841/fantasy-football-waivers-free-agent-pickups-nfl-week-13",
+   "players": [
+    "Joe Milton",
+    "Sam Darnold",
+    "Cam Ward",
+    "Anthony Richardson Sr",
+    "Mac Jones",
+    "Fernando Mendoza",
+    "Shedeur Sanders",
+    "Chris Rodriguez Jr",
+    "Justice Hill",
+    "Tyler Allgeier",
+    "Samaje Perine",
+    "Dylan Sampson",
+    "Josh Cameron",
+    "Konata Mumpfield",
+    "Makai Lemon",
+    "Malachi Fields",
+    "Greg Dulcich",
+    "Dalton Schultz"
+   ]
+  },
+  {
+   "headline": "Fantasy football 2026 offensive depth charts",
+   "summary": "Your guide to each NFL team's most valuable offensive players from a fantasy standpoint for the 2026 season.",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/47879613/fantasy-football-2026-offensive-depth-charts",
+   "players": []
+  },
+  {
+   "headline": "Panthers-Buccaneers betting: Give edge to Tampa Bay defense in NFC South tilt?",
+   "summary": "Odds, analysis and recommended plays to help you bet the Panthers-Buccaneers matchup Monday night.",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50453286/nfl-week-12-odds-panthers-buccaneers-betting-preview-props",
+   "players": [
+    "Baker Mayfield",
+    "Darren Waller",
+    "Bucky Irving"
+   ]
+  },
+  {
+   "headline": "Do the Giants have a chance to win the NFC East?",
+   "summary": "Do the Giants have a chance to win the NFC East?",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/video/clip/_/id/50644672/do-giants-chance-win-nfc-east",
+   "players": []
+  },
+  {
+   "headline": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury",
+   "summary": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury ",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/video/clip/_/id/50644465/why-rex-ryan-ruling-browns-deshaun-watson-injury",
+   "players": [
+    "Deshaun Watson",
+    "Shedeur Sanders"
+   ]
+  },
+  {
+   "headline": "11 NFL teams that might need a new QB in 2027: Seahawks? Steelers? Falcons?",
+   "summary": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/nfl/story/_/id/50634773/week-12-quarterback-changes-2027-seahawks-steelers-broncos",
+   "players": [
+    "Sam Darnold"
+   ]
+  },
+  {
+   "headline": "Could the Seahawks really bench Sam Darnold?",
+   "summary": "Could the Seahawks really bench Sam Darnold? ",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/video/clip/_/id/50644391/could-seahawks-really-bench-sam-darnold",
+   "players": [
+    "Sam Darnold",
+    "Jeff Saturday"
+   ]
+  },
+  {
+   "headline": "Jaguars LT Walker Little, CB Jarrian Jones to miss remainder of season",
+   "summary": "Jaguars left tackle Walker Little and cornerback Jarrian Jones will miss the remainder of the season due to knee injuries they suffered in Sunday's win over the Titans.",
+   "published": "2026-11-30",
+   "url": "https://www.espn.com/nfl/story/_/id/50644007/sources-walker-little-feared-season-ending-injury",
    "players": [
     "Walker Little",
-    "Brenton Strange",
     "Jarrian Jones"
    ]
   },
   {
-   "headline": "A sweet reunion: Falcons gift Kirk Cousins his favorite pound cake",
-   "summary": "Cousins' reunion with his former team came with a sweet surprise from the Falcons' equipment staff.",
+   "headline": "How active NFL players continue to redefine all-time sack list",
+   "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
    "published": "2026-11-30",
-   "url": "https://www.espn.com/nfl/story/_/id/50638833/vikings-qb-kirk-cousins-falcons-gift-pound-cake",
+   "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
    "players": [
-    "Amon-Ra St Brown"
+    "Myles Garrett",
+    "TJ Watt",
+    "Aaron Donald",
+    "Von Miller",
+    "Cameron Jordan",
+    "Calais Campbell",
+    "Danielle Hunter",
+    "Khalil Mack"
    ]
   },
   {
-   "headline": "Is it time for fantasy managers to panic about Isaiah Likely?",
-   "summary": "Is it time for fantasy managers to panic about Isaiah Likely?",
+   "headline": "Dak Prescott's red-hot November goes to waste for Cowboys",
+   "summary": "Dallas exits November at 2-3 despite Prescott leading the offense to some lofty scoring.",
    "published": "2026-11-30",
-   "url": "https://www.espn.com/video/clip/_/id/50639151/is-fantasy-managers-panic-isaiah-likely",
+   "url": "https://www.espn.com/nfl/story/_/id/50634829/dallas-cowboys-dak-prescott-thanksgiving-eagles",
    "players": [
-    "Isaiah Likely"
-   ]
-  },
-  {
-   "headline": "Falcons' equipment staff gift Kirk Cousins pound cake",
-   "summary": "Falcons' equipment staff gift Kirk Cousins pound cake",
-   "published": "2026-11-29",
-   "url": "https://www.espn.com/video/clip/_/id/50639103/falcons-equipment-staff-gift-kirk-cousins-pound-cake",
-   "players": [
-    "Kirk Cousins"
-   ]
-  },
-  {
-   "headline": "Is Anthony Richardson an underrated fantasy pickup?",
-   "summary": "Is Anthony Richardson an underrated fantasy pickup?",
-   "published": "2026-11-29",
-   "url": "https://www.espn.com/video/clip/_/id/50639092/is-anthony-richardson-underrated-fantasy-pickup",
-   "players": [
-    "Anthony Richardson Sr"
-   ]
-  },
-  {
-   "headline": "Saints QB Tyler Shough 'sore' but feeling OK after injuring shoulder",
-   "summary": "Saints QB Tyler Shough said he's \"pretty sore\" but generally feels OK after injuring his throwing shoulder early in the third quarter of Sunday's loss.",
-   "published": "2026-11-29",
-   "url": "https://www.espn.com/nfl/story/_/id/50638978/saints-shough-sore-feeling-ok-injuring-shoulder",
-   "players": [
-    "Tyler Shough"
-   ]
-  },
-  {
-   "headline": "Titans' Cam Ward on record 24th loss in 1st two seasons: 'It's a stat'",
-   "summary": "Titans quarterback Cam Ward set an NFL record Sunday with his 24th loss in first two seasons.",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/nfl/story/_/id/50638960/titans-qb-ward-sets-nfl-record-24th-loss-2nd-season",
-   "players": [
-    "Cam Ward"
-   ]
-  },
-  {
-   "headline": "Why fantasy managers can depend on Jonathan Taylor despite Colts' offensive struggles",
-   "summary": "Why fantasy managers can depend on Jonathan Taylor despite Colts' offensive struggles",
-   "published": "2026-11-29",
-   "url": "https://www.espn.com/video/clip/_/id/50638931/why-fantasy-managers-depend-jonathan-taylor-colts-offensive-struggles",
-   "players": [
-    "Jonathan Taylor"
-   ]
-  },
-  {
-   "headline": "Xavier Gipson's up-and-down NFL journey hits high with 2-TD game in Giants' win",
-   "summary": "Xavier Gipson had a 49-yard rushing score in the first half, then had a winning 67-yard punt return for a TD in the fourth quarter vs. Indy.",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/nfl/story/_/id/50638924/xavier-gipson-sparks-giants-two-td-game-vs-colts",
-   "players": [
-    "Xavier Gipson"
-   ]
-  },
-  {
-   "headline": "Why fantasy managers should consider Cam Ward after Week 12",
-   "summary": "Why fantasy managers should consider Cam Ward after Week 12",
-   "published": "2026-11-29",
-   "url": "https://www.espn.com/video/clip/_/id/50638922/why-fantasy-managers-consider-cam-ward-week-12",
-   "players": []
-  },
-  {
-   "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
-   "summary": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver",
-   "players": []
-  },
-  {
-   "headline": "Bengals' Joe Burrow downplays potential ankle injury after win over Saints",
-   "summary": "Quarterback Joe Burrow downplayed a potential ankle injury that he picked up in the closing minutes of the Bengals' 19-9 victory over the Saints.",
-   "published": "2026-11-29",
-   "url": "https://www.espn.com/nfl/story/_/id/50638023/bengals-joe-burrow-downplays-potential-ankle-injury-win",
-   "players": [
-    "Joe Burrow"
-   ]
-  },
-  {
-   "headline": "Xavier Gipson's 67-yard punt return for TD helps Giants rally in 4th quarter to beat Colts 34-30",
-   "summary": "\u2014 Two weeks ago, Xavier Gipson was just searching for a way to get on the football field.",
-   "published": "2026-11-29",
-   "url": "http://www.espn.com/nfl/recap?gameId=401873088",
-   "players": []
-  },
-  {
-   "headline": "Ka'imi Fairbairn drills 57-yard OT winner as the Texans rally from 10 down to beat the Ravens 26-23",
-   "summary": "\u2014 It looked like the Houston Texans were headed for yet another heartbreaking loss on Sunday when Baltimore's Riley Patterson lined up for a 41-yard field goal with the game tied in the final seconds of regulation.",
-   "published": "2026-11-29",
-   "url": "http://www.espn.com/nfl/recap?gameId=401873085",
-   "players": []
-  },
-  {
-   "headline": "Fantasy buzz: Leading scorers for Week 12 through Sunday's 4 p.m. ET games",
-   "summary": "Here's a look at the top 10 fantasy scorers from Week 12, with Rhamondre Stevenson one of three to reach 40 points.",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-   "players": [
-    "Khalil Shakir",
-    "Caleb Douglas",
-    "Travis Etienne Jr",
-    "D'Andre Swift",
-    "Jordyn Tyson",
-    "Tony Pollard",
-    "Chimere Dike",
-    "Ted Hurst III",
-    "Josh Downs",
-    "Saquon Barkley",
-    "DeVonta Smith",
-    "Zay Flowers",
-    "Breece Hall",
-    "Ladd McConkey",
-    "Omarion Hampton",
-    "Jonah Coleman",
-    "Ashton Jeanty",
-    "Cam Skattebo",
-    "Bhayshul Tuten",
-    "Mike Evans",
-    "Antonio Williams",
-    "Jacory Croskey-Merritt",
-    "Jayden Daniels",
-    "Ja'Marr Chase",
-    "Tee Higgins",
-    "Joe Burrow",
-    "Samaje Perine",
-    "Chase Brown",
-    "Mike Gesicki",
-    "Chig Okonkwo",
-    "Stefon Diggs",
-    "Aaron Rodgers",
-    "Rome Odunze",
-    "Justin Herbert",
-    "Denzel Boston",
-    "Mason Rudolph",
-    "Joe Milton",
-    "Jahmyr Gibbs",
-    "Javonte Williams",
-    "Josh Allen",
-    "Emmett Johnson",
-    "Blake Corum",
-    "Jonathan Taylor",
-    "Bijan Robinson",
     "Dak Prescott"
-   ]
-  },
-  {
-   "headline": "New York Jets vs. Miami Dolphins: Game Highlights",
-   "summary": "New York Jets vs. Miami Dolphins: Game Highlights",
-   "published": "2026-11-29",
-   "url": "https://www.espn.com/video/clip/_/id/50637586/game-highlights",
-   "players": [
-    "Greg Dulcich",
-    "David Bailey",
-    "Andrew Beck",
-    "Willie Gay Jr",
-    "Adonai Mitchell"
-   ]
-  },
-  {
-   "headline": "Jets get first win at Miami since 2014, top reeling Dolphins 23-12",
-   "summary": "\u2014 For the first time as coach of the New York Jets, Aaron Glenn walked off the field a winner against an AFC East opponent.",
-   "published": "2026-11-29",
-   "url": "http://www.espn.com/nfl/recap?gameId=401873089",
-   "players": []
-  },
-  {
-   "headline": "New York Giants vs. Indianapolis Colts: Game Highlights",
-   "summary": "New York Giants vs. Indianapolis Colts: Game Highlights",
-   "published": "2026-11-29",
-   "url": "https://www.espn.com/video/clip/_/id/50637468/game-highlights",
-   "players": [
-    "Malachi Fields",
-    "Anthony Richardson Sr",
-    "Jonathan Taylor",
-    "Xavier Gipson"
-   ]
-  },
-  {
-   "headline": "Baltimore Ravens vs. Houston Texans: Game Highlights",
-   "summary": "Baltimore Ravens vs. Houston Texans: Game Highlights",
-   "published": "2026-11-29",
-   "url": "https://www.espn.com/video/clip/_/id/50637430/game-highlights",
-   "players": [
-    "Ka'imi Fairbairn",
-    "Jacoby Brissett",
-    "CJ Stroud",
-    "Justice Hill",
-    "Nico Collins"
-   ]
-  },
-  {
-   "headline": "Vikings rattle Penix with 3 late turnovers in 28-14 victory vs. Falcons as Cousins beats former team",
-   "summary": "\u2014 Kirk Cousins had another bundle of emotions to process in his first home game with the Minnesota Vikings since ",
-   "published": "2026-11-29",
-   "url": "http://www.espn.com/nfl/recap?gameId=401873084",
-   "players": []
-  },
-  {
-   "headline": "New Orleans Saints vs. Cincinnati Bengals: Full Highlights",
-   "summary": "New Orleans Saints vs. Cincinnati Bengals: Full Highlights",
-   "published": "2026-11-29",
-   "url": "https://www.espn.com/video/clip/_/id/50637268/full-highlights",
-   "players": [
-    "Colbie Young",
-    "Devaughn Vele",
-    "Bryan Cook",
-    "Joe Burrow"
-   ]
-  },
-  {
-   "headline": "Tennessee Titans vs. Jacksonville Jaguars: Game Highlights",
-   "summary": "Tennessee Titans vs. Jacksonville Jaguars: Game Highlights",
-   "published": "2026-11-29",
-   "url": "https://www.espn.com/video/clip/_/id/50637241/game-highlights",
-   "players": [
-    "Chris Rodriguez Jr",
-    "Elic Ayomanor",
-    "Trevor Lawrence"
    ]
   }
  ]
