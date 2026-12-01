@@ -1,10 +1,142 @@
 {
- "fetched_at": "2026-11-30T23:55:16+00:00",
+ "fetched_at": "2026-12-01T11:27:55+00:00",
  "articles": [
   {
+   "headline": "NFL Power Rankings: Stacking all 32 teams for Week 13, plus early draft nuggets",
+   "summary": "How does every NFL team stack up heading into Week 13? We made our 1-32 list and went through early draft strategy for each team.",
+   "published": "2026-12-01",
+   "url": "https://www.espn.com/nfl/story/_/id/50645384/nfl-power-rankings-week-13-draft-position-needs-quarterbacks",
+   "players": []
+  },
+  {
+   "headline": "How the 49ers' pass rush founds its rhythm for nine sacks against the Seahawks",
+   "summary": "The 49ers' pass rush has been \"knocking on the door\" for a big game this season. It finally broke out with nine sacks against the Seahawks in Week 12.",
+   "published": "2026-12-01",
+   "url": "https://www.espn.com/nfl/story/_/id/50647159/san-francisco-49ers-defensive-line-improvements-bosa-buckner",
+   "players": [
+    "Nick Bosa",
+    "DeForest Buckner"
+   ]
+  },
+  {
+   "headline": "The opposite of clutch: Ravens' blown double-digit leads reach historic levels",
+   "summary": "Ravens' Derrick Henry is 'all out of answers' after Baltimore's record-tying 5th blown double-digit lead.",
+   "published": "2026-12-01",
+   "url": "https://www.espn.com/nfl/story/_/id/50645975/ravens-blown-double-digit-leads-reach-historic-levels",
+   "players": [
+    "Derrick Henry"
+   ]
+  },
+  {
+   "headline": "What's missing from Packers' formula for sustained winning?",
+   "summary": "A one-dimensional offense has left Green Bay in a precarious situation as they attempt to reach the playoffs.",
+   "published": "2026-12-01",
+   "url": "https://www.espn.com/nfl/story/_/id/50645836/green-bay-packers-jordan-love-one-dimensional-offense",
+   "players": [
+    "Jordan Love",
+    "Tucker Kraft"
+   ]
+  },
+  {
+   "headline": "Chuba Hubbard continues career year as Panthers beat Bucs, extend division lead",
+   "summary": "Chuba Hubbard, who has been the face of a midseason turnaround for the Panthers, rushed for a career-high 198 yards and three touchdowns Monday night against the Bucs as Carolina upped its lead in the division race.",
+   "published": "2026-12-01",
+   "url": "https://www.espn.com/nfl/story/_/id/50651265/chuba-hubbard-runs-away-bucs-panthers-increase-nfc-south-lead",
+   "players": [
+    "Chuba Hubbard"
+   ]
+  },
+  {
+   "headline": "Buccaneers lose again, but Mayfield's struggles 'not injury-related at all'",
+   "summary": "Tampa Bay quarterback Baker Mayfield had another uneven performance in the Buccaneers' 38-20 loss to the Carolina Panthers on Monday, but the veteran was adamant that missing throws had nothing to do with the right thumb dislocation he suffered in Week 3.",
+   "published": "2026-12-01",
+   "url": "https://www.espn.com/nfl/story/_/id/50650999/mayfield-refuses-blame-injuries-buccaneers-loss",
+   "players": [
+    "Baker Mayfield"
+   ]
+  },
+  {
+   "headline": "Panthers poke fun at Buccaneers multiple times after MNF to lead NFL trolls",
+   "summary": "NFL teams around the league stayed petty during the holiday week, led by the Carolina Panthers.",
+   "published": "2026-12-01",
+   "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls",
+   "players": []
+  },
+  {
+   "headline": "Panthers, Chuba Hubbard run over Bucs in NFC South showdown",
+   "summary": "The 27-year-old running back helped guide Carolina's first win in Tampa since Oct. 29, 2017, and he did it in style.",
+   "published": "2026-12-01",
+   "url": "https://www.espn.com/nfl/story/_/id/50649382/carolina-panthers-tampa-bay-buccaneers-mnf-week-12",
+   "players": [
+    "Chuba Hubbard",
+    "Bucky Irving",
+    "Jalen Coker"
+   ]
+  },
+  {
+   "headline": "Bryce Young brags on Chuba Hubbard after wild performance on MNF",
+   "summary": "Bryce Young brags on Chuba Hubbard after wild performance on MNF",
+   "published": "2026-12-01",
+   "url": "https://www.espn.com/video/clip/_/id/50650455/bryce-young-brags-chuba-hubbard-wild-performance-mnf",
+   "players": [
+    "Bryce Young",
+    "Chuba Hubbard"
+   ]
+  },
+  {
+   "headline": "Chuba Hubbard runs for 198 yards and 3 touchdowns, leading the Panthers to a 38-20 rout of the Bucs",
+   "summary": "\u2014 Chuba Hubbard, Bryce Young and Jalen Coker had their way against a top defense to give the Carolina Panthers a stranglehold in the NFC South.",
+   "published": "2026-12-01",
+   "url": "http://www.espn.com/nfl/recap?gameId=401873094",
+   "players": []
+  },
+  {
+   "headline": "Chuba Hubbard rushes for three scores as Panthers take down Bucs",
+   "summary": "Chuba Hubbard rushes for three scores as Panthers take down Bucs ",
+   "published": "2026-12-01",
+   "url": "https://www.espn.com/video/clip/_/id/50650380/chuba-hubbard-rushes-three-scores-panthers-take-bucs",
+   "players": [
+    "Bucky Irving",
+    "Chuba Hubbard",
+    "Bryce Young"
+   ]
+  },
+  {
+   "headline": "Former Ravens Pro Bowl DT Haloti Ngata dies at 42",
+   "summary": "Haloti Ngata, one of the most dominant defensive tackles of his era, has died, according to his agent.",
+   "published": "2026-12-01",
+   "url": "https://www.espn.com/nfl/story/_/id/50649571/former-baltimore-ravens-pro-bowl-haloti-ngata-dies-42",
+   "players": [
+    "Haloti Ngata"
+   ]
+  },
+  {
+   "headline": "Jaxon Smith-Njigba's pace to break NFL receiving record: First WR to 2,000 yards?",
+   "summary": "JSN has 1,345 receiving yards through 11 games. We are tracking how close he comes to breaking Calvin Johnson's record of 1,964 yards.",
+   "published": "2026-12-01",
+   "url": "https://www.espn.com/nfl/story/_/id/50646627/receiving-record-jaxon-smith-njigba-calvin-johnson",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ]
+  },
+  {
+   "headline": "NFL Week 12 arrivals: Bryce Young leads arrivals ahead of 'MNF'",
+   "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+   "published": "2026-12-01",
+   "url": "https://www.espn.com/nfl/story/_/id/50588078/nfl-week-12-fashionable-arrivals",
+   "players": []
+  },
+  {
+   "headline": "Mike McCarthy has no concern that he has 'lost the locker room'",
+   "summary": "Mike McCarthy has no concern that he has 'lost the locker room'",
+   "published": "2026-12-01",
+   "url": "https://www.espn.com/video/clip/_/id/50648936/mike-mccarthy-no-concern-lost-locker-room",
+   "players": []
+  },
+  {
    "headline": "Sources: MRI on Jets star rookie OLB David Bailey's knee comes back fine",
-   "summary": "Jets standout rookie edge rusher David Bailey checked out fine after his MRI on his knee, sources said told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
-   "published": "2026-11-30",
+   "summary": "Jets standout rookie edge rusher David Bailey checked out fine after his MRI on his knee, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+   "published": "2026-12-01",
    "url": "https://www.espn.com/nfl/story/_/id/50648607/mri-jets-olb-david-bailey-knee-comes-back-fine",
    "players": [
     "David Bailey"
@@ -13,14 +145,14 @@
   {
    "headline": "Mike McCarthy says he's not worried about losing Steelers' locker room",
    "summary": "Mike McCarthy said he didn't have any concerns about losing the Steelers' locker room in the wake of Aaron Rodgers' explosive allegations.",
-   "published": "2026-11-30",
+   "published": "2026-12-01",
    "url": "https://www.espn.com/nfl/story/_/id/50648472/mike-mccarthy-not-worried-losing-steelers-locker-room",
    "players": []
   },
   {
    "headline": "Seahawks decide to stick with QB Darnold next week vs. Cowboys",
    "summary": "The Seattle Seahawks will start quarterback Sam Darnold in next week's \"Monday Night Football\" game against the Dallas Cowboys.",
-   "published": "2026-11-30",
+   "published": "2026-12-01",
    "url": "https://www.espn.com/nfl/story/_/id/50648210/seahawks-decide-stick-qb-darnold-mnf-vs-cowboys",
    "players": [
     "Sam Darnold"
@@ -29,7 +161,7 @@
   {
    "headline": "Cardinals to start Kedon Slovis at QB if Carson Beck is out",
    "summary": "Cardinals quarterback Carson Beck is expected to start Sunday after missing the past two games with back spasms. If Beck can't go, Kedon Slovis would start.",
-   "published": "2026-11-30",
+   "published": "2026-12-01",
    "url": "https://www.espn.com/nfl/story/_/id/50648036/cardinals-start-kedon-slovis-qb-carson-beck-out",
    "players": [
     "Carson Beck",
@@ -92,6 +224,15 @@
    "players": [
     "Deshaun Watson",
     "Shedeur Sanders"
+   ]
+  },
+  {
+   "headline": "'My Wish': Thatcher Severin joins the Bucs for a day with Baker Mayfield",
+   "summary": "'My Wish': Thatcher Severin joins the Bucs for a day with Baker Mayfield",
+   "published": "2026-12-01",
+   "url": "https://www.espn.com/video/clip/_/id/50647120/thatcher-severin-joins-bucs-day-baker-mayfield",
+   "players": [
+    "Baker Mayfield"
    ]
   },
   {
@@ -214,198 +355,6 @@
    "published": "2026-11-30",
    "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals",
    "players": []
-  },
-  {
-   "headline": "Stephen A. doubts Shedeur Sanders can carry the Browns to the postseason",
-   "summary": "Stephen A. doubts Shedeur Sanders can carry the Browns to the postseason",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/video/clip/_/id/50645313/stephen-doubts-shedeur-sanders-carry-browns-postseason",
-   "players": [
-    "Shedeur Sanders"
-   ]
-  },
-  {
-   "headline": "Why Jahmyr Gibbs has been the best player in fantasy this season",
-   "summary": "Why Jahmyr Gibbs has been the best player in fantasy this season",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/video/clip/_/id/50645311/why-jahmyr-gibbs-best-player-fantasy-season",
-   "players": [
-    "Jahmyr Gibbs"
-   ]
-  },
-  {
-   "headline": "Michael Irvin's Cowboys' loyalty has him seeking help in skit on Stephen A.'s couch",
-   "summary": "Michael Irvin's Cowboys' loyalty has him seeking help in skit on Stephen A.'s couch",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/video/clip/_/id/50645064/michael-irvin-cowboys-loyalty-seeking-help-skit-stephen-couch",
-   "players": []
-  },
-  {
-   "headline": "Early bets for Week 13: Vikings stay in NFC North hunt, Cowboys hang with Seahawks?",
-   "summary": "Which Week 13 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/espn/betting/story/_/id/50644668/nfl-week-13-betting-odds-props-early-picks-predictions",
-   "players": []
-  },
-  {
-   "headline": "Stephen A. and Orlovsky get heated during Sam Darnold debate",
-   "summary": "Stephen A. and Orlovsky get heated during Sam Darnold debate",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/video/clip/_/id/50645005/stephen-orlovsky-get-heated-sam-darnold-debate",
-   "players": [
-    "Sam Darnold"
-   ]
-  },
-  {
-   "headline": "Fantasy football buzz: Who got the ball in Week 12?",
-   "summary": "Which players saw more opportunities in Week 12 and which running backs in split backfields can you trust?",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-   "players": [
-    "Travis Etienne Jr",
-    "D'Andre Swift",
-    "Jordyn Tyson",
-    "DeVonta Smith",
-    "Omarion Hampton",
-    "Jonah Coleman",
-    "Samaje Perine",
-    "Stefon Diggs",
-    "Rome Odunze",
-    "Emmett Johnson",
-    "Blake Corum",
-    "Jonathan Taylor",
-    "Konata Mumpfield",
-    "Sam Roush",
-    "Luther Burden III",
-    "Will Shipley",
-    "Makai Lemon",
-    "Rashee Rice",
-    "Jaylen Warren",
-    "DK Metcalf",
-    "Braelon Allen",
-    "Drake London",
-    "Aaron Jones Sr",
-    "Josh Cameron",
-    "David Montgomery",
-    "Woody Marks",
-    "Zach Charbonnet",
-    "Dylan Sampson"
-   ]
-  },
-  {
-   "headline": "Fantasy football free agent pickups: Can Joe Milton repeat Week 12's success?",
-   "summary": "Eric Karabell lists the top available players worth adding for the week ahead.",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50643841/fantasy-football-waivers-free-agent-pickups-nfl-week-13",
-   "players": [
-    "Joe Milton",
-    "Sam Darnold",
-    "Cam Ward",
-    "Anthony Richardson Sr",
-    "Mac Jones",
-    "Fernando Mendoza",
-    "Shedeur Sanders",
-    "Chris Rodriguez Jr",
-    "Justice Hill",
-    "Tyler Allgeier",
-    "Samaje Perine",
-    "Dylan Sampson",
-    "Josh Cameron",
-    "Konata Mumpfield",
-    "Makai Lemon",
-    "Malachi Fields",
-    "Greg Dulcich",
-    "Dalton Schultz"
-   ]
-  },
-  {
-   "headline": "Fantasy football 2026 offensive depth charts",
-   "summary": "Your guide to each NFL team's most valuable offensive players from a fantasy standpoint for the 2026 season.",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/fantasy/football/story/_/id/47879613/fantasy-football-2026-offensive-depth-charts",
-   "players": []
-  },
-  {
-   "headline": "Panthers-Buccaneers betting: Give edge to Tampa Bay defense in NFC South tilt?",
-   "summary": "Odds, analysis and recommended plays to help you bet the Panthers-Buccaneers matchup Monday night.",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/espn/betting/story/_/id/50453286/nfl-week-12-odds-panthers-buccaneers-betting-preview-props",
-   "players": [
-    "Baker Mayfield",
-    "Darren Waller",
-    "Bucky Irving"
-   ]
-  },
-  {
-   "headline": "Do the Giants have a chance to win the NFC East?",
-   "summary": "Do the Giants have a chance to win the NFC East?",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/video/clip/_/id/50644672/do-giants-chance-win-nfc-east",
-   "players": []
-  },
-  {
-   "headline": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury",
-   "summary": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury ",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/video/clip/_/id/50644465/why-rex-ryan-ruling-browns-deshaun-watson-injury",
-   "players": [
-    "Deshaun Watson",
-    "Shedeur Sanders"
-   ]
-  },
-  {
-   "headline": "11 NFL teams that might need a new QB in 2027: Seahawks? Steelers? Falcons?",
-   "summary": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/nfl/story/_/id/50634773/week-12-quarterback-changes-2027-seahawks-steelers-broncos",
-   "players": [
-    "Sam Darnold"
-   ]
-  },
-  {
-   "headline": "Could the Seahawks really bench Sam Darnold?",
-   "summary": "Could the Seahawks really bench Sam Darnold? ",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/video/clip/_/id/50644391/could-seahawks-really-bench-sam-darnold",
-   "players": [
-    "Sam Darnold",
-    "Jeff Saturday"
-   ]
-  },
-  {
-   "headline": "Jaguars LT Walker Little, CB Jarrian Jones to miss remainder of season",
-   "summary": "Jaguars left tackle Walker Little and cornerback Jarrian Jones will miss the remainder of the season due to knee injuries they suffered in Sunday's win over the Titans.",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/nfl/story/_/id/50644007/sources-walker-little-feared-season-ending-injury",
-   "players": [
-    "Walker Little",
-    "Jarrian Jones"
-   ]
-  },
-  {
-   "headline": "How active NFL players continue to redefine all-time sack list",
-   "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
-   "players": [
-    "Myles Garrett",
-    "TJ Watt",
-    "Aaron Donald",
-    "Von Miller",
-    "Cameron Jordan",
-    "Calais Campbell",
-    "Danielle Hunter",
-    "Khalil Mack"
-   ]
-  },
-  {
-   "headline": "Dak Prescott's red-hot November goes to waste for Cowboys",
-   "summary": "Dallas exits November at 2-3 despite Prescott leading the offense to some lofty scoring.",
-   "published": "2026-11-30",
-   "url": "https://www.espn.com/nfl/story/_/id/50634829/dallas-cowboys-dak-prescott-thanksgiving-eagles",
-   "players": [
-    "Dak Prescott"
-   ]
   }
  ]
 }

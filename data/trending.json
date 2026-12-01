@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-11-30T23:55:16+00:00",
+ "fetched_at": "2026-12-01T11:27:55+00:00",
  "adds": [
   {
+   "name": "Sam Roush",
+   "count": 558789
+  },
+  {
    "name": "Shedeur Sanders",
-   "count": 222928
-  },
-  {
-   "name": "Darren Waller",
-   "count": 206847
-  },
-  {
-   "name": "Michael Mayer",
-   "count": 199674
+   "count": 369032
   },
   {
    "name": "Malachi Fields",
-   "count": 193070
-  },
-  {
-   "name": "Sam Roush",
-   "count": 188223
+   "count": 339555
   },
   {
    "name": "Joe Milton",
-   "count": 175032
+   "count": 251012
   },
   {
    "name": "Jerry Jeudy",
-   "count": 164115
-  },
-  {
-   "name": "Chris Rodriguez Jr.",
-   "count": 80577
-  },
-  {
-   "name": "Jacory Croskey-Merritt",
-   "count": 54153
+   "count": 146295
   },
   {
    "name": "Konata Mumpfield",
-   "count": 53406
+   "count": 113958
   },
   {
-   "name": "Justice Hill",
-   "count": 43821
+   "name": "Michael Mayer",
+   "count": 93861
+  },
+  {
+   "name": "Chris Rodriguez Jr.",
+   "count": 92133
   },
   {
    "name": "Sam Darnold",
-   "count": 41919
+   "count": 88074
   },
   {
-   "name": "Cade Otton",
-   "count": 41508
+   "name": "Jacory Croskey-Merritt",
+   "count": 79605
   },
   {
-   "name": "Marvin Harrison Jr.",
-   "count": 39820
+   "name": "Brandon McManus",
+   "count": 79464
   },
   {
    "name": "Makai Lemon",
-   "count": 35812
+   "count": 73100
   },
   {
    "name": "San Francisco 49ers",
-   "count": 31713
+   "count": 68529
+  },
+  {
+   "name": "Justice Hill",
+   "count": 67842
   },
   {
    "name": "Tyler Allgeier",
-   "count": 31590
+   "count": 61220
   },
   {
-   "name": "Justin Tucker",
-   "count": 28908
-  },
-  {
-   "name": "Devin Singletary",
-   "count": 28809
+   "name": "Marvin Harrison Jr.",
+   "count": 61188
   },
   {
    "name": "Tampa Bay Buccaneers",
-   "count": 26955
+   "count": 60925
   },
   {
-   "name": "Josh Cameron",
-   "count": 24880
+   "name": "Kyle Pitts Sr.",
+   "count": 53158
   },
   {
-   "name": "Kenny Gainwell",
-   "count": 24344
+   "name": "AJ Barner",
+   "count": 52956
   },
   {
-   "name": "Rhamondre Stevenson",
-   "count": 22581
+   "name": "Drew Stevens",
+   "count": 50882
   },
   {
-   "name": "Samaje Perine",
-   "count": 22556
+   "name": "Darren Waller",
+   "count": 46953
   },
   {
-   "name": "Andrei Iosivas",
-   "count": 22509
+   "name": "Devin Singletary",
+   "count": 46692
+  },
+  {
+   "name": "Devaughn Vele",
+   "count": 45500
+  },
+  {
+   "name": "Treylon Burks",
+   "count": 44205
+  },
+  {
+   "name": "Cooper Kupp",
+   "count": 42156
   }
  ]
 }
