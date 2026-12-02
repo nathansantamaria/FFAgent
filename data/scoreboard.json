@@ -1,149 +1,131 @@
 {
- "fetched_at": "2026-12-01T11:27:55+00:00",
- "week": 12,
+ "fetched_at": "2026-12-02T08:29:48+00:00",
+ "week": 13,
  "games": [
   {
-   "name": "GB @ LAR",
-   "status": "Final",
-   "date": "2026-11-26",
+   "name": "KC @ LAR",
+   "status": "Scheduled",
+   "date": "2026-12-04",
    "score": {
-    "LAR": "26",
-    "GB": "13"
+    "LAR": "0",
+    "KC": "0"
    }
   },
   {
-   "name": "CHI @ DET",
-   "status": "Final",
-   "date": "2026-11-26",
+   "name": "DET @ ATL",
+   "status": "Scheduled",
+   "date": "2026-12-06",
    "score": {
-    "DET": "35",
-    "CHI": "39"
+    "ATL": "0",
+    "DET": "0"
    }
   },
   {
-   "name": "PHI @ DAL",
-   "status": "Final",
-   "date": "2026-11-26",
+   "name": "JAX @ CHI",
+   "status": "Scheduled",
+   "date": "2026-12-06",
    "score": {
-    "DAL": "38",
-    "PHI": "39"
+    "CHI": "0",
+    "JAX": "0"
    }
   },
   {
-   "name": "KC @ BUF",
-   "status": "Final",
-   "date": "2026-11-27",
+   "name": "CIN @ CLE",
+   "status": "Scheduled",
+   "date": "2026-12-06",
    "score": {
-    "BUF": "13",
-    "KC": "10"
+    "CLE": "0",
+    "CIN": "0"
    }
   },
   {
-   "name": "DEN @ PIT",
-   "status": "Final",
-   "date": "2026-11-27",
+   "name": "WSH @ TEN",
+   "status": "Scheduled",
+   "date": "2026-12-06",
    "score": {
-    "PIT": "27",
-    "DEN": "5"
+    "TEN": "0",
+    "WSH": "0"
    }
   },
   {
-   "name": "NO @ CIN",
-   "status": "Final",
-   "date": "2026-11-29",
+   "name": "GB @ NO",
+   "status": "Scheduled",
+   "date": "2026-12-06",
    "score": {
-    "CIN": "19",
-    "NO": "9"
+    "NO": "0",
+    "GB": "0"
    }
   },
   {
-   "name": "NYG @ IND",
-   "status": "Final",
-   "date": "2026-11-29",
+   "name": "SF @ NYG",
+   "status": "Scheduled",
+   "date": "2026-12-06",
    "score": {
-    "IND": "30",
-    "NYG": "34"
+    "NYG": "0",
+    "SF": "0"
    }
   },
   {
-   "name": "NYJ @ MIA",
-   "status": "Final",
-   "date": "2026-11-29",
+   "name": "LAC @ TB",
+   "status": "Scheduled",
+   "date": "2026-12-06",
    "score": {
-    "MIA": "12",
-    "NYJ": "23"
+    "TB": "0",
+    "LAC": "0"
    }
   },
   {
-   "name": "ATL @ MIN",
-   "status": "Final",
-   "date": "2026-11-29",
+   "name": "MIA @ DEN",
+   "status": "Scheduled",
+   "date": "2026-12-06",
    "score": {
-    "MIN": "28",
-    "ATL": "14"
+    "DEN": "0",
+    "MIA": "0"
    }
   },
   {
-   "name": "TEN @ JAX",
-   "status": "Final",
-   "date": "2026-11-29",
+   "name": "PHI @ ARI",
+   "status": "Scheduled",
+   "date": "2026-12-06",
    "score": {
-    "JAX": "37",
-    "TEN": "20"
+    "ARI": "0",
+    "PHI": "0"
    }
   },
   {
-   "name": "BAL @ HOU",
-   "status": "Final",
-   "date": "2026-11-29",
+   "name": "CAR @ MIN",
+   "status": "Scheduled",
+   "date": "2026-12-06",
    "score": {
-    "HOU": "26",
-    "BAL": "23"
+    "MIN": "0",
+    "CAR": "0"
    }
   },
   {
-   "name": "NE @ LAC",
-   "status": "Final",
-   "date": "2026-11-29",
+   "name": "BUF @ NE",
+   "status": "Scheduled",
+   "date": "2026-12-06",
    "score": {
-    "LAC": "10",
-    "NE": "35"
+    "NE": "0",
+    "BUF": "0"
    }
   },
   {
-   "name": "WSH @ ARI",
-   "status": "Final",
-   "date": "2026-11-29",
+   "name": "HOU @ PIT",
+   "status": "Scheduled",
+   "date": "2026-12-07",
    "score": {
-    "ARI": "17",
-    "WSH": "27"
+    "PIT": "0",
+    "HOU": "0"
    }
   },
   {
-   "name": "SEA @ SF",
-   "status": "Final",
-   "date": "2026-11-29",
+   "name": "DAL @ SEA",
+   "status": "Scheduled",
+   "date": "2026-12-08",
    "score": {
-    "SF": "20",
-    "SEA": "17"
-   }
-  },
-  {
-   "name": "LV @ CLE",
-   "status": "Final",
-   "date": "2026-11-30",
-   "score": {
-    "CLE": "13",
-    "LV": "16"
-   }
-  },
-  {
-   "name": "CAR @ TB",
-   "status": "Final",
-   "date": "2026-12-01",
-   "score": {
-    "TB": "20",
-    "CAR": "38"
+    "SEA": "0",
+    "DAL": "0"
    }
   }
  ]

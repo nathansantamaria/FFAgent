@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-12-01T11:27:55+00:00",
+ "fetched_at": "2026-12-02T08:29:48+00:00",
  "adds": [
   {
    "name": "Sam Roush",
-   "count": 558789
-  },
-  {
-   "name": "Shedeur Sanders",
-   "count": 369032
+   "count": 2447088
   },
   {
    "name": "Malachi Fields",
-   "count": 339555
+   "count": 1108320
+  },
+  {
+   "name": "Spencer Rattler",
+   "count": 1079248
+  },
+  {
+   "name": "Shedeur Sanders",
+   "count": 831344
   },
   {
    "name": "Joe Milton",
-   "count": 251012
-  },
-  {
-   "name": "Jerry Jeudy",
-   "count": 146295
+   "count": 736388
   },
   {
    "name": "Konata Mumpfield",
-   "count": 113958
+   "count": 455004
   },
   {
-   "name": "Michael Mayer",
-   "count": 93861
+   "name": "Jerry Jeudy",
+   "count": 433575
   },
   {
-   "name": "Chris Rodriguez Jr.",
-   "count": 92133
-  },
-  {
-   "name": "Sam Darnold",
-   "count": 88074
-  },
-  {
-   "name": "Jacory Croskey-Merritt",
-   "count": 79605
+   "name": "Chimere Dike",
+   "count": 408780
   },
   {
    "name": "Brandon McManus",
-   "count": 79464
+   "count": 406824
   },
   {
-   "name": "Makai Lemon",
-   "count": 73100
-  },
-  {
-   "name": "San Francisco 49ers",
-   "count": 68529
-  },
-  {
-   "name": "Justice Hill",
-   "count": 67842
-  },
-  {
-   "name": "Tyler Allgeier",
-   "count": 61220
-  },
-  {
-   "name": "Marvin Harrison Jr.",
-   "count": 61188
-  },
-  {
-   "name": "Tampa Bay Buccaneers",
-   "count": 60925
-  },
-  {
-   "name": "Kyle Pitts Sr.",
-   "count": 53158
+   "name": "Sam Darnold",
+   "count": 402816
   },
   {
    "name": "AJ Barner",
-   "count": 52956
+   "count": 336324
   },
   {
-   "name": "Drew Stevens",
-   "count": 50882
+   "name": "Tampa Bay Buccaneers",
+   "count": 335075
   },
   {
-   "name": "Darren Waller",
-   "count": 46953
+   "name": "Jacory Croskey-Merritt",
+   "count": 328743
   },
   {
-   "name": "Devin Singletary",
-   "count": 46692
+   "name": "Kyle Pitts Sr.",
+   "count": 303940
   },
   {
-   "name": "Devaughn Vele",
-   "count": 45500
+   "name": "Will Shipley",
+   "count": 274932
   },
   {
    "name": "Treylon Burks",
-   "count": 44205
+   "count": 267001
+  },
+  {
+   "name": "Makai Lemon",
+   "count": 234936
+  },
+  {
+   "name": "Jordan Addison",
+   "count": 233046
+  },
+  {
+   "name": "Tyler Allgeier",
+   "count": 222565
   },
   {
    "name": "Cooper Kupp",
-   "count": 42156
+   "count": 212784
+  },
+  {
+   "name": "San Francisco 49ers",
+   "count": 205695
+  },
+  {
+   "name": "Drew Stevens",
+   "count": 190180
+  },
+  {
+   "name": "Josh Cameron",
+   "count": 178822
+  },
+  {
+   "name": "Devaughn Vele",
+   "count": 167202
+  },
+  {
+   "name": "Detroit Lions",
+   "count": 156528
   }
  ]
 }

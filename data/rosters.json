@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T11:27:55+00:00",
+ "fetched_at": "2026-12-02T08:29:48+00:00",
  "league_id": "1400160155982639104",
  "week": 13,
  "standings": [
@@ -39,10 +39,10 @@
    "waiver_position": 5
   },
   {
-   "team": "Run@TellThat",
-   "wins": 6,
-   "losses": 6,
-   "pf": 1529.4,
+   "team": "JMann60",
+   "wins": 7,
+   "losses": 5,
+   "pf": 1622.26,
    "waiver_position": 6
   },
   {
@@ -53,34 +53,34 @@
    "waiver_position": 7
   },
   {
-   "team": "JMann60",
-   "wins": 7,
-   "losses": 5,
-   "pf": 1622.26,
-   "waiver_position": 8
-  },
-  {
    "team": "Artificial Domination",
    "wins": 7,
    "losses": 5,
    "pf": 1654.92,
-   "waiver_position": 9
+   "waiver_position": 8
   },
   {
    "team": "jaybeezy2ezy",
    "wins": 11,
    "losses": 1,
    "pf": 1986.92,
+   "waiver_position": 9
+  },
+  {
+   "team": "Run@TellThat",
+   "wins": 6,
+   "losses": 6,
+   "pf": 1529.4,
    "waiver_position": 10
   }
  ],
- "my_waiver_position": 9,
+ "my_waiver_position": 8,
  "my_team": "Artificial Domination",
  "my_roster": [
   "Brandon Aubrey",
   "Jayden Daniels",
-  "Ryan Flournoy",
   "Harold Fannin Jr.",
+  "Konata Mumpfield",
   "Jadarian Price",
   "Jonah Coleman",
   "Josh Jacobs",
@@ -109,8 +109,8 @@
   "Artificial Domination": [
    "Brandon Aubrey",
    "Jayden Daniels",
-   "Ryan Flournoy",
    "Harold Fannin Jr.",
+   "Konata Mumpfield",
    "Jadarian Price",
    "Jonah Coleman",
    "Josh Jacobs",
@@ -183,6 +183,7 @@
    "Tetairoa McMillan",
    "Stefon Diggs",
    "Matthew Stafford",
+   "Mike Gesicki",
    "Joe Burrow",
    "Chuba Hubbard",
    "Rhamondre Stevenson",
@@ -191,7 +192,6 @@
    "Kenneth Walker III",
    "Jahmyr Gibbs",
    "Parker Washington",
-   "New York Giants",
    "New York Jets"
   ],
   "BobbiWasabi": [
@@ -230,16 +230,16 @@
   ],
   "Run@TellThat": [
    "Jake Bates",
-   "Braelon Allen",
    "Bucky Irving",
    "Matthew Golden",
    "Tyler Warren",
-   "Caleb Douglas",
    "Dak Prescott",
    "T.J. Hockenson",
+   "DK Metcalf",
    "Jordan Love",
    "Rico Dowdle",
    "Romeo Doubs",
+   "Tyler Allgeier",
    "Khalil Shakir",
    "Jameson Williams",
    "Chase Brown",
@@ -269,9 +269,9 @@
    "Rome Odunze",
    "Malik Nabers",
    "Will Reichard",
+   "Jacory Croskey-Merritt",
    "Kyle Monangai",
    "Germie Bernard",
-   "Antonio Williams",
    "Kaelon Black",
    "Christian McCaffrey",
    "George Kittle",
