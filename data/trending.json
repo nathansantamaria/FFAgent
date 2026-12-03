@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-12-02T08:29:48+00:00",
+ "fetched_at": "2026-12-03T01:18:01+00:00",
  "adds": [
   {
    "name": "Sam Roush",
-   "count": 2447088
-  },
-  {
-   "name": "Malachi Fields",
-   "count": 1108320
+   "count": 1563618
   },
   {
    "name": "Spencer Rattler",
-   "count": 1079248
+   "count": 877224
   },
   {
-   "name": "Shedeur Sanders",
-   "count": 831344
-  },
-  {
-   "name": "Joe Milton",
-   "count": 736388
-  },
-  {
-   "name": "Konata Mumpfield",
-   "count": 455004
-  },
-  {
-   "name": "Jerry Jeudy",
-   "count": 433575
+   "name": "Malachi Fields",
+   "count": 799325
   },
   {
    "name": "Chimere Dike",
-   "count": 408780
+   "count": 572121
   },
   {
    "name": "Brandon McManus",
-   "count": 406824
+   "count": 508992
   },
   {
-   "name": "Sam Darnold",
-   "count": 402816
+   "name": "Shedeur Sanders",
+   "count": 503384
+  },
+  {
+   "name": "Joe Milton",
+   "count": 465892
+  },
+  {
+   "name": "Jerry Jeudy",
+   "count": 405630
   },
   {
    "name": "AJ Barner",
-   "count": 336324
+   "count": 380790
+  },
+  {
+   "name": "Konata Mumpfield",
+   "count": 373590
+  },
+  {
+   "name": "Justin Tucker",
+   "count": 335754
   },
   {
    "name": "Tampa Bay Buccaneers",
-   "count": 335075
-  },
-  {
-   "name": "Jacory Croskey-Merritt",
-   "count": 328743
+   "count": 334145
   },
   {
    "name": "Kyle Pitts Sr.",
-   "count": 303940
+   "count": 306992
   },
   {
-   "name": "Will Shipley",
-   "count": 274932
+   "name": "Sam Darnold",
+   "count": 296589
   },
   {
    "name": "Treylon Burks",
-   "count": 267001
+   "count": 262143
   },
   {
-   "name": "Makai Lemon",
-   "count": 234936
+   "name": "Jacory Croskey-Merritt",
+   "count": 251478
   },
   {
-   "name": "Jordan Addison",
-   "count": 233046
-  },
-  {
-   "name": "Tyler Allgeier",
-   "count": 222565
-  },
-  {
-   "name": "Cooper Kupp",
-   "count": 212784
-  },
-  {
-   "name": "San Francisco 49ers",
-   "count": 205695
-  },
-  {
-   "name": "Drew Stevens",
-   "count": 190180
-  },
-  {
-   "name": "Josh Cameron",
-   "count": 178822
-  },
-  {
-   "name": "Devaughn Vele",
-   "count": 167202
+   "name": "Will Shipley",
+   "count": 234430
   },
   {
    "name": "Detroit Lions",
-   "count": 156528
+   "count": 222048
+  },
+  {
+   "name": "Cooper Kupp",
+   "count": 212664
+  },
+  {
+   "name": "Devaughn Vele",
+   "count": 198079
+  },
+  {
+   "name": "Josh Cameron",
+   "count": 197464
+  },
+  {
+   "name": "Jordan Addison",
+   "count": 192852
+  },
+  {
+   "name": "Simi Fehoko",
+   "count": 180280
+  },
+  {
+   "name": "Sean Tucker",
+   "count": 171729
+  },
+  {
+   "name": "Drew Stevens",
+   "count": 161936
   }
  ]
 }

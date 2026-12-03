@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T08:29:48+00:00",
+ "fetched_at": "2026-12-03T01:18:01+00:00",
  "league_id": "1400160155982639104",
  "week": 13,
  "standings": [
@@ -79,6 +79,7 @@
  "my_roster": [
   "Brandon Aubrey",
   "Jayden Daniels",
+  "AJ Barner",
   "Harold Fannin Jr.",
   "Konata Mumpfield",
   "Jadarian Price",
@@ -86,7 +87,6 @@
   "Josh Jacobs",
   "Tony Pollard",
   "Jaylen Waddle",
-  "Tutu Atwell",
   "George Pickens",
   "Chris Olave",
   "Michael Mayer",
@@ -99,9 +99,9 @@
   "Tony Pollard",
   "Jaxon Smith-Njigba",
   "Chris Olave",
-  "Harold Fannin Jr.",
+  "AJ Barner",
   "George Pickens",
-  "Tutu Atwell",
+  "Josh Jacobs",
   "Brandon Aubrey",
   "Houston Texans"
  ],
@@ -109,6 +109,7 @@
   "Artificial Domination": [
    "Brandon Aubrey",
    "Jayden Daniels",
+   "AJ Barner",
    "Harold Fannin Jr.",
    "Konata Mumpfield",
    "Jadarian Price",
@@ -116,7 +117,6 @@
    "Josh Jacobs",
    "Tony Pollard",
    "Jaylen Waddle",
-   "Tutu Atwell",
    "George Pickens",
    "Chris Olave",
    "Michael Mayer",
@@ -167,14 +167,14 @@
    "Emmett Johnson",
    "Drew Stevens",
    "Patrick Mahomes",
-   "Samaje Perine",
    "Travis Etienne Jr.",
    "Drake London",
    "Trey McBride",
    "James Cook III",
    "Zach Charbonnet",
    "Zay Flowers",
-   "Jacksonville Jaguars"
+   "Jacksonville Jaguars",
+   "Tampa Bay Buccaneers"
   ],
   "jaybeezy2ezy": [
    "Blake Corum",
@@ -188,11 +188,10 @@
    "Chuba Hubbard",
    "Rhamondre Stevenson",
    "Evan McPherson",
-   "Wan'Dale Robinson",
    "Kenneth Walker III",
    "Jahmyr Gibbs",
    "Parker Washington",
-   "New York Jets"
+   "Buffalo Bills"
   ],
   "BobbiWasabi": [
    "Bo Nix",
