@@ -1,6 +1,107 @@
 {
- "fetched_at": "2026-12-03T01:18:01+00:00",
+ "fetched_at": "2026-12-03T13:06:58+00:00",
  "articles": [
+  {
+   "headline": "Eight trending players to stash ahead of the fantasy football playoffs",
+   "summary": "Late each season, a player or two on the wire prove to be league winners. These options could fit the bill.",
+   "published": "2026-12-03",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50669294/fantasy-football-pickups-upside-playoffs",
+   "players": [
+    "Cam Ward",
+    "Fernando Mendoza",
+    "Anthony Richardson Sr",
+    "Samaje Perine",
+    "Justice Hill",
+    "Malachi Fields",
+    "Josh Cameron",
+    "Sam Roush"
+   ]
+  },
+  {
+   "headline": "Nine ways to improve your fantasy football championship chances",
+   "summary": "Nine nuggets of fantasy wisdom to heed as you prepare to win a championship this season.",
+   "published": "2026-12-03",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50656499/fantasy-football-playoffs-strategy-tips-pickups",
+   "players": [
+    "Cam Ward",
+    "Fernando Mendoza",
+    "Emmett Johnson",
+    "Kyle Monangai",
+    "Sione Vaki",
+    "Braelon Allen",
+    "Kaelon Black",
+    "Anthony Richardson Sr",
+    "Geno Smith",
+    "JJ McCarthy"
+   ]
+  },
+  {
+   "headline": "Ranking top 2026 NFL rookies: Arvell Reese, Fernando Mendoza, others in top 10",
+   "summary": "How does Fernando Mendoza stack up among rookies after his third start? Does Arvell Reese have the edge over David Bailey on defense? Here's our top-10 rookie list.",
+   "published": "2026-12-03",
+   "url": "https://www.espn.com/nfl/story/_/id/50664405/2026-rookies-ranking-top-10-reese-bailey-styles-mendoza",
+   "players": []
+  },
+  {
+   "headline": "Ranking the best NFL free agent signings from the 2026 offseason through Week 12",
+   "summary": "Now that we're through 12 weeks of play, who were the best free agent signings from the 2026 NFL offseason? What about the worst? We stacked 165 deals.",
+   "published": "2026-12-03",
+   "url": "https://www.espn.com/nfl/story/_/id/50664398/ranking-free-agent-signings-impact-2026-offseason-week-12",
+   "players": []
+  },
+  {
+   "headline": "The nuance behind Vikings rookie Caleb Banks' tough season",
+   "summary": "There's more than meets the eye when a rookie is finding his way in a Brian Flores defense.",
+   "published": "2026-12-03",
+   "url": "https://www.espn.com/nfl/story/_/id/50668676/minnesota-vikings-rookie-caleb-banks-brian-flores",
+   "players": [
+    "Caleb Banks"
+   ]
+  },
+  {
+   "headline": "Inside the Kansas City Chiefs' 2022 draft class that built a dynasty",
+   "summary": "Thursday's game against the Rams marks the first time KC will face of member of its historic 2022 draft class.",
+   "published": "2026-12-03",
+   "url": "https://www.espn.com/nfl/story/_/id/50666412/chiefs-dynasty-2022-nfl-draft-class-mcduffie-karlaftis",
+   "players": [
+    "Trent McDuffie",
+    "George Karlaftis",
+    "Jaylen Watson",
+    "Isiah Pacheco",
+    "Bryan Cook",
+    "Leo Chenal",
+    "Nazeeh Johnson",
+    "Joshua Williams",
+    "Skyy Moore",
+    "Darian Kinnard"
+   ]
+  },
+  {
+   "headline": "How shadowboxing is taking over NFL locker rooms: 'It's rock-paper-scissors on steroids.'",
+   "summary": "The two-player game tests reaction time, anticipation and misdirection and has created deeper bonds within teams.",
+   "published": "2026-12-03",
+   "url": "https://www.espn.com/nfl/story/_/id/50665589/shadowboxing-nfl-locker-rooms-rams-seahawks-browns",
+   "players": []
+  },
+  {
+   "headline": "Titans no-huddle offense seems to be working for Tennessee",
+   "summary": "After a rocky start to the season, the Tennessee Titans offense has hit a groove over the last six games.",
+   "published": "2026-12-03",
+   "url": "https://www.espn.com/nfl/story/_/id/50655637/titans-no-huddle-offense-week-13",
+   "players": [
+    "Cam Ward",
+    "Carnell Tate"
+   ]
+  },
+  {
+   "headline": "Chargers QB Justin Herbert returns to practice on limited basis",
+   "summary": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
+   "published": "2026-12-03",
+   "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis",
+   "players": [
+    "Justin Herbert"
+   ]
+  },
   {
    "headline": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain",
    "summary": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
@@ -59,6 +160,13 @@
    ]
   },
   {
+   "headline": "Sean Payton remembers defensive line coach Jamar Cain",
+   "summary": "Sean Payton remembers defensive line coach Jamar Cain",
+   "published": "2026-12-03",
+   "url": "https://www.espn.com/video/clip/_/id/50668032/sean-payton-remembers-defensive-line-coach-jamar-cain",
+   "players": []
+  },
+  {
    "headline": "Pass rusher Von Miller staying in NFC East after Giants claim him off waivers",
    "summary": "Pass rusher Von Miller was claimed off waivers by the Giants on Wednesday, a day after he was waived by the Cowboys.",
    "published": "2026-12-03",
@@ -98,7 +206,7 @@
   {
    "headline": "FBI investigating alleged scam that snared former NFL players",
    "summary": "Athletes, others lost fortunes to alleged mastermind, who was found dead in a swimming pool",
-   "published": "2026-12-02",
+   "published": "2026-12-03",
    "url": "https://www.espn.com/nfl/story/_/id/50666703/fbi-investigation-fraud-former-nfl-players",
    "players": []
   },
@@ -186,7 +294,7 @@
   {
    "headline": "Chiefs RB Kenneth Walker to return against Rams after missing past three games",
    "summary": "Chiefs running back Kenneth Walker doesn't have an injury status for Thursday night's game against the Rams and is set to return after missing the past 3 games.",
-   "published": "2026-12-02",
+   "published": "2026-12-03",
    "url": "https://www.espn.com/nfl/story/_/id/50665918/chiefs-rb-kenneth-walker-return-rams",
    "players": [
     "Kenneth Walker III",
@@ -265,96 +373,6 @@
    "players": [
     "TJ Bass"
    ]
-  },
-  {
-   "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-   "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
-   "published": "2026-12-02",
-   "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
-   "players": [
-    "Drake Maye"
-   ]
-  },
-  {
-   "headline": "Get ready for Cowboys vs. Seahawks on Monday Night Football",
-   "summary": "Get ready for Cowboys vs. Seahawks on Monday Night Football",
-   "published": "2026-12-02",
-   "url": "https://www.espn.com/video/clip/_/id/50665078/get-ready-cowboys-vs-seahawks-monday-night-football",
-   "players": []
-  },
-  {
-   "headline": "How bad are the 2026 Chargers? Ranking the franchise's worst teams using DVOA",
-   "summary": "Aaron Schatz used DVOA to rank the Chargers' all-time worst teams. Where does the 2026 squad land?",
-   "published": "2026-12-02",
-   "url": "https://www.espn.com/nfl/story/_/id/50658903/los-angeles-chargers-dvoa-worst-teams-ranking",
-   "players": [
-    "Justin Herbert"
-   ]
-  },
-  {
-   "headline": "Stephen A. has a strong message for Jerry Jones about the Cowboys",
-   "summary": "Stephen A. has a strong message for Jerry Jones about the Cowboys",
-   "published": "2026-12-02",
-   "url": "https://www.espn.com/video/clip/_/id/50664909/stephen-strong-message-jerry-jones-cowboys",
-   "players": [
-    "Micah Parsons",
-    "Michael Jordan"
-   ]
-  },
-  {
-   "headline": "Jameson Williams vs. Tetairoa McMillan: Who's the better Week 13 start?",
-   "summary": "Jameson Williams vs. Tetairoa McMillan: Who's the better Week 13 start?",
-   "published": "2026-12-02",
-   "url": "https://www.espn.com/video/clip/_/id/50664848/better-week-13-start",
-   "players": [
-    "Tetairoa McMillan",
-    "Jameson Williams"
-   ]
-  },
-  {
-   "headline": "Javonte Williams vs. Jonah Coleman: Who's the better Week 13 start?",
-   "summary": "Javonte Williams vs. Jonah Coleman: Who's the better Week 13 start?",
-   "published": "2026-12-02",
-   "url": "https://www.espn.com/video/clip/_/id/50664815/better-week-13-start",
-   "players": [
-    "Javonte Williams",
-    "Jonah Coleman"
-   ]
-  },
-  {
-   "headline": "Kirk Cousins vs. Baker Mayfield: Who's the better Week 13 start?",
-   "summary": "Kirk Cousins vs. Baker Mayfield: Who's the better Week 13 start?",
-   "published": "2026-12-02",
-   "url": "https://www.espn.com/video/clip/_/id/50664806/better-week-13-start",
-   "players": [
-    "Kirk Cousins",
-    "Baker Mayfield"
-   ]
-  },
-  {
-   "headline": "Greg Dulcich's Week 13 fantasy preview",
-   "summary": "Greg Dulcich's Week 13 fantasy preview",
-   "published": "2026-12-02",
-   "url": "https://www.espn.com/video/clip/_/id/50664763/greg-dulcich-week-13-fantasy-preview",
-   "players": [
-    "Greg Dulcich"
-   ]
-  },
-  {
-   "headline": "Sources: Giants QB Jameis Winston has minor hamstring injury, may still play",
-   "summary": "Giants backup quarterback Jameis Winston is dealing with a minor hamstring injury, sources told ESPN, but there is still a strong chance he'll be available to play this week.",
-   "published": "2026-12-02",
-   "url": "https://www.espn.com/nfl/story/_/id/50664685/sources-giants-qb-jameis-winston-minor-hamstring-injury",
-   "players": [
-    "Jameis Winston"
-   ]
-  },
-  {
-   "headline": "Cowboys' Jerry Jones backs head coach Brian Schottenheimer",
-   "summary": "Cowboys owner and general manager Jerry Jones backed Brian Schottenheimer but stopped short of saying the head coach definitively would be back in 2027.",
-   "published": "2026-12-02",
-   "url": "https://www.espn.com/nfl/story/_/id/50664652/cowboys-jerry-jones-backs-head-coach-brian-schottenheimer",
-   "players": []
   }
  ]
 }

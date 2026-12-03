@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-12-03T01:18:01+00:00",
+ "fetched_at": "2026-12-03T13:06:58+00:00",
  "adds": [
   {
    "name": "Sam Roush",
-   "count": 1563618
-  },
-  {
-   "name": "Spencer Rattler",
-   "count": 877224
-  },
-  {
-   "name": "Malachi Fields",
-   "count": 799325
-  },
-  {
-   "name": "Chimere Dike",
-   "count": 572121
+   "count": 641704
   },
   {
    "name": "Brandon McManus",
-   "count": 508992
-  },
-  {
-   "name": "Shedeur Sanders",
-   "count": 503384
-  },
-  {
-   "name": "Joe Milton",
-   "count": 465892
-  },
-  {
-   "name": "Jerry Jeudy",
-   "count": 405630
-  },
-  {
-   "name": "AJ Barner",
-   "count": 380790
-  },
-  {
-   "name": "Konata Mumpfield",
-   "count": 373590
-  },
-  {
-   "name": "Justin Tucker",
-   "count": 335754
-  },
-  {
-   "name": "Tampa Bay Buccaneers",
-   "count": 334145
-  },
-  {
-   "name": "Kyle Pitts Sr.",
-   "count": 306992
-  },
-  {
-   "name": "Sam Darnold",
-   "count": 296589
-  },
-  {
-   "name": "Treylon Burks",
-   "count": 262143
-  },
-  {
-   "name": "Jacory Croskey-Merritt",
-   "count": 251478
-  },
-  {
-   "name": "Will Shipley",
-   "count": 234430
-  },
-  {
-   "name": "Detroit Lions",
-   "count": 222048
-  },
-  {
-   "name": "Cooper Kupp",
-   "count": 212664
-  },
-  {
-   "name": "Devaughn Vele",
-   "count": 198079
-  },
-  {
-   "name": "Josh Cameron",
-   "count": 197464
-  },
-  {
-   "name": "Jordan Addison",
-   "count": 192852
-  },
-  {
-   "name": "Simi Fehoko",
-   "count": 180280
+   "count": 403680
   },
   {
    "name": "Sean Tucker",
-   "count": 171729
+   "count": 358578
+  },
+  {
+   "name": "Malachi Fields",
+   "count": 337235
+  },
+  {
+   "name": "Chimere Dike",
+   "count": 327393
+  },
+  {
+   "name": "Spencer Rattler",
+   "count": 300528
+  },
+  {
+   "name": "AJ Barner",
+   "count": 283938
+  },
+  {
+   "name": "Justin Tucker",
+   "count": 263376
+  },
+  {
+   "name": "Jerry Jeudy",
+   "count": 237978
+  },
+  {
+   "name": "Tampa Bay Buccaneers",
+   "count": 222465
+  },
+  {
+   "name": "Shedeur Sanders",
+   "count": 216640
+  },
+  {
+   "name": "Joe Milton",
+   "count": 215188
+  },
+  {
+   "name": "Konata Mumpfield",
+   "count": 202428
+  },
+  {
+   "name": "Kyle Pitts Sr.",
+   "count": 198800
+  },
+  {
+   "name": "Treylon Burks",
+   "count": 176610
+  },
+  {
+   "name": "Detroit Lions",
+   "count": 176400
+  },
+  {
+   "name": "Cooper Kupp",
+   "count": 168384
+  },
+  {
+   "name": "Sam Darnold",
+   "count": 168210
+  },
+  {
+   "name": "Jacory Croskey-Merritt",
+   "count": 158337
+  },
+  {
+   "name": "Devaughn Vele",
+   "count": 139986
+  },
+  {
+   "name": "Jordan Addison",
+   "count": 116217
+  },
+  {
+   "name": "Simi Fehoko",
+   "count": 112744
+  },
+  {
+   "name": "Washington Commanders",
+   "count": 107751
   },
   {
    "name": "Drew Stevens",
-   "count": 161936
+   "count": 106886
+  },
+  {
+   "name": "Chase McLaughlin",
+   "count": 103920
   }
  ]
 }
