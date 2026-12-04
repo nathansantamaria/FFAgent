@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-03T13:06:58+00:00",
+ "fetched_at": "2026-12-04T19:36:14+00:00",
  "week": 13,
  "games": [
   {
    "name": "KC @ LAR",
-   "status": "Scheduled",
+   "status": "Final",
    "date": "2026-12-04",
    "score": {
-    "LAR": "0",
-    "KC": "0"
+    "LAR": "10",
+    "KC": "17"
    }
   },
   {
