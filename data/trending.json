@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-12-05T19:06:20+00:00",
+ "fetched_at": "2026-12-06T19:03:09+00:00",
  "adds": [
   {
    "name": "Devin Singletary",
-   "count": 1419147
+   "count": 1275003
   },
   {
-   "name": "Sean Tucker",
-   "count": 251658
+   "name": "Emanuel Wilson",
+   "count": 1248030
   },
   {
-   "name": "Treylon Burks",
-   "count": 138201
-  },
-  {
-   "name": "Chris Rodriguez Jr.",
-   "count": 138123
+   "name": "Cooper Kupp",
+   "count": 280620
   },
   {
    "name": "AJ Barner",
-   "count": 122904
+   "count": 234156
   },
   {
-   "name": "Elic Ayomanor",
-   "count": 102896
+   "name": "Sean Tucker",
+   "count": 225045
   },
   {
-   "name": "Sam Roush",
-   "count": 101941
-  },
-  {
-   "name": "Malachi Fields",
-   "count": 101565
-  },
-  {
-   "name": "Devaughn Vele",
-   "count": 85267
-  },
-  {
-   "name": "Joe Milton",
-   "count": 71880
-  },
-  {
-   "name": "Simi Fehoko",
-   "count": 66672
-  },
-  {
-   "name": "Keenan Allen",
-   "count": 61668
-  },
-  {
-   "name": "Ameer Abdullah",
-   "count": 59442
+   "name": "Treylon Burks",
+   "count": 173005
   },
   {
    "name": "Jerry Jeudy",
-   "count": 58806
+   "count": 146664
   },
   {
-   "name": "Kyle Pitts Sr.",
-   "count": 58359
-  },
-  {
-   "name": "Jordan Addison",
-   "count": 55134
-  },
-  {
-   "name": "Pat Bryant",
-   "count": 53376
-  },
-  {
-   "name": "Tank Bigsby",
-   "count": 51352
-  },
-  {
-   "name": "Shedeur Sanders",
-   "count": 49664
-  },
-  {
-   "name": "Chase McLaughlin",
-   "count": 48896
-  },
-  {
-   "name": "Gunnar Helm",
-   "count": 48230
-  },
-  {
-   "name": "Sam Darnold",
-   "count": 46839
+   "name": "Devaughn Vele",
+   "count": 142653
   },
   {
    "name": "Romeo Doubs",
-   "count": 42768
+   "count": 141744
+  },
+  {
+   "name": "Keenan Allen",
+   "count": 140544
+  },
+  {
+   "name": "Pat Bryant",
+   "count": 136936
+  },
+  {
+   "name": "Chris Rodriguez Jr.",
+   "count": 132822
+  },
+  {
+   "name": "Sam Roush",
+   "count": 131775
+  },
+  {
+   "name": "Chase McLaughlin",
+   "count": 129608
+  },
+  {
+   "name": "Joe Milton",
+   "count": 108132
+  },
+  {
+   "name": "Ameer Abdullah",
+   "count": 107844
+  },
+  {
+   "name": "Trey Smack",
+   "count": 107444
   },
   {
    "name": "Detroit Lions",
-   "count": 42156
+   "count": 106416
+  },
+  {
+   "name": "Jordan Addison",
+   "count": 101718
+  },
+  {
+   "name": "Washington Commanders",
+   "count": 100457
+  },
+  {
+   "name": "Simi Fehoko",
+   "count": 95672
+  },
+  {
+   "name": "Kyle Pitts Sr.",
+   "count": 89642
+  },
+  {
+   "name": "Jason Myers",
+   "count": 83630
+  },
+  {
+   "name": "Malachi Fields",
+   "count": 81415
   },
   {
    "name": "Nate Boerkircher",
-   "count": 41220
+   "count": 80280
   }
  ]
 }

@@ -1,77 +1,68 @@
 {
- "fetched_at": "2026-12-05T19:06:20+00:00",
+ "fetched_at": "2026-12-06T19:03:09+00:00",
  "week": 13,
  "games": [
   {
-   "name": "KC @ LAR",
-   "status": "Final",
-   "date": "2026-12-04",
-   "score": {
-    "LAR": "10",
-    "KC": "17"
-   }
-  },
-  {
    "name": "DET @ ATL",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-12-06",
    "score": {
-    "ATL": "0",
-    "DET": "0"
+    "ATL": "2",
+    "DET": "7"
    }
   },
   {
    "name": "JAX @ CHI",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-12-06",
    "score": {
     "CHI": "0",
-    "JAX": "0"
+    "JAX": "9"
    }
   },
   {
    "name": "CIN @ CLE",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-12-06",
    "score": {
-    "CLE": "0",
-    "CIN": "0"
+    "CLE": "14",
+    "CIN": "7"
    }
   },
   {
    "name": "WSH @ TEN",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-12-06",
    "score": {
-    "TEN": "0",
+    "TEN": "10",
     "WSH": "0"
    }
   },
   {
    "name": "GB @ NO",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-12-06",
    "score": {
-    "NO": "0",
-    "GB": "0"
+    "NO": "7",
+    "GB": "10"
    }
   },
   {
    "name": "SF @ NYG",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-12-06",
    "score": {
-    "NYG": "0",
-    "SF": "0"
+    "NYG": "10",
+    "SF": "13"
    }
   },
   {
    "name": "LAC @ TB",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-12-06",
    "score": {
-    "TB": "0",
-    "LAC": "0"
+    "TB": "6",
+    "LAC": "3"
    }
   },
   {
@@ -117,6 +108,15 @@
    "score": {
     "PIT": "0",
     "HOU": "0"
+   }
+  },
+  {
+   "name": "KC @ LAR",
+   "status": "Final",
+   "date": "2026-12-04",
+   "score": {
+    "LAR": "10",
+    "KC": "17"
    }
   },
   {
