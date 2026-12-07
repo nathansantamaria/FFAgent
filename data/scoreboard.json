@@ -1,41 +1,14 @@
 {
- "fetched_at": "2026-12-06T22:39:55+00:00",
+ "fetched_at": "2026-12-07T01:39:02+00:00",
  "week": 13,
  "games": [
   {
-   "name": "MIA @ DEN",
-   "status": "Halftime",
-   "date": "2026-12-06",
-   "score": {
-    "DEN": "20",
-    "MIA": "3"
-   }
-  },
-  {
-   "name": "PHI @ ARI",
-   "status": "Halftime",
-   "date": "2026-12-06",
-   "score": {
-    "ARI": "17",
-    "PHI": "28"
-   }
-  },
-  {
-   "name": "CAR @ MIN",
+   "name": "HOU @ PIT",
    "status": "In Progress",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "score": {
-    "MIN": "17",
-    "CAR": "0"
-   }
-  },
-  {
-   "name": "BUF @ NE",
-   "status": "In Progress",
-   "date": "2026-12-06",
-   "score": {
-    "NE": "17",
-    "BUF": "7"
+    "PIT": "0",
+    "HOU": "0"
    }
   },
   {
@@ -102,12 +75,39 @@
    }
   },
   {
-   "name": "HOU @ PIT",
-   "status": "Scheduled",
-   "date": "2026-12-07",
+   "name": "MIA @ DEN",
+   "status": "Final",
+   "date": "2026-12-06",
    "score": {
-    "PIT": "0",
-    "HOU": "0"
+    "DEN": "41",
+    "MIA": "10"
+   }
+  },
+  {
+   "name": "PHI @ ARI",
+   "status": "Final",
+   "date": "2026-12-06",
+   "score": {
+    "ARI": "39",
+    "PHI": "38"
+   }
+  },
+  {
+   "name": "CAR @ MIN",
+   "status": "Final",
+   "date": "2026-12-06",
+   "score": {
+    "MIN": "30",
+    "CAR": "17"
+   }
+  },
+  {
+   "name": "BUF @ NE",
+   "status": "Final",
+   "date": "2026-12-06",
+   "score": {
+    "NE": "26",
+    "BUF": "24"
    }
   },
   {

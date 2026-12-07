@@ -1,126 +1,68 @@
 {
- "fetched_at": "2026-12-06T22:39:55+00:00",
+ "fetched_at": "2026-12-07T01:39:02+00:00",
  "articles": [
+  {
+   "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+   "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026",
+   "players": []
+  },
+  {
+   "headline": "Bears find way to 'crack the code' in seventh straight win",
+   "summary": "The Bears had four takeaways and didn't turn the ball over in beating a solid Jaguars team.",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/nfl/story/_/id/50709168/bears-defense-ben-johnson-caleb-williams",
+   "players": [
+    "Caleb Williams",
+    "Rome Odunze"
+   ]
+  },
+  {
+   "headline": "Judging overreactions to NFL Week 13: Shedeur Sanders, Jayden Daniels, more",
+   "summary": "Should Sanders have been starting the whole time? Is the Bills' hold on the AFC's No. 1 seed in real danger? We're overreacting to Week 13.",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/nfl/story/_/id/50703991/week-13-overreactions-2026-graziano-sanders-daniels-bills",
+   "players": [
+    "Josh Downs",
+    "Carnell Tate",
+    "Pat Bryant",
+    "Saquon Barkley",
+    "DeVonta Smith",
+    "Eli Raridon"
+   ]
+  },
+  {
+   "headline": "Vikings jump-start their offense behind Justin Jefferson's 219 yards, cruise past the Panthers 30-17",
+   "summary": "\u2014 Justin Jefferson jump-started a breakthrough game for an underperforming offense with a career-high 13 catches for 219 yards, and the Minnesota Vikings cruised to a 30-17 victory over the ",
+   "published": "2026-12-07",
+   "url": "http://www.espn.com/nfl/recap?gameId=401873106",
+   "players": []
+  },
   {
    "headline": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
    "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
-   "published": "2026-12-06",
+   "published": "2026-12-07",
    "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
    "players": []
   },
   {
-   "headline": "Florio: Croskey-Merritt has been an 'unsung hero' last several weeks",
-   "summary": "Florio: Croskey-Merritt has been an 'unsung hero' last several weeks",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/video/clip/_/id/50707662/croskey-merritt-unsung-hero-last-several-weeks",
+   "headline": "Carolina Panthers vs. Minnesota Vikings: Game Highlight",
+   "summary": "Carolina Panthers vs. Minnesota Vikings: Game Highlight",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/video/clip/_/id/50709503/game-highlight",
    "players": [
-    "Jacory Croskey-Merritt"
+    "Aaron Jones Sr",
+    "Darren Waller",
+    "Tetairoa McMillan",
+    "Justin Jefferson",
+    "Jordan Mason"
    ]
   },
   {
-   "headline": "49ers poke fun at Giants multiple times to headline NFL Week 13 trolls",
-   "summary": "NFL teams remained petty in Week 13, led by multiple posts from the San Francisco 49ers aimed at the New York Giants.",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/nfl/story/_/id/50707547/nfl-week-13-trolls",
-   "players": []
-  },
-  {
-   "headline": "Why Eric Moody is excited about Cam Ward, Carnell Tate moving forward",
-   "summary": "Why Eric Moody is excited about Cam Ward, Carnell Tate moving forward",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/video/clip/_/id/50707490/why-eric-moody-excited-cam-ward-carnell-tate-moving-forward",
-   "players": [
-    "Cam Ward",
-    "Carnell Tate"
-   ]
-  },
-  {
-   "headline": "Jordan Love's 344 yards and 3 TDs lift the Packers over the reeling Saints, 33-20",
-   "summary": "\u2014 Jordan Love passed for 344 yards and three touchdowns \u2014 including a 57-yarder to Christian Watson \u2014 and the Green Bay Packers ended a two-game skid with a 33-20 victory over the struggling New Orleans Saints on Sunday.",
-   "published": "2026-12-06",
-   "url": "http://www.espn.com/nfl/recap?gameId=401873099",
-   "players": []
-  },
-  {
-   "headline": "Eric Moody: You never bench a guy like Ja'Marr Chase in fantasy",
-   "summary": "Eric Moody: You never bench a guy like Ja'Marr Chase in fantasy",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/video/clip/_/id/50707106/never-bench-guy-jamarr-chase-fantasy",
-   "players": [
-    "Ja'Marr Chase"
-   ]
-  },
-  {
-   "headline": "Washington Commanders vs. Tennessee Titans Game Highlights",
-   "summary": "Washington Commanders vs. Tennessee Titans Game Highlights",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/video/clip/_/id/50707093/washington-commanders-vs-tennessee-titans-game-highlights",
-   "players": [
-    "Marcus Mariota",
-    "Jacory Croskey-Merritt",
-    "Cam Ward"
-   ]
-  },
-  {
-   "headline": "Shedeur Sanders throws 2 TD passes and Browns sack Joe Burrow 5 times in 27-10 win over Bengals",
-   "summary": "\u2014 Shedeur Sanders threw two touchdown passes, and Cleveland's defense sacked Cincinnati's Joe Burrow five times to give the Browns an emotional 27-10 victory over the AFC North-leading Bengals on Sunday.",
-   "published": "2026-12-06",
-   "url": "http://www.espn.com/nfl/recap?gameId=401873097",
-   "players": []
-  },
-  {
-   "headline": "Caleb Williams passes for 3 TDs in rainy conditions as the Bears beat the Jaguars 27-9",
-   "summary": "\u2014 Caleb Williams threw three touchdown passes after a slow start, and the Chicago Bears beat Trevor Lawrence and the Jacksonville Jaguars 27-9 on Sunday for their seventh consecutive win.",
-   "published": "2026-12-06",
-   "url": "http://www.espn.com/nfl/recap?gameId=401873100",
-   "players": []
-  },
-  {
-   "headline": "Gibbs runs for touchdown and Lions defense dominates in 20-12 win over reeling Falcons",
-   "summary": "\u2014 Jahmyr Gibbs ran for a third-quarter touchdown and Detroit's defense was dominant as the Lions beat the struggling Atlanta Falcons 20-12 on Sunday.",
-   "published": "2026-12-06",
-   "url": "http://www.espn.com/nfl/recap?gameId=401873098",
-   "players": []
-  },
-  {
-   "headline": "Los Angeles Chargers vs. Tampa Bay Buccaneers - Game Highlights",
-   "summary": "Los Angeles Chargers vs. Tampa Bay Buccaneers - Game Highlights",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/video/clip/_/id/50706984/los-angeles-chargers-vs-tampa-bay-buccaneers-game-highlights",
-   "players": []
-  },
-  {
-   "headline": "Cincinnati Bengals vs. Cleveland Browns: Game Highlights",
-   "summary": "Cincinnati Bengals vs. Cleveland Browns: Game Highlights",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/video/clip/_/id/50706982/game-highlights",
-   "players": [
-    "Denzel Ward",
-    "Jerry Jeudy",
-    "Shedeur Sanders"
-   ]
-  },
-  {
-   "headline": "Detroit Lions vs. Atlanta Falcons: Game Highlights",
-   "summary": "Detroit Lions vs. Atlanta Falcons: Game Highlights",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/video/clip/_/id/50706945/game-highlights",
-   "players": [
-    "Jahmyr Gibbs",
-    "Jared Goff"
-   ]
-  },
-  {
-   "headline": "Baker Mayfield throws for a TD, runs for another to pace Buccaneers' 20-12 win over Chargers",
-   "summary": "\u2014 Baker Mayfield threw for a touchdown and ran for another to help the Tampa Bay Buccaneers stop a three-game skid with a 20-12 victory over the sputtering Los Angeles Chargers on Sunday.",
-   "published": "2026-12-06",
-   "url": "http://www.espn.com/nfl/recap?gameId=401873101",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football buzz: Leading scorers for Week 13 through Sunday's early games",
-   "summary": "A look at Week 13's leading fantasy scorers through Sunday's early games.",
-   "published": "2026-12-06",
+   "headline": "Fantasy football buzz: Leading scorers for Week 13 through Sunday's 4 p.m. ET games",
+   "summary": "A look at Week 13's leading fantasy scorers through Sunday's 4 p.m. ET games.",
+   "published": "2026-12-07",
    "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
    "players": [
     "Emmett Johnson",
@@ -149,90 +91,115 @@
     "Christian McCaffrey",
     "Jahmyr Gibbs",
     "Jordan Love",
-    "Matthew Golden"
+    "Matthew Golden",
+    "Reggie Virgil",
+    "Justin Jefferson",
+    "Pat Bryant"
    ]
   },
   {
-   "headline": "San Francisco Giants vs. New York Giants: Game Highlights",
-   "summary": "San Francisco Giants vs. New York Giants: Game Highlights",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/video/clip/_/id/50706778/game-highlights",
+   "headline": "Packers' Watson, Golden hit 1,000 yards on Love's big passes",
+   "summary": "Green Bay hadn't had a pair of receivers top 1,000 yards since Jordy Nelson and Randall Cobb in 2014.",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/nfl/story/_/id/50709059/packers-love-watson-golden-explosives-1000-yards",
    "players": [
-    "Brock Purdy",
-    "Isaiah Likely",
-    "Jameis Winston"
-   ]
-  },
-  {
-   "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
-   "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026",
-   "players": []
-  },
-  {
-   "headline": "Brock Purdy throws 4 TD passes as the 49ers pull away from the Giants 33-23",
-   "summary": "\u2014 Brock Purdy capped off a whirlwind week by throwing four touchdown passes, and the NFC-best San Francisco 49ers moved to the ",
-   "published": "2026-12-06",
-   "url": "http://www.espn.com/nfl/recap?gameId=401873095",
-   "players": []
-  },
-  {
-   "headline": "Cam Ward sparks Titans with an 83-yard TD on first play in a 27-20 win over Commanders",
-   "summary": "\u2014 Cam Ward hit Carnell Tate for an 83-yard catch-and-run touchdown on the opening play, and the Tennessee Titans never trailed in beating ",
-   "published": "2026-12-06",
-   "url": "http://www.espn.com/nfl/recap?gameId=401873102",
-   "players": []
-  },
-  {
-   "headline": "Jacksonville Jaguars vs. Chicago Bears: Game Highlights",
-   "summary": "Jacksonville Jaguars vs. Chicago Bears: Game Highlights",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/video/clip/_/id/50706727/game-highlights",
-   "players": [
-    "Caleb Williams",
-    "Trevor Lawrence"
-   ]
-  },
-  {
-   "headline": "Green Bay Packers vs. New Orleans Saints: Game Highlights",
-   "summary": "Green Bay Packers vs. New Orleans Saints: Game Highlights",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/video/clip/_/id/50706707/game-highlights",
-   "players": [
-    "Spencer Rattler",
+    "Christian Watson",
+    "Matthew Golden",
     "Jordan Love"
    ]
   },
   {
-   "headline": "Caleb Williams, Joe Burrow headline weatherproof Week 13 fashion",
-   "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+   "headline": "DeVito throws 2 TD passes, Patriots stuff Allen at goal line to preserve 26-24 win over Bills",
+   "summary": "\u2014 Tommy DeVito threw for two touchdowns, New England's defense stuffed Buffalo's Josh Allen on a fourth-down quarterback sneak with just under two minutes to play, and the Patriots held on to...",
+   "published": "2026-12-07",
+   "url": "http://www.espn.com/nfl/recap?gameId=401873105",
    "players": []
   },
   {
-   "headline": "Browns LB Carson Schwesinger fractures tibia, fibula, will undergo surgery",
-   "summary": "Carson Schwesinger suffered tibia and fibula fractures and will have surgery Sunday night.",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/nfl/story/_/id/50706420/browns-carson-schwesinger-ankle-carted-vs-bengals",
+   "headline": "Packers fans swarm Superdome as Saints' woes worsen in latest loss",
+   "summary": "Some Saints fans sold their tickets to Sunday's home game, others took out an ad and even bought billboard space to try to get the attention of Gayle Benson.",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/nfl/story/_/id/50709411/saints-fan-frustration-boils-loss-packers",
+   "players": []
+  },
+  {
+   "headline": "Why you can rest easy starting Jordan Love in fantasy",
+   "summary": "Why you can rest easy starting Jordan Love in fantasy",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/video/clip/_/id/50709387/why-rest-easy-starting-jordan-love-fantasy",
    "players": [
-    "Carson Schwesinger"
+    "Jordan Love"
    ]
   },
   {
-   "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-   "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+   "headline": "Tracking Jaguars CB/WR Travis Hunter's 2026 season: Snaps on offense, defense",
+   "summary": "Every week, we will look at how many snaps the two-way corner/receiver plays on offense and defense. Is there a trend in his usage?",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/nfl/story/_/id/50043976/jacksonville-jaguars-travis-hunter-stats-snaps-tracker",
    "players": [
-    "Drake Maye"
+    "Travis Hunter"
    ]
+  },
+  {
+   "headline": "Tommy DeVito, Patriots stun Bills 26-24",
+   "summary": "Tommy DeVito, Patriots stun Bills 26-24",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/video/clip/_/id/50709363/tommy-devito-patriots-stun-bills-26-24",
+   "players": [
+    "Tommy DeVito",
+    "Josh Allen",
+    "James Cook III"
+   ]
+  },
+  {
+   "headline": "Miami Dolphins vs. Denver Broncos: Game Highlights",
+   "summary": "Miami Dolphins vs. Denver Broncos: Game Highlights",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/video/clip/_/id/50709265/game-highlights",
+   "players": [
+    "Evan Engram",
+    "Bo Nix",
+    "Jonah Coleman"
+   ]
+  },
+  {
+   "headline": "Why Isaiah Likely should remain locked in as your fantasy TE",
+   "summary": "Why Isaiah Likely should remain locked in as your fantasy TE",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/video/clip/_/id/50709259/why-isaiah-likely-remain-locked-your-fantasy-te",
+   "players": []
+  },
+  {
+   "headline": "Wilson picks off 2 passes in 4th quarter, Cardinals stun Eagles 39-38",
+   "summary": "\u2014 Chad Ryland kicked a go-ahead 32-yard field goal, Mack Wilson Sr. picked off two of Joe Milton's passes late in the fourth quarter and the Arizona Cardinals snapped a four-game losing streak with a stunning 39-38 victory over the Philadelphia Eagles...",
+   "published": "2026-12-07",
+   "url": "http://www.espn.com/nfl/recap?gameId=401873104",
+   "players": []
+  },
+  {
+   "headline": "Cardinals win 39-38 thriller over the Eagles",
+   "summary": "Cardinals win 39-38 thriller over the Eagles",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/video/clip/_/id/50709229/cardinals-win-39-38-thriller-eagles",
+   "players": [
+    "Jalen Carter",
+    "Darius Cooper",
+    "Reggie Virgil",
+    "Saquon Barkley",
+    "Mack Wilson Sr"
+   ]
+  },
+  {
+   "headline": "Is Rome Odunze's fantasy breakout sustainable in the coming weeks?",
+   "summary": "Is Rome Odunze's fantasy breakout sustainable in the coming weeks?",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/video/clip/_/id/50709225/is-rome-odunze-fantasy-breakout-sustainable-coming-weeks",
+   "players": []
   },
   {
    "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
    "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-   "published": "2026-12-06",
+   "published": "2026-12-07",
    "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
    "players": [
     "Antonio Williams",
@@ -269,122 +236,205 @@
    ]
   },
   {
-   "headline": "Commanders' Jayden Daniels unable to return against Titans due to ankle injury",
-   "summary": "Commanders quarterback Jayden Daniels was unable to return to Sunday's game against the Titans because of an ankle injury.",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/nfl/story/_/id/50705257/commanders-jayden-daniels-unable-return-due-ankle-injury",
+   "headline": "Is Ladd McConkey finally a legit fantasy starter?",
+   "summary": "Is Ladd McConkey finally a legit fantasy starter?",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/video/clip/_/id/50709176/is-ladd-mcconkey-legit-fantasy-starter",
    "players": [
+    "Ladd McConkey"
+   ]
+  },
+  {
+   "headline": "Why Bucky Irving has earned matchup-proof fantasy status for Week 14",
+   "summary": "Why Bucky Irving has earned matchup-proof fantasy status for Week 14",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/video/clip/_/id/50709110/why-bucky-irving-earned-matchup-proof-fantasy-status-week-14",
+   "players": [
+    "Bucky Irving"
+   ]
+  },
+  {
+   "headline": "Why you should target Marcus Mariota as a fantasy QB streamer",
+   "summary": "Why you should target Marcus Mariota as a fantasy QB streamer",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/video/clip/_/id/50709053/why-target-marcus-mariota-fantasy-qb-streamer",
+   "players": [
+    "Jayden Daniels",
+    "Marcus Mariota"
+   ]
+  },
+  {
+   "headline": "Broncos push through grief, roll past Dolphins 41-10 as they pay tribute to Jamar Cain",
+   "summary": "\u2014 The Denver Broncos produced their best all-around game of the season Sunday, powering through heavy hearts and the Miami Dolphins alike for a resounding 41-10 victory while ",
+   "published": "2026-12-07",
+   "url": "http://www.espn.com/nfl/recap?gameId=401873103",
+   "players": []
+  },
+  {
+   "headline": "Brock Purdy caps whirlwind weekend by leading 49ers to win",
+   "summary": "Brock Purdy made it from the Bay Area to the East Coast after the birth of his daughter Friday night to lead the Niners to a win over the Giants.",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/nfl/story/_/id/50708996/brock-purdy-whirlwind-weekend-49ers-win-giants",
+   "players": [
+    "Brock Purdy"
+   ]
+  },
+  {
+   "headline": "Caleb Williams, Joe Burrow headline weatherproof Week 13 fashion",
+   "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+   "players": []
+  },
+  {
+   "headline": "Fantasy winners and losers: Tate, Odunze shine; Burrow flops, Gibbs injury scare",
+   "summary": "Carnell Tate and Rome Odunze propelled fantasy teams in Week 13, and Joe Burrow led the biggest disappointments.",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50707586/nfl-week-13-fantasy-football-winners-losers-injuries-rankings-more",
+   "players": [
+    "Cam Ward",
+    "Carnell Tate",
+    "Rome Odunze",
+    "Brock Purdy",
+    "Joe Burrow",
+    "Keenan Allen",
+    "Shedeur Sanders",
+    "Jordan Love",
+    "Matthew Golden",
+    "Christian Watson",
+    "D'Andre Swift",
+    "Trevor Lawrence",
+    "Mike Evans",
+    "Malik Nabers",
+    "Omarion Hampton",
+    "Chris Olave",
+    "Jahmyr Gibbs",
+    "Michael Penix Jr",
     "Jayden Daniels"
    ]
   },
   {
-   "headline": "Lions All-Pro OT Sewell believed to have MCL sprain but RB Gibbs (ankle) OK",
-   "summary": "Lions All-Pro offensive tackle Penei Sewell is believed to have suffered a sprained MCL, coach Dan Campbell said Sunday.",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury",
+   "headline": "Shedeur Sanders pays homage to dad, Deion, with high step in Browns' win",
+   "summary": "Shedeur Sanders paid homage to his father, Deion Sanders, with an impromptu high step as part of his 75-yard rushing effort in the Browns' victory.",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/nfl/story/_/id/50708715/shedeur-sanders-pays-homage-dad-deion-high-step-win",
    "players": [
-    "Penei Sewell",
-    "Jahmyr Gibbs"
+    "Shedeur Sanders"
    ]
   },
   {
-   "headline": "Falcons quarterback Michael Penix suffers shoulder injury against Lions",
-   "summary": "Falcons quarterback Michael Penix Jr. has been ruled out of Sunday's game against the Lions due to a left shoulder injury.",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/nfl/story/_/id/50704717/falcons-quarterback-michael-penix-suffers-shoulder-injury",
+   "headline": "Giants downplay Malik Nabers' sideline outburst in loss to 49ers",
+   "summary": "Giants receiver Malik Nabers was seen yelling in the direction of quarterback J.J. McCarthy and quarterbacks coach Brian Callahan during Sunday's loss to the 49ers. Those involved downplayed the situation after the game.",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/nfl/story/_/id/50708668/giants-downplay-malik-nabers-sideline-outburst-loss-49ers",
    "players": [
-    "Michael Penix Jr"
+    "Malik Nabers"
    ]
   },
   {
-   "headline": "Fantasy football flex and superflex rankings for Week 13",
-   "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/fantasy/football/story/_/id/50644681/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-   "players": []
-  },
-  {
-   "headline": "Bengals WR Tee Higgins a last-minute scratch vs. Browns, 2nd straight game out",
-   "summary": "Bengals wide receiver Tee Higgins was a last-minute scratch for Sunday's game against the Browns.",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/nfl/story/_/id/50703237/bengals-wr-tee-higgins-last-minute-scratch-browns",
+   "headline": "Chase Brown, Bengals acknowledge frustration with ground game stuck in neutral",
+   "summary": "After another lackluster rushing game, Bengals running back Chase Brown acknowledged a bit of frustration with his lack of touches.",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/nfl/story/_/id/50708534/chase-brown-bengals-say-rushing-attack-needs-better",
    "players": [
-    "Tee Higgins"
+    "Chase Brown"
    ]
   },
   {
-   "headline": "Schefter: Surgery could mean end of Deshaun Watson's playing career",
-   "summary": "Schefter: Surgery could mean end of Deshaun Watson's playing career",
+   "headline": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
+   "summary": "Cam Ward gave something for Titans fans to be excited about after throwing for 285 yards and two TDs while connecting on big plays with rookie Carnell Tate.",
    "published": "2026-12-06",
-   "url": "https://www.espn.com/video/clip/_/id/50702168/surgery-mean-end-deshaun-watson-playing-career",
+   "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
    "players": [
-    "Deshaun Watson"
+    "Cam Ward",
+    "Carnell Tate"
    ]
   },
   {
-   "headline": "Fantasy football rankings Week 13: PPR and superflex",
-   "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 13: Wide receiver",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648261/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 13: Running back",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648044/nfl-fantasy-football-rankings-2026-rb-running-back",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 13: D/ST",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648539/nfl-fantasy-football-rankings-2026-dst-defense",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 13: Quarterback",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50647884/nfl-fantasy-football-rankings-2026-qb-quarterback",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 13: Kicker",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648493/nfl-fantasy-football-rankings-2026-k-kicker",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 13: Tight end",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648358/nfl-fantasy-football-rankings-2026-te-tight-end",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 13: IDP",
-   "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648638/nfl-fantasy-football-rankings-2026-idp",
-   "players": []
-  },
-  {
-   "headline": "Falcons QB Michael Penix Jr. expected to start vs. Lions, sources say",
-   "summary": "Falcons quarterback Michael Penix Jr. will start against the Lions after a back injury popped up during the week and kept him out of practice Friday.",
-   "published": "2026-12-06",
-   "url": "https://www.espn.com/nfl/story/_/id/50701416/sources-falcons-qb-michael-penix-jr-set-start-vs-lions",
+   "headline": "Malik Mustapha, C.J. West exit Niners' win with injuries",
+   "summary": "Malik Mustapha (forearm) and defensive tackle C.J. West (knee) left Sunday's win against the New York Giants because of injuries and did not return.",
+   "published": "2026-12-07",
+   "url": "https://www.espn.com/nfl/story/_/id/50708134/malik-mustapha-cj-west-exit-niners-win-injuries",
    "players": [
-    "Michael Penix Jr"
+    "Malik Mustapha",
+    "CJ West"
    ]
+  },
+  {
+   "headline": "Why Michael Florio has mixed emotions about Omarion Hampton's Week 13",
+   "summary": "Why Michael Florio has mixed emotions about Omarion Hampton's Week 13",
+   "published": "2026-12-06",
+   "url": "https://www.espn.com/video/clip/_/id/50708060/why-michael-florio-mixed-emotions-omarion-hampton-week-13",
+   "players": [
+    "Omarion Hampton"
+   ]
+  },
+  {
+   "headline": "Florio: Croskey-Merritt has been an 'unsung hero' last several weeks",
+   "summary": "Florio: Croskey-Merritt has been an 'unsung hero' last several weeks",
+   "published": "2026-12-06",
+   "url": "https://www.espn.com/video/clip/_/id/50707662/croskey-merritt-unsung-hero-last-several-weeks",
+   "players": [
+    "Jacory Croskey-Merritt"
+   ]
+  },
+  {
+   "headline": "49ers poke fun at Giants multiple times to headline NFL Week 13 trolls",
+   "summary": "NFL teams remained petty in Week 13, led by multiple posts from the San Francisco 49ers aimed at the New York Giants.",
+   "published": "2026-12-06",
+   "url": "https://www.espn.com/nfl/story/_/id/50707547/nfl-week-13-trolls",
+   "players": []
+  },
+  {
+   "headline": "Why Eric Moody is excited about Cam Ward, Carnell Tate moving forward",
+   "summary": "Why Eric Moody is excited about Cam Ward, Carnell Tate moving forward",
+   "published": "2026-12-06",
+   "url": "https://www.espn.com/video/clip/_/id/50707490/why-eric-moody-excited-cam-ward-carnell-tate-moving-forward",
+   "players": [
+    "Cam Ward",
+    "Carnell Tate"
+   ]
+  },
+  {
+   "headline": "Jordan Love's 344 yards and 3 TDs lift the Packers over the reeling Saints, 33-20",
+   "summary": "\u2014 Green Bay Packers coach Matt LaFleur was relieved \u2014 but not entirely pleased \u2014 by the way his team looked against a struggling New Orleans Saints team that has come under intense criticism from its own fans.",
+   "published": "2026-12-06",
+   "url": "http://www.espn.com/nfl/recap?gameId=401873099",
+   "players": []
+  },
+  {
+   "headline": "Eric Moody: You never bench a guy like Ja'Marr Chase in fantasy",
+   "summary": "Eric Moody: You never bench a guy like Ja'Marr Chase in fantasy",
+   "published": "2026-12-06",
+   "url": "https://www.espn.com/video/clip/_/id/50707106/never-bench-guy-jamarr-chase-fantasy",
+   "players": [
+    "Ja'Marr Chase"
+   ]
+  },
+  {
+   "headline": "Washington Commanders vs. Tennessee Titans Game Highlights",
+   "summary": "Washington Commanders vs. Tennessee Titans Game Highlights",
+   "published": "2026-12-06",
+   "url": "https://www.espn.com/video/clip/_/id/50707093/washington-commanders-vs-tennessee-titans-game-highlights",
+   "players": [
+    "Marcus Mariota",
+    "Jacory Croskey-Merritt",
+    "Cam Ward"
+   ]
+  },
+  {
+   "headline": "Shedeur Sanders throws 2 TD passes and Browns sack Joe Burrow 5 times in 27-10 win over Bengals",
+   "summary": "\u2014 If the Cleveland Browns were hoping to cheer up Deshaun Watson with a get-well-soon gift, Sunday's 27-10 victory over the Cincinnati Bengals was a good start.",
+   "published": "2026-12-07",
+   "url": "http://www.espn.com/nfl/recap?gameId=401873097",
+   "players": []
+  },
+  {
+   "headline": "Caleb Williams passes for 3 TDs in rainy conditions as the Bears beat the Jaguars 27-9",
+   "summary": "\u2014 Playing another division leader in the rain, Caleb Williams and Co. stuck to their usual winning formula.",
+   "published": "2026-12-07",
+   "url": "http://www.espn.com/nfl/recap?gameId=401873100",
+   "players": []
   }
  ]
 }
