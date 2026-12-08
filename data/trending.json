@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-12-08T00:19:45+00:00",
+ "fetched_at": "2026-12-08T07:59:42+00:00",
  "adds": [
   {
    "name": "Pat Bryant",
-   "count": 342904
+   "count": 547568
   },
   {
    "name": "Sione Vaki",
-   "count": 274456
-  },
-  {
-   "name": "Emanuel Wilson",
-   "count": 189954
+   "count": 453572
   },
   {
    "name": "Shedeur Sanders",
-   "count": 150536
+   "count": 209504
+  },
+  {
+   "name": "Emanuel Wilson",
+   "count": 187065
   },
   {
    "name": "Cleveland Browns",
-   "count": 66626
-  },
-  {
-   "name": "Eli Raridon",
-   "count": 60039
-  },
-  {
-   "name": "Cooper Kupp",
-   "count": 56730
-  },
-  {
-   "name": "Isiah Pacheco",
-   "count": 45224
-  },
-  {
-   "name": "Keenan Allen",
-   "count": 42004
-  },
-  {
-   "name": "Darren Waller",
-   "count": 41571
-  },
-  {
-   "name": "Devaughn Vele",
-   "count": 35490
+   "count": 153692
   },
   {
    "name": "AJ Barner",
-   "count": 32898
+   "count": 80340
   },
   {
-   "name": "Kedon Slovis",
-   "count": 30866
+   "name": "Isiah Pacheco",
+   "count": 73120
   },
   {
-   "name": "Devin Singletary",
-   "count": 30699
+   "name": "Eli Raridon",
+   "count": 69685
   },
   {
-   "name": "RJ Harvey",
-   "count": 28952
+   "name": "Darren Waller",
+   "count": 65709
   },
   {
-   "name": "Jason Myers",
-   "count": 25625
-  },
-  {
-   "name": "Fernando Mendoza",
-   "count": 22168
-  },
-  {
-   "name": "Kirk Cousins",
-   "count": 21592
+   "name": "Matt Gay",
+   "count": 56135
   },
   {
    "name": "Audric Estime",
-   "count": 21465
+   "count": 54801
   },
   {
-   "name": "Marcus Mariota",
-   "count": 21096
+   "name": "Fernando Mendoza",
+   "count": 51768
+  },
+  {
+   "name": "Keenan Allen",
+   "count": 50668
+  },
+  {
+   "name": "Devaughn Vele",
+   "count": 46235
+  },
+  {
+   "name": "Las Vegas Raiders",
+   "count": 42912
   },
   {
    "name": "Chicago Bears",
-   "count": 20874
+   "count": 38941
+  },
+  {
+   "name": "RJ Harvey",
+   "count": 34400
+  },
+  {
+   "name": "Kedon Slovis",
+   "count": 31100
   },
   {
    "name": "Cade Otton",
-   "count": 19440
+   "count": 28794
   },
   {
-   "name": "Marvin Harrison Jr.",
-   "count": 18888
+   "name": "Kirk Cousins",
+   "count": 28744
   },
   {
-   "name": "Bo Nix",
-   "count": 18210
+   "name": "Devin Singletary",
+   "count": 28323
   },
   {
-   "name": "Jerry Jeudy",
-   "count": 18153
+   "name": "Cooper Kupp",
+   "count": 27990
+  },
+  {
+   "name": "Michael Mayer",
+   "count": 27036
+  },
+  {
+   "name": "Jacksonville Jaguars",
+   "count": 24918
+  },
+  {
+   "name": "Justice Hill",
+   "count": 24597
   }
  ]
 }
