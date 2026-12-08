@@ -1,14 +1,23 @@
 {
- "fetched_at": "2026-12-07T01:39:02+00:00",
+ "fetched_at": "2026-12-08T00:19:45+00:00",
  "week": 13,
  "games": [
   {
-   "name": "HOU @ PIT",
-   "status": "In Progress",
-   "date": "2026-12-07",
+   "name": "DAL @ SEA",
+   "status": "Scheduled",
+   "date": "2026-12-08",
    "score": {
-    "PIT": "0",
-    "HOU": "0"
+    "SEA": "0",
+    "DAL": "0"
+   }
+  },
+  {
+   "name": "KC @ LAR",
+   "status": "Final",
+   "date": "2026-12-04",
+   "score": {
+    "LAR": "10",
+    "KC": "17"
    }
   },
   {
@@ -111,21 +120,12 @@
    }
   },
   {
-   "name": "KC @ LAR",
+   "name": "HOU @ PIT",
    "status": "Final",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "score": {
-    "LAR": "10",
-    "KC": "17"
-   }
-  },
-  {
-   "name": "DAL @ SEA",
-   "status": "Scheduled",
-   "date": "2026-12-08",
-   "score": {
-    "SEA": "0",
-    "DAL": "0"
+    "PIT": "13",
+    "HOU": "10"
    }
   }
  ]
