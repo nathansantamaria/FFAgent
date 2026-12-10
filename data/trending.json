@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-12-09T15:43:15+00:00",
+ "fetched_at": "2026-12-10T01:17:03+00:00",
  "adds": [
   {
    "name": "Sione Vaki",
-   "count": 2288916
-  },
-  {
-   "name": "Pat Bryant",
-   "count": 1589896
+   "count": 1853187
   },
   {
    "name": "Cleveland Browns",
-   "count": 1443183
+   "count": 1176973
+  },
+  {
+   "name": "Pat Bryant",
+   "count": 1064168
   },
   {
    "name": "Shedeur Sanders",
-   "count": 644144
+   "count": 544600
   },
   {
    "name": "Audric Estime",
-   "count": 576210
+   "count": 524817
   },
   {
    "name": "Matt Gay",
-   "count": 550675
+   "count": 524670
   },
   {
    "name": "Darren Waller",
-   "count": 540378
-  },
-  {
-   "name": "Emanuel Wilson",
-   "count": 425961
+   "count": 499788
   },
   {
    "name": "Fernando Mendoza",
-   "count": 422832
+   "count": 419664
   },
   {
    "name": "Las Vegas Raiders",
-   "count": 378552
+   "count": 416496
+  },
+  {
+   "name": "Emanuel Wilson",
+   "count": 415854
   },
   {
    "name": "Isiah Pacheco",
-   "count": 375264
+   "count": 399472
   },
   {
    "name": "Jacksonville Jaguars",
-   "count": 225540
+   "count": 256008
   },
   {
    "name": "Eli Raridon",
-   "count": 217140
+   "count": 215502
   },
   {
    "name": "Cairo Santos",
-   "count": 190218
-  },
-  {
-   "name": "Xavier Restrepo",
-   "count": 189632
-  },
-  {
-   "name": "Seattle Seahawks",
-   "count": 186188
-  },
-  {
-   "name": "Brenton Strange",
-   "count": 167130
-  },
-  {
-   "name": "Chicago Bears",
-   "count": 164180
-  },
-  {
-   "name": "Devaughn Vele",
-   "count": 160118
-  },
-  {
-   "name": "AJ Barner",
-   "count": 148974
-  },
-  {
-   "name": "Justin Tucker",
-   "count": 144516
-  },
-  {
-   "name": "Konata Mumpfield",
-   "count": 134307
+   "count": 202307
   },
   {
    "name": "Jordan Addison",
-   "count": 134298
+   "count": 193815
+  },
+  {
+   "name": "Brenton Strange",
+   "count": 178749
+  },
+  {
+   "name": "Xavier Restrepo",
+   "count": 171488
+  },
+  {
+   "name": "Seattle Seahawks",
+   "count": 166144
+  },
+  {
+   "name": "Konata Mumpfield",
+   "count": 157914
+  },
+  {
+   "name": "Justin Tucker",
+   "count": 155790
+  },
+  {
+   "name": "Omar Cooper Jr.",
+   "count": 151208
+  },
+  {
+   "name": "Devaughn Vele",
+   "count": 148785
+  },
+  {
+   "name": "AJ Barner",
+   "count": 125316
   },
   {
    "name": "Michael Mayer",
-   "count": 130302
+   "count": 118818
   },
   {
-   "name": "Bryce Young",
-   "count": 130024
+   "name": "Caleb Douglas",
+   "count": 113584
   }
  ]
 }
