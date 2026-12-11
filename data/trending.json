@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-12-10T01:17:03+00:00",
+ "fetched_at": "2026-12-11T04:09:30+00:00",
  "adds": [
   {
    "name": "Sione Vaki",
-   "count": 1853187
+   "count": 391902
   },
   {
    "name": "Cleveland Browns",
-   "count": 1176973
-  },
-  {
-   "name": "Pat Bryant",
-   "count": 1064168
-  },
-  {
-   "name": "Shedeur Sanders",
-   "count": 544600
-  },
-  {
-   "name": "Audric Estime",
-   "count": 524817
-  },
-  {
-   "name": "Matt Gay",
-   "count": 524670
-  },
-  {
-   "name": "Darren Waller",
-   "count": 499788
-  },
-  {
-   "name": "Fernando Mendoza",
-   "count": 419664
-  },
-  {
-   "name": "Las Vegas Raiders",
-   "count": 416496
-  },
-  {
-   "name": "Emanuel Wilson",
-   "count": 415854
+   "count": 326529
   },
   {
    "name": "Isiah Pacheco",
-   "count": 399472
+   "count": 302208
   },
   {
-   "name": "Jacksonville Jaguars",
-   "count": 256008
+   "name": "Matt Gay",
+   "count": 275525
   },
   {
-   "name": "Eli Raridon",
-   "count": 215502
+   "name": "Fernando Mendoza",
+   "count": 206800
   },
   {
-   "name": "Cairo Santos",
-   "count": 202307
+   "name": "Las Vegas Raiders",
+   "count": 197184
+  },
+  {
+   "name": "Shedeur Sanders",
+   "count": 177296
+  },
+  {
+   "name": "Pat Bryant",
+   "count": 174120
   },
   {
    "name": "Jordan Addison",
-   "count": 193815
+   "count": 160362
+  },
+  {
+   "name": "Darren Waller",
+   "count": 156078
+  },
+  {
+   "name": "Audric Estime",
+   "count": 142476
+  },
+  {
+   "name": "Cairo Santos",
+   "count": 129878
   },
   {
    "name": "Brenton Strange",
-   "count": 178749
-  },
-  {
-   "name": "Xavier Restrepo",
-   "count": 171488
-  },
-  {
-   "name": "Seattle Seahawks",
-   "count": 166144
-  },
-  {
-   "name": "Konata Mumpfield",
-   "count": 157914
-  },
-  {
-   "name": "Justin Tucker",
-   "count": 155790
+   "count": 128862
   },
   {
    "name": "Omar Cooper Jr.",
-   "count": 151208
+   "count": 123896
   },
   {
-   "name": "Devaughn Vele",
-   "count": 148785
+   "name": "Justin Tucker",
+   "count": 123444
+  },
+  {
+   "name": "Eli Raridon",
+   "count": 114415
+  },
+  {
+   "name": "Jacksonville Jaguars",
+   "count": 106662
+  },
+  {
+   "name": "Konata Mumpfield",
+   "count": 95445
+  },
+  {
+   "name": "Tyler Higbee",
+   "count": 93663
+  },
+  {
+   "name": "Dylan Sampson",
+   "count": 88710
+  },
+  {
+   "name": "Tre Tucker",
+   "count": 65352
+  },
+  {
+   "name": "Detroit Lions",
+   "count": 63063
+  },
+  {
+   "name": "Emanuel Wilson",
+   "count": 62766
+  },
+  {
+   "name": "Keaton Mitchell",
+   "count": 62613
   },
   {
    "name": "AJ Barner",
-   "count": 125316
-  },
-  {
-   "name": "Michael Mayer",
-   "count": 118818
-  },
-  {
-   "name": "Caleb Douglas",
-   "count": 113584
+   "count": 61950
   }
  ]
 }

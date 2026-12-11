@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-10T01:17:03+00:00",
+ "fetched_at": "2026-12-11T04:09:30+00:00",
  "week": 14,
  "games": [
   {
    "name": "MIN @ NE",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-12-11",
    "score": {
-    "NE": "0",
-    "MIN": "0"
+    "NE": "9",
+    "MIN": "10"
    }
   },
   {
