@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T04:09:30+00:00",
+ "fetched_at": "2026-12-12T03:57:20+00:00",
  "league_id": "1400160155982639104",
  "week": 14,
  "standings": [
@@ -32,49 +32,49 @@
    "waiver_position": 4
   },
   {
-   "team": "BmoreKidd",
-   "wins": 5,
-   "losses": 8,
-   "pf": 1706.54,
-   "waiver_position": 5
-  },
-  {
    "team": "Run@TellThat",
    "wins": 7,
    "losses": 6,
    "pf": 1685.86,
-   "waiver_position": 6
+   "waiver_position": 5
   },
   {
    "team": "Artificial Domination",
    "wins": 7,
    "losses": 6,
    "pf": 1727.52,
-   "waiver_position": 7
+   "waiver_position": 6
   },
   {
    "team": "BitcoinBucs",
    "wins": 7,
    "losses": 6,
    "pf": 1771.38,
-   "waiver_position": 8
+   "waiver_position": 7
   },
   {
    "team": "jaybeezy2ezy",
    "wins": 12,
    "losses": 1,
    "pf": 2107.46,
-   "waiver_position": 9
+   "waiver_position": 8
   },
   {
    "team": "JMann60",
    "wins": 7,
    "losses": 6,
    "pf": 1762.26,
+   "waiver_position": 9
+  },
+  {
+   "team": "BmoreKidd",
+   "wins": 5,
+   "losses": 8,
+   "pf": 1706.54,
    "waiver_position": 10
   }
  ],
- "my_waiver_position": 7,
+ "my_waiver_position": 6,
  "my_team": "Artificial Domination",
  "my_roster": [
   "Brandon Aubrey",
@@ -260,7 +260,7 @@
    "Jaylen Warren",
    "Josh Downs",
    "C.J. Stroud",
-   "Pittsburgh Steelers"
+   "Jacksonville Jaguars"
   ],
   "BitcoinBucs": [
    "Rome Odunze",
