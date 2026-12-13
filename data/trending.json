@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-12-12T03:57:20+00:00",
+ "fetched_at": "2026-12-13T02:33:53+00:00",
  "adds": [
   {
    "name": "Raheim Sanders",
-   "count": 294664
+   "count": 533864
   },
   {
    "name": "Dylan Sampson",
-   "count": 248125
-  },
-  {
-   "name": "Sione Vaki",
-   "count": 149632
-  },
-  {
-   "name": "Isiah Pacheco",
-   "count": 125184
-  },
-  {
-   "name": "Cleveland Browns",
-   "count": 81865
+   "count": 213990
   },
   {
    "name": "Brenton Strange",
-   "count": 81648
+   "count": 79848
   },
   {
-   "name": "Matt Gay",
-   "count": 63360
+   "name": "Isiah Pacheco",
+   "count": 58824
+  },
+  {
+   "name": "Sione Vaki",
+   "count": 57078
+  },
+  {
+   "name": "Cleveland Browns",
+   "count": 52591
   },
   {
    "name": "Fernando Mendoza",
-   "count": 62880
-  },
-  {
-   "name": "Jaylen Wright",
-   "count": 62674
-  },
-  {
-   "name": "Las Vegas Raiders",
-   "count": 57462
+   "count": 43624
   },
   {
    "name": "Omar Cooper Jr.",
-   "count": 56040
+   "count": 41416
+  },
+  {
+   "name": "Matt Gay",
+   "count": 39760
+  },
+  {
+   "name": "Las Vegas Raiders",
+   "count": 38088
+  },
+  {
+   "name": "Jaylen Wright",
+   "count": 36986
   },
   {
    "name": "Shedeur Sanders",
-   "count": 54704
-  },
-  {
-   "name": "Audric Estime",
-   "count": 49782
-  },
-  {
-   "name": "Pat Bryant",
-   "count": 48584
-  },
-  {
-   "name": "Darren Waller",
-   "count": 44694
+   "count": 35648
   },
   {
    "name": "Konata Mumpfield",
-   "count": 41895
-  },
-  {
-   "name": "Tyler Higbee",
-   "count": 37926
-  },
-  {
-   "name": "Cairo Santos",
-   "count": 34377
-  },
-  {
-   "name": "Jacksonville Jaguars",
-   "count": 33138
-  },
-  {
-   "name": "Justin Tucker",
-   "count": 32754
-  },
-  {
-   "name": "Keaton Mitchell",
-   "count": 29925
+   "count": 34137
   },
   {
    "name": "Tre Tucker",
-   "count": 29166
+   "count": 33270
+  },
+  {
+   "name": "Pat Bryant",
+   "count": 31768
+  },
+  {
+   "name": "Cade Otton",
+   "count": 30624
   },
   {
    "name": "Emanuel Wilson",
-   "count": 28791
+   "count": 26937
+  },
+  {
+   "name": "Xavier Hutchinson",
+   "count": 25340
+  },
+  {
+   "name": "Jacksonville Jaguars",
+   "count": 23070
+  },
+  {
+   "name": "Cairo Santos",
+   "count": 22729
+  },
+  {
+   "name": "Xavier Restrepo",
+   "count": 22204
+  },
+  {
+   "name": "Justin Tucker",
+   "count": 21522
   },
   {
    "name": "Michael Mayer",
-   "count": 28278
+   "count": 21321
   },
   {
-   "name": "AJ Barner",
-   "count": 24384
+   "name": "Tyler Higbee",
+   "count": 20952
+  },
+  {
+   "name": "Darren Waller",
+   "count": 20493
   }
  ]
 }

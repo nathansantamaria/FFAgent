@@ -1,6 +1,13 @@
 {
- "fetched_at": "2026-12-12T03:57:20+00:00",
+ "fetched_at": "2026-12-13T02:33:53+00:00",
  "articles": [
+  {
+   "headline": "Fantasy football rankings Week 14: PPR and superflex",
+   "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
+   "published": "2026-12-13",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
+   "players": []
+  },
   {
    "headline": "Fantasy football Week 14 inactives: Who's in and who's out?",
    "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
@@ -37,6 +44,186 @@
    ]
   },
   {
+   "headline": "Isiah Pacheco set to make Lions debut; OT Penei Sewell on IR",
+   "summary": "Lions activate Isiah Pacheco and place OT Penei Sewell on injured reserve because of a sprained MCL.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/nfl/story/_/id/50764510/isiah-pacheco-set-make-lions-debut-ot-penei-sewell-ir",
+   "players": [
+    "Isiah Pacheco",
+    "Penei Sewell"
+   ]
+  },
+  {
+   "headline": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
+   "summary": "Jaguars WR Parker Washington will not play Monday night because of a shoulder injury, while new RB acquisition J.K. Dobbins will see action vs. the Steelers.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
+   "players": [
+    "Parker Washington",
+    "JK Dobbins",
+    "Bhayshul Tuten"
+   ]
+  },
+  {
+   "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
+   "summary": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
+   "players": []
+  },
+  {
+   "headline": "Former Florida RB Chris Rainey arrested on battery charges",
+   "summary": "Former NFL running back and Florida standout Chris Rainey was arrested earlier this week on two counts of battery amid concerns about possible CTE symptoms.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/college-football/story/_/id/50762663/former-florida-rb-chris-rainey-arrested-battery-charges",
+   "players": []
+  },
+  {
+   "headline": "Fantasy football rankings for Week 14: Running back",
+   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711881/nfl-fantasy-football-rankings-2026-rb-running-back",
+   "players": []
+  },
+  {
+   "headline": "Fantasy football rankings for Week 14: D/ST",
+   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50712074/nfl-fantasy-football-rankings-2026-dst-defense",
+   "players": []
+  },
+  {
+   "headline": "Fantasy football rankings for Week 14: Wide receiver",
+   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711916/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+   "players": []
+  },
+  {
+   "headline": "Fantasy football rankings for Week 14: Tight end",
+   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711961/nfl-fantasy-football-rankings-2026-te-tight-end",
+   "players": []
+  },
+  {
+   "headline": "Fantasy football rankings for Week 14: Quarterback",
+   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711811/nfl-fantasy-football-rankings-2026-qb-quarterback",
+   "players": []
+  },
+  {
+   "headline": "Fantasy football rankings for Week 14: Kicker",
+   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50712030/nfl-fantasy-football-rankings-2026-k-kicker",
+   "players": []
+  },
+  {
+   "headline": "Fantasy football rankings for Week 14: IDP",
+   "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50718552/nfl-fantasy-football-rankings-2026-idp",
+   "players": []
+  },
+  {
+   "headline": "Fantasy football flex and superflex rankings for Week 14",
+   "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50723950/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+   "players": []
+  },
+  {
+   "headline": "Commanders WR Brandon Aiyuk not activated ahead of Texans game",
+   "summary": "Wide receiver Brandon Aiyuk will not be called up from the Commanders' practice squad for Sunday's game against the Texans, delaying his debut with Washington by at least another week.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/nfl/story/_/id/50760711/brandon-aiyuk-activated-vs-texans-sources-say",
+   "players": [
+    "Brandon Aiyuk"
+   ]
+  },
+  {
+   "headline": "Oklahoma State's Drew Mestemaker, projected QB1, declaring for NFL draft",
+   "summary": "Oklahoma State quarterback Drew Mestemaker is declaring for the 2027 NFL draft, he told ESPN, and he will loom as the favorite to be the top QB taken.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/nfl/story/_/id/50759288/oklahoma-state-mestemaker-projected-qb1-entering-nfl-draft",
+   "players": [
+    "Drew Mestemaker"
+   ]
+  },
+  {
+   "headline": "ESPN survey: How fans handle multiple Super Bowl losses through heartbreak, humor",
+   "summary": "Fans of the Falcons, Vikings, Bills, Bengals and Panthers share their hard-luck tales of championship disappointment.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/nfl/story/_/id/50744251/super-bowl-losses-vikings-bengals-bills-falcons-panthers",
+   "players": []
+  },
+  {
+   "headline": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+   "summary": "Packers upset win over the Bills? Rushing touchdown for Anthony Richardson? 100 receiving yards for Josh Downs? Let's predict 15 things.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
+   "players": []
+  },
+  {
+   "headline": "ESPN's NFL cornerback scores: What to know for the new coverage metrics, stats",
+   "summary": "ESPN's cornerback scores grade positioning before the throw, ability to deter targets and what happens when the ball comes in a CB's direction.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/nfl/story/_/id/50734997/cornerback-scores-new-coverage-metrics-stats-positioning",
+   "players": []
+  },
+  {
+   "headline": "Is Aaron Donald's return meeting his expectations?",
+   "summary": "\"It wasn't what I expected, but I'm enjoying it,\" says the Rams pass rusher after playing in 10 games so far this season.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/nfl/story/_/id/50741921/aaron-donald-return-meeting-expectations-week-14",
+   "players": [
+    "Aaron Donald",
+    "Myles Garrett"
+   ]
+  },
+  {
+   "headline": "How Rome Odunze's rise unlocked a new ceiling for Caleb Williams, Bears offense",
+   "summary": "The 24-year-old's surge in production marks the arrival of what Chicago had always hoped for -- a QB-WR duo defenses must fear.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/nfl/story/_/id/50754946/rome-odunze-caleb-williams-bears-go-wr",
+   "players": [
+    "Rome Odunze",
+    "Caleb Williams"
+   ]
+  },
+  {
+   "headline": "Despite contention for No. 1 pick, Titans backing Cam Ward",
+   "summary": "Titans' GM Mike Borgonzi doubled down on his commitment to Ward claiming he is their guy going forward.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/nfl/story/_/id/50741962/despite-contention-nfl-draft-no-1-pick-titans-back-qb-cam-ward",
+   "players": [
+    "Cam Ward"
+   ]
+  },
+  {
+   "headline": "How Chiefs defense has overtaken Vikings Seahawks as NFL's best",
+   "summary": "Kansas City entered Week 14 with the league's best defense in several categories.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/nfl/story/_/id/50745197/chiefs-defense-nfl-best-vikings-seahawks",
+   "players": [
+    "Mansoor Delane",
+    "George Karlaftis",
+    "Nohl Williams",
+    "Alohi Gilman"
+   ]
+  },
+  {
+   "headline": "Where Raiders RB Ashton Jeanty has excelled -- and struggled -- in 2026",
+   "summary": "The Las Vegas running back has had an impressive season as a receiver. But can he improve on the ground?",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/nfl/story/_/id/50747122/las-vegas-raiders-ashton-jeanty-rushing-receiving-2026",
+   "players": [
+    "Ashton Jeanty"
+   ]
+  },
+  {
    "headline": "Can the Seahawks' run game hit its stride with Zach Charbonnet?",
    "summary": "With the return of OL Quenton Nelson, Charbonnet had a career performance vs. Dallas. Can the run game success continue for Seattle?",
    "published": "2026-12-11",
@@ -46,13 +233,6 @@
     "Zach Charbonnet",
     "Quenton Nelson"
    ]
-  },
-  {
-   "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
-   "summary": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
-   "players": []
   },
   {
    "headline": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
@@ -91,7 +271,7 @@
   {
    "headline": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
    "summary": "Bears running back D'Andre Swift is listed as questionable to play against the Dolphins after being a limited participant in practice all week. Nickel cornerback Kyler Gordon will make his return after missing the past three games.",
-   "published": "2026-12-11",
+   "published": "2026-12-12",
    "url": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
    "players": [
     "D'Andre Swift",
@@ -113,9 +293,16 @@
    ]
   },
   {
+   "headline": "How fans handle Super Bowl losses",
+   "summary": "Here's how fans from the Bengals, Vikings, Panthers, Bills and Falcons handle rooting for a franchise without a Super Bowl win.",
+   "published": "2026-12-12",
+   "url": "https://www.espn.com/video/clip/_/id/50753798/how-fans-handle-super-bowl-losses",
+   "players": []
+  },
+  {
    "headline": "Week 14 betting preview: Analysis, best bets, TD predictions for Sunday",
    "summary": "Our experts offer picks for Chiefs-Bengals and 49ers-Rams, and bet on a productive return for Brock Bowers.",
-   "published": "2026-12-11",
+   "published": "2026-12-12",
    "url": "https://www.espn.com/fantasy/football/story/_/id/50751813/week-14-nfl-odds-touchdown-props-best-bets-sunday-games",
    "players": []
   },
@@ -178,191 +365,6 @@
    "url": "https://www.espn.com/nfl/story/_/id/50753108/jaxson-dart-return-highly-unlikely-season",
    "players": [
     "Jaxson Dart"
-   ]
-  },
-  {
-   "headline": "Falcons sign K Jake Moody to 2-year extension",
-   "summary": "The Falcons have signed kicker Jake Moody to a two-year extension. Moody joined the team in November.",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/nfl/story/_/id/50752803/falcons-sign-k-jake-moody-2-year-extension",
-   "players": [
-    "Jake Moody"
-   ]
-  },
-  {
-   "headline": "Stephen A.: Belichick and Jerry Jones would be a 'marriage made in heaven'",
-   "summary": "Stephen A.: Belichick and Jerry Jones would be a 'marriage made in heaven'",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/video/clip/_/id/50752584/belichick-jerry-jones-marriage-made-heaven",
-   "players": []
-  },
-  {
-   "headline": "What is Justin Jefferson's fantasy ceiling with Kirk Cousins?",
-   "summary": "What is Justin Jefferson's fantasy ceiling with Kirk Cousins?",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/video/clip/_/id/50752400/what-justin-jefferson-fantasy-ceiling-kirk-cousins",
-   "players": [
-    "Justin Jefferson"
-   ]
-  },
-  {
-   "headline": "Why Field Yates expects Josh Jacobs' best game of the season vs. Bills",
-   "summary": "Why Field Yates expects Josh Jacobs' best game of the season vs. Bills  ",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/video/clip/_/id/50752389/why-field-yates-expects-josh-jacobs-best-game-season-vs-bills",
-   "players": [
-    "Josh Jacobs"
-   ]
-  },
-  {
-   "headline": "Mike Clay: Travis Etienne Jr. has to show something vs. Panthers",
-   "summary": "Mike Clay: Travis Etienne Jr. has to show something vs. Panthers",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/video/clip/_/id/50752382/travis-etienne-jr-show-vs-panthers",
-   "players": [
-    "Travis Etienne Jr"
-   ]
-  },
-  {
-   "headline": "Why Mike Clay has a lot of concern about Malik Nabers in Week 14",
-   "summary": "Why Mike Clay has a lot of concern about Malik Nabers in Week 14",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/video/clip/_/id/50752380/why-mike-clay-lot-concern-malik-nabers-week-14",
-   "players": [
-    "Malik Nabers"
-   ]
-  },
-  {
-   "headline": "Why Mike Clay sees Emeka Egbuka as a solid flex option in Week 14",
-   "summary": "Why Mike Clay sees Emeka Egbuka as a solid flex option in Week 14",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/video/clip/_/id/50752375/why-mike-clay-sees-emeka-egbuka-solid-flex-option-week-14",
-   "players": [
-    "Emeka Egbuka"
-   ]
-  },
-  {
-   "headline": "Skip Bayless: Shedeur Sanders is the biggest draft steal since Tom Brady",
-   "summary": "Skip Bayless: Shedeur Sanders is the biggest draft steal since Tom Brady",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/video/clip/_/id/50752373/shedeur-sanders-biggest-draft-steal-tom-brady",
-   "players": [
-    "Shedeur Sanders"
-   ]
-  },
-  {
-   "headline": "LB Bobby Wagner joins Lions' active roster, to play vs. Titans",
-   "summary": "Veteran linebacker Bobby Wagner has been added to the Lions' active roster and will play in Sunday's game against the Titans.",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/nfl/story/_/id/50752239/source-lions-sign-lb-bobby-wagner-active-roster",
-   "players": [
-    "Bobby Wagner"
-   ]
-  },
-  {
-   "headline": "Stephen A.: 'I believe in Caleb Williams against anybody'",
-   "summary": "Stephen A.: 'I believe in Caleb Williams against anybody'",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/video/clip/_/id/50752235/believe-caleb-williams-anybody",
-   "players": [
-    "Caleb Williams"
-   ]
-  },
-  {
-   "headline": "Fantasy football flex and superflex rankings for Week 14",
-   "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/fantasy/football/story/_/id/50723950/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings Week 14: PPR and superflex",
-   "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 14: Running back",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711881/nfl-fantasy-football-rankings-2026-rb-running-back",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 14: Wide receiver",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711916/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 14: Quarterback",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711811/nfl-fantasy-football-rankings-2026-qb-quarterback",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 14: Tight end",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711961/nfl-fantasy-football-rankings-2026-te-tight-end",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 14: D/ST",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50712074/nfl-fantasy-football-rankings-2026-dst-defense",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 14: Kicker",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50712030/nfl-fantasy-football-rankings-2026-k-kicker",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 14: IDP",
-   "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50718552/nfl-fantasy-football-rankings-2026-idp",
-   "players": []
-  },
-  {
-   "headline": "Why Whitner says Vikings aren't a Super Bowl threat with Kirk Cousins",
-   "summary": "Why Whitner says Vikings aren't a Super Bowl threat with Kirk Cousins",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/video/clip/_/id/50751887/why-whitner-says-vikings-super-bowl-threat-kirk-cousins",
-   "players": [
-    "Donte Whitner",
-    "Kirk Cousins"
-   ]
-  },
-  {
-   "headline": "Fantasy football Knockout league: 4-team rankings for leagues starting Week 15",
-   "summary": "Rankings for knockout leagues, where the lowest-scoring team is eliminated and the last team standing wins.",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/fantasy/football/story/_/id/49309401/fantasy-football-knockout-rankings-top-200",
-   "players": []
-  },
-  {
-   "headline": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
-   "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
-   "players": []
-  },
-  {
-   "headline": "Orlovsky doesn't expect Patriots to make playoffs with 'stagnant' offense",
-   "summary": "Orlovsky doesn't expect Patriots to make playoffs with 'stagnant' offense",
-   "published": "2026-12-11",
-   "url": "https://www.espn.com/video/clip/_/id/50751522/orlovsky-expect-patriots-make-playoffs-stagnant-offense",
-   "players": [
-    "Tommy DeVito",
-    "Drake Maye"
    ]
   }
  ]
