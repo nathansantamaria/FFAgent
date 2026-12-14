@@ -1,7 +1,124 @@
 {
- "fetched_at": "2026-12-13T02:33:53+00:00",
+ "fetched_at": "2026-12-14T02:20:38+00:00",
  "week": 14,
  "games": [
+  {
+   "name": "BUF @ GB",
+   "status": "In Progress",
+   "date": "2026-12-14",
+   "score": {
+    "GB": "10",
+    "BUF": "7"
+   }
+  },
+  {
+   "name": "KC @ CIN",
+   "status": "Final",
+   "date": "2026-12-13",
+   "score": {
+    "CIN": "30",
+    "KC": "20"
+   }
+  },
+  {
+   "name": "ATL @ CLE",
+   "status": "Final",
+   "date": "2026-12-13",
+   "score": {
+    "CLE": "27",
+    "ATL": "13"
+   }
+  },
+  {
+   "name": "TEN @ DET",
+   "status": "Final",
+   "date": "2026-12-13",
+   "score": {
+    "DET": "31",
+    "TEN": "24"
+   }
+  },
+  {
+   "name": "CHI @ MIA",
+   "status": "Final",
+   "date": "2026-12-13",
+   "score": {
+    "MIA": "23",
+    "CHI": "29"
+   }
+  },
+  {
+   "name": "DEN @ NYJ",
+   "status": "Final",
+   "date": "2026-12-13",
+   "score": {
+    "NYJ": "22",
+    "DEN": "24"
+   }
+  },
+  {
+   "name": "IND @ PHI",
+   "status": "Final",
+   "date": "2026-12-13",
+   "score": {
+    "PHI": "0",
+    "IND": "27"
+   }
+  },
+  {
+   "name": "HOU @ WSH",
+   "status": "Final",
+   "date": "2026-12-13",
+   "score": {
+    "WSH": "22",
+    "HOU": "19"
+   }
+  },
+  {
+   "name": "NO @ CAR",
+   "status": "Final",
+   "date": "2026-12-13",
+   "score": {
+    "CAR": "52",
+    "NO": "35"
+   }
+  },
+  {
+   "name": "TB @ BAL",
+   "status": "Final",
+   "date": "2026-12-13",
+   "score": {
+    "BAL": "32",
+    "TB": "33"
+   }
+  },
+  {
+   "name": "LAC @ LV",
+   "status": "Final",
+   "date": "2026-12-13",
+   "score": {
+    "LV": "18",
+    "LAC": "41"
+   }
+  },
+  {
+   "name": "LAR @ SF",
+   "status": "Final",
+   "date": "2026-12-13",
+   "score": {
+    "SF": "27",
+    "LAR": "12"
+   }
+  },
+  {
+   "name": "NYG @ SEA",
+   "status": "Final",
+   "date": "2026-12-13",
+   "score": {
+    "SEA": "38",
+    "NYG": "10"
+   }
+  },
   {
    "name": "MIN @ NE",
    "status": "Final",
@@ -9,123 +126,6 @@
    "score": {
     "NE": "9",
     "MIN": "10"
-   }
-  },
-  {
-   "name": "KC @ CIN",
-   "status": "Scheduled",
-   "date": "2026-12-13",
-   "score": {
-    "CIN": "0",
-    "KC": "0"
-   }
-  },
-  {
-   "name": "ATL @ CLE",
-   "status": "Scheduled",
-   "date": "2026-12-13",
-   "score": {
-    "CLE": "0",
-    "ATL": "0"
-   }
-  },
-  {
-   "name": "TEN @ DET",
-   "status": "Scheduled",
-   "date": "2026-12-13",
-   "score": {
-    "DET": "0",
-    "TEN": "0"
-   }
-  },
-  {
-   "name": "CHI @ MIA",
-   "status": "Scheduled",
-   "date": "2026-12-13",
-   "score": {
-    "MIA": "0",
-    "CHI": "0"
-   }
-  },
-  {
-   "name": "DEN @ NYJ",
-   "status": "Scheduled",
-   "date": "2026-12-13",
-   "score": {
-    "NYJ": "0",
-    "DEN": "0"
-   }
-  },
-  {
-   "name": "IND @ PHI",
-   "status": "Scheduled",
-   "date": "2026-12-13",
-   "score": {
-    "PHI": "0",
-    "IND": "0"
-   }
-  },
-  {
-   "name": "HOU @ WSH",
-   "status": "Scheduled",
-   "date": "2026-12-13",
-   "score": {
-    "WSH": "0",
-    "HOU": "0"
-   }
-  },
-  {
-   "name": "NO @ CAR",
-   "status": "Scheduled",
-   "date": "2026-12-13",
-   "score": {
-    "CAR": "0",
-    "NO": "0"
-   }
-  },
-  {
-   "name": "TB @ BAL",
-   "status": "Scheduled",
-   "date": "2026-12-13",
-   "score": {
-    "BAL": "0",
-    "TB": "0"
-   }
-  },
-  {
-   "name": "LAC @ LV",
-   "status": "Scheduled",
-   "date": "2026-12-13",
-   "score": {
-    "LV": "0",
-    "LAC": "0"
-   }
-  },
-  {
-   "name": "LAR @ SF",
-   "status": "Scheduled",
-   "date": "2026-12-13",
-   "score": {
-    "SF": "0",
-    "LAR": "0"
-   }
-  },
-  {
-   "name": "NYG @ SEA",
-   "status": "Scheduled",
-   "date": "2026-12-13",
-   "score": {
-    "SEA": "0",
-    "NYG": "0"
-   }
-  },
-  {
-   "name": "BUF @ GB",
-   "status": "Scheduled",
-   "date": "2026-12-14",
-   "score": {
-    "GB": "0",
-    "BUF": "0"
    }
   },
   {
