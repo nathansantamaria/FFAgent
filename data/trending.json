@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-12-14T02:20:38+00:00",
+ "fetched_at": "2026-12-14T06:08:27+00:00",
  "adds": [
   {
    "name": "Raheim Sanders",
-   "count": 1165416
+   "count": 1178744
   },
   {
    "name": "Isiah Pacheco",
-   "count": 954760
+   "count": 964288
   },
   {
    "name": "Sione Vaki",
-   "count": 774291
+   "count": 767515
   },
   {
    "name": "Brenton Strange",
-   "count": 278982
-  },
-  {
-   "name": "Dylan Sampson",
-   "count": 259890
+   "count": 272709
   },
   {
    "name": "Salvon Ahmed",
-   "count": 259287
+   "count": 259875
   },
   {
    "name": "Cade Otton",
-   "count": 219288
+   "count": 242328
+  },
+  {
+   "name": "Dylan Sampson",
+   "count": 224915
   },
   {
    "name": "Kyle Monangai",
-   "count": 186744
+   "count": 186300
   },
   {
    "name": "Las Vegas Raiders",
-   "count": 147948
-  },
-  {
-   "name": "Cleveland Browns",
-   "count": 133497
+   "count": 139032
   },
   {
    "name": "Tyler Higbee",
-   "count": 130518
+   "count": 129429
+  },
+  {
+   "name": "Cleveland Browns",
+   "count": 124005
   },
   {
    "name": "Fernando Mendoza",
-   "count": 129496
+   "count": 120840
   },
   {
    "name": "Matt Gay",
-   "count": 121350
-  },
-  {
-   "name": "Konata Mumpfield",
-   "count": 112149
+   "count": 113705
   },
   {
    "name": "Shedeur Sanders",
-   "count": 111592
+   "count": 113688
+  },
+  {
+   "name": "Konata Mumpfield",
+   "count": 106038
   },
   {
    "name": "Tre Tucker",
-   "count": 105960
-  },
-  {
-   "name": "Emanuel Wilson",
-   "count": 93087
+   "count": 103734
   },
   {
    "name": "Xavier Hutchinson",
-   "count": 90069
+   "count": 98651
+  },
+  {
+   "name": "Emanuel Wilson",
+   "count": 90513
   },
   {
    "name": "Jacksonville Jaguars",
-   "count": 87990
+   "count": 84828
   },
   {
    "name": "Justin Tucker",
-   "count": 82806
+   "count": 78924
   },
   {
    "name": "Michael Mayer",
-   "count": 82629
+   "count": 78669
   },
   {
    "name": "Pat Bryant",
-   "count": 74976
+   "count": 78600
+  },
+  {
+   "name": "Quentin Johnston",
+   "count": 69811
+  },
+  {
+   "name": "Ted Hurst III",
+   "count": 68016
   },
   {
    "name": "Keaton Mitchell",
-   "count": 63171
-  },
-  {
-   "name": "Josh Cameron",
-   "count": 59584
-  },
-  {
-   "name": "Audric Estime",
-   "count": 59451
+   "count": 61155
   }
  ]
 }

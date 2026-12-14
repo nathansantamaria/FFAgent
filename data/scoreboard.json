@@ -1,14 +1,23 @@
 {
- "fetched_at": "2026-12-14T02:20:38+00:00",
+ "fetched_at": "2026-12-14T06:08:27+00:00",
  "week": 14,
  "games": [
   {
-   "name": "BUF @ GB",
-   "status": "In Progress",
-   "date": "2026-12-14",
+   "name": "PIT @ JAX",
+   "status": "Scheduled",
+   "date": "2026-12-15",
    "score": {
-    "GB": "10",
-    "BUF": "7"
+    "JAX": "0",
+    "PIT": "0"
+   }
+  },
+  {
+   "name": "MIN @ NE",
+   "status": "Final",
+   "date": "2026-12-11",
+   "score": {
+    "NE": "9",
+    "MIN": "10"
    }
   },
   {
@@ -120,21 +129,12 @@
    }
   },
   {
-   "name": "MIN @ NE",
+   "name": "BUF @ GB",
    "status": "Final",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "score": {
-    "NE": "9",
-    "MIN": "10"
-   }
-  },
-  {
-   "name": "PIT @ JAX",
-   "status": "Scheduled",
-   "date": "2026-12-15",
-   "score": {
-    "JAX": "0",
-    "PIT": "0"
+    "GB": "37",
+    "BUF": "40"
    }
   }
  ]
