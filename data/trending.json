@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-12-15T08:17:39+00:00",
+ "fetched_at": "2026-12-15T16:23:16+00:00",
  "adds": [
   {
    "name": "Raheim Sanders",
-   "count": 430536
+   "count": 671440
   },
   {
    "name": "Cade Otton",
-   "count": 217380
+   "count": 377280
   },
   {
    "name": "Ted Hurst III",
-   "count": 160110
-  },
-  {
-   "name": "Isiah Pacheco",
-   "count": 115688
+   "count": 285882
   },
   {
    "name": "Tommy Tremble",
-   "count": 99888
-  },
-  {
-   "name": "Quentin Johnston",
-   "count": 98756
+   "count": 198432
   },
   {
    "name": "Jason Sanders",
-   "count": 85820
+   "count": 187490
   },
   {
-   "name": "Xavier Hutchinson",
-   "count": 61775
+   "name": "Quentin Johnston",
+   "count": 154252
   },
   {
-   "name": "Pat Bryant",
-   "count": 53160
-  },
-  {
-   "name": "Shedeur Sanders",
-   "count": 43088
-  },
-  {
-   "name": "Tampa Bay Buccaneers",
-   "count": 39755
-  },
-  {
-   "name": "Tyler Higbee",
-   "count": 38187
-  },
-  {
-   "name": "Spencer Rattler",
-   "count": 32928
+   "name": "Isiah Pacheco",
+   "count": 152168
   },
   {
    "name": "Washington Commanders",
-   "count": 32298
+   "count": 130746
   },
   {
-   "name": "Ameer Abdullah",
-   "count": 29694
+   "name": "Sean Tucker",
+   "count": 125316
   },
   {
-   "name": "Brenton Strange",
-   "count": 29673
+   "name": "Tyler Higbee",
+   "count": 122301
   },
   {
-   "name": "Justice Hill",
-   "count": 28737
+   "name": "Pat Bryant",
+   "count": 104240
   },
   {
-   "name": "Jonnu Smith",
-   "count": 27622
+   "name": "Xavier Hutchinson",
+   "count": 93989
   },
   {
-   "name": "Gunnar Helm",
-   "count": 26768
+   "name": "Tampa Bay Buccaneers",
+   "count": 92210
   },
   {
-   "name": "Kaelon Black",
-   "count": 23849
-  },
-  {
-   "name": "Khalil Shakir",
-   "count": 23193
-  },
-  {
-   "name": "San Francisco 49ers",
-   "count": 22902
+   "name": "Shedeur Sanders",
+   "count": 70232
   },
   {
    "name": "Green Bay Packers",
-   "count": 20935
+   "count": 63075
   },
   {
-   "name": "Jordan Addison",
-   "count": 18711
+   "name": "Justice Hill",
+   "count": 62334
   },
   {
-   "name": "Tre Tucker",
-   "count": 17850
+   "name": "Spencer Rattler",
+   "count": 55776
+  },
+  {
+   "name": "Jonnu Smith",
+   "count": 53410
+  },
+  {
+   "name": "San Francisco 49ers",
+   "count": 50247
+  },
+  {
+   "name": "Omar Cooper Jr.",
+   "count": 47632
+  },
+  {
+   "name": "Josh Williams",
+   "count": 45666
+  },
+  {
+   "name": "Kaelon Black",
+   "count": 44590
+  },
+  {
+   "name": "Gunnar Helm",
+   "count": 41090
+  },
+  {
+   "name": "Matthew Stafford",
+   "count": 37791
+  },
+  {
+   "name": "Khalil Shakir",
+   "count": 36630
   }
  ]
 }
