@@ -1,16 +1,7 @@
 {
- "fetched_at": "2026-12-14T08:50:08+00:00",
+ "fetched_at": "2026-12-15T08:17:39+00:00",
  "week": 14,
  "games": [
-  {
-   "name": "PIT @ JAX",
-   "status": "Scheduled",
-   "date": "2026-12-15",
-   "score": {
-    "JAX": "0",
-    "PIT": "0"
-   }
-  },
   {
    "name": "MIN @ NE",
    "status": "Final",
@@ -135,6 +126,15 @@
    "score": {
     "GB": "37",
     "BUF": "40"
+   }
+  },
+  {
+   "name": "PIT @ JAX",
+   "status": "Final",
+   "date": "2026-12-15",
+   "score": {
+    "JAX": "27",
+    "PIT": "9"
    }
   }
  ]
