@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T04:56:19+00:00",
+ "fetched_at": "2026-12-16T13:50:09+00:00",
  "league_id": "1400160155982639104",
  "week": 15,
  "standings": [
@@ -32,38 +32,38 @@
    "waiver_position": 4
   },
   {
-   "team": "The Come Back",
-   "wins": 6,
-   "losses": 8,
-   "pf": 1709.48,
-   "waiver_position": 5
-  },
-  {
    "team": "BitcoinBucs",
    "wins": 7,
    "losses": 7,
    "pf": 1876.86,
-   "waiver_position": 6
-  },
-  {
-   "team": "JMann60",
-   "wins": 7,
-   "losses": 7,
-   "pf": 1912.0,
-   "waiver_position": 7
+   "waiver_position": 5
   },
   {
    "team": "Run@TellThat",
    "wins": 8,
    "losses": 6,
    "pf": 1850.34,
-   "waiver_position": 8
+   "waiver_position": 6
   },
   {
    "team": "Artificial Domination",
    "wins": 8,
    "losses": 6,
    "pf": 1887.18,
+   "waiver_position": 7
+  },
+  {
+   "team": "The Come Back",
+   "wins": 6,
+   "losses": 8,
+   "pf": 1709.48,
+   "waiver_position": 8
+  },
+  {
+   "team": "JMann60",
+   "wins": 7,
+   "losses": 7,
+   "pf": 1912.0,
    "waiver_position": 9
   },
   {
@@ -74,7 +74,7 @@
    "waiver_position": 10
   }
  ],
- "my_waiver_position": 9,
+ "my_waiver_position": 7,
  "my_team": "Artificial Domination",
  "my_roster": [
   "Brandon Aubrey",
@@ -132,12 +132,12 @@
    "A.J. Brown",
    "D'Andre Swift",
    "Brandon Aiyuk",
-   "Salvon Ahmed",
    "Tyler Bass",
    "Amon-Ra St. Brown",
    "Nico Collins",
    "Bryce Young",
    "Tucker Kraft",
+   "Sean Tucker",
    "Bijan Robinson",
    "Washington Commanders"
   ],
@@ -161,13 +161,13 @@
   ],
   "JMann60": [
    "Rashee Rice",
-   "Sione Vaki",
    "Woody Marks",
    "Ollie Gordon II",
    "Cam Ward",
    "Jeremiyah Love",
-   "Hunter Henry",
+   "Keenan Allen",
    "Patrick Mahomes",
+   "Justice Hill",
    "Matt Gay",
    "Travis Etienne Jr.",
    "Drake London",
@@ -184,7 +184,6 @@
    "Tetairoa McMillan",
    "Stefon Diggs",
    "Matthew Stafford",
-   "Mike Gesicki",
    "Joe Burrow",
    "Chuba Hubbard",
    "Rhamondre Stevenson",
@@ -192,7 +191,8 @@
    "Kenneth Walker III",
    "Jahmyr Gibbs",
    "Parker Washington",
-   "Chicago Bears"
+   "New York Jets",
+   "San Francisco 49ers"
   ],
   "BobbiWasabi": [
    "Bo Nix",
@@ -250,6 +250,7 @@
    "Spencer Shrader",
    "Pat Bryant",
    "Carnell Tate",
+   "Geno Smith",
    "Saquon Barkley",
    "DJ Moore",
    "David Montgomery",
@@ -261,7 +262,7 @@
    "Jaylen Warren",
    "Josh Downs",
    "C.J. Stroud",
-   "Jacksonville Jaguars"
+   "Tampa Bay Buccaneers"
   ],
   "BitcoinBucs": [
    "Rome Odunze",

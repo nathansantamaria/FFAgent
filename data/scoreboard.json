@@ -1,140 +1,149 @@
 {
- "fetched_at": "2026-12-16T04:56:19+00:00",
- "week": 14,
+ "fetched_at": "2026-12-16T13:50:09+00:00",
+ "week": 15,
  "games": [
   {
-   "name": "MIN @ NE",
-   "status": "Final",
-   "date": "2026-12-11",
+   "name": "SF @ LAC",
+   "status": "Scheduled",
+   "date": "2026-12-18",
    "score": {
-    "NE": "9",
-    "MIN": "10"
+    "LAC": "0",
+    "SF": "0"
    }
   },
   {
-   "name": "KC @ CIN",
-   "status": "Final",
-   "date": "2026-12-13",
-   "score": {
-    "CIN": "30",
-    "KC": "20"
-   }
-  },
-  {
-   "name": "ATL @ CLE",
-   "status": "Final",
-   "date": "2026-12-13",
-   "score": {
-    "CLE": "27",
-    "ATL": "13"
-   }
-  },
-  {
-   "name": "TEN @ DET",
-   "status": "Final",
-   "date": "2026-12-13",
-   "score": {
-    "DET": "31",
-    "TEN": "24"
-   }
-  },
-  {
-   "name": "CHI @ MIA",
-   "status": "Final",
-   "date": "2026-12-13",
-   "score": {
-    "MIA": "23",
-    "CHI": "29"
-   }
-  },
-  {
-   "name": "DEN @ NYJ",
-   "status": "Final",
-   "date": "2026-12-13",
-   "score": {
-    "NYJ": "22",
-    "DEN": "24"
-   }
-  },
-  {
-   "name": "IND @ PHI",
-   "status": "Final",
-   "date": "2026-12-13",
+   "name": "SEA @ PHI",
+   "status": "Scheduled",
+   "date": "2026-12-19",
    "score": {
     "PHI": "0",
-    "IND": "27"
+    "SEA": "0"
    }
   },
   {
-   "name": "HOU @ WSH",
-   "status": "Final",
-   "date": "2026-12-13",
+   "name": "CHI @ BUF",
+   "status": "Scheduled",
+   "date": "2026-12-20",
    "score": {
-    "WSH": "22",
-    "HOU": "19"
+    "BUF": "0",
+    "CHI": "0"
    }
   },
   {
-   "name": "NO @ CAR",
-   "status": "Final",
-   "date": "2026-12-13",
+   "name": "MIA @ GB",
+   "status": "Scheduled",
+   "date": "2026-12-20",
    "score": {
-    "CAR": "52",
-    "NO": "35"
+    "GB": "0",
+    "MIA": "0"
    }
   },
   {
-   "name": "TB @ BAL",
-   "status": "Final",
-   "date": "2026-12-13",
+   "name": "IND @ TEN",
+   "status": "Scheduled",
+   "date": "2026-12-20",
    "score": {
-    "BAL": "32",
-    "TB": "33"
+    "TEN": "0",
+    "IND": "0"
    }
   },
   {
-   "name": "LAC @ LV",
-   "status": "Final",
-   "date": "2026-12-13",
+   "name": "CLE @ NYG",
+   "status": "Scheduled",
+   "date": "2026-12-20",
    "score": {
-    "LV": "18",
-    "LAC": "41"
+    "NYG": "0",
+    "CLE": "0"
    }
   },
   {
-   "name": "LAR @ SF",
-   "status": "Final",
-   "date": "2026-12-13",
+   "name": "BAL @ PIT",
+   "status": "Scheduled",
+   "date": "2026-12-20",
    "score": {
-    "SF": "27",
-    "LAR": "12"
+    "PIT": "0",
+    "BAL": "0"
    }
   },
   {
-   "name": "NYG @ SEA",
-   "status": "Final",
-   "date": "2026-12-13",
+   "name": "NO @ TB",
+   "status": "Scheduled",
+   "date": "2026-12-20",
    "score": {
-    "SEA": "38",
-    "NYG": "10"
+    "TB": "0",
+    "NO": "0"
    }
   },
   {
-   "name": "BUF @ GB",
-   "status": "Final",
-   "date": "2026-12-14",
+   "name": "ATL @ WSH",
+   "status": "Scheduled",
+   "date": "2026-12-20",
    "score": {
-    "GB": "37",
-    "BUF": "40"
+    "WSH": "0",
+    "ATL": "0"
    }
   },
   {
-   "name": "PIT @ JAX",
-   "status": "Final",
-   "date": "2026-12-15",
+   "name": "CIN @ CAR",
+   "status": "Scheduled",
+   "date": "2026-12-20",
    "score": {
-    "JAX": "27",
-    "PIT": "9"
+    "CAR": "0",
+    "CIN": "0"
+   }
+  },
+  {
+   "name": "JAX @ HOU",
+   "status": "Scheduled",
+   "date": "2026-12-20",
+   "score": {
+    "HOU": "0",
+    "JAX": "0"
+   }
+  },
+  {
+   "name": "NYJ @ ARI",
+   "status": "Scheduled",
+   "date": "2026-12-20",
+   "score": {
+    "ARI": "0",
+    "NYJ": "0"
+   }
+  },
+  {
+   "name": "DEN @ LV",
+   "status": "Scheduled",
+   "date": "2026-12-20",
+   "score": {
+    "LV": "0",
+    "DEN": "0"
+   }
+  },
+  {
+   "name": "DAL @ LAR",
+   "status": "Scheduled",
+   "date": "2026-12-20",
+   "score": {
+    "LAR": "0",
+    "DAL": "0"
+   }
+  },
+  {
+   "name": "DET @ MIN",
+   "status": "Scheduled",
+   "date": "2026-12-21",
+   "score": {
+    "MIN": "0",
+    "DET": "0"
+   }
+  },
+  {
+   "name": "NE @ KC",
+   "status": "Scheduled",
+   "date": "2026-12-22",
+   "score": {
+    "KC": "0",
+    "NE": "0"
    }
   }
  ]

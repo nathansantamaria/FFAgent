@@ -1,6 +1,68 @@
 {
- "fetched_at": "2026-12-16T04:56:19+00:00",
+ "fetched_at": "2026-12-16T13:50:09+00:00",
  "articles": [
+  {
+   "headline": "Sources: Ex-Giants HC Joe Judge leaves Ole Miss, rejoins Kiffin as LSU's new OC",
+   "summary": "Former Giants head coach Joe Judge is leaving his position at Ole Miss to rejoin Lane Kiffin as LSU's offensive coordinator next season, sources told ESPN.",
+   "published": "2026-12-16",
+   "url": "https://www.espn.com/college-football/story/_/id/50798513/sources-ex-giants-hc-joe-judge-rejoins-lane-kiffin-lsu",
+   "players": []
+  },
+  {
+   "headline": "Bucky Irving 'closing a chapter' in post; sources say RB not expected at facility",
+   "summary": "Buccaneers running back Bucky Irving wrote that he is \"closing a chapter\" on social media, as sources told ESPN that he is not expected at the team facility as he deals with an ankle injury.",
+   "published": "2026-12-16",
+   "url": "https://www.espn.com/nfl/story/_/id/50798430/bucky-irving-closing-chapter-post-sources-say-rb-not-expected-facility",
+   "players": [
+    "Bucky Irving"
+   ]
+  },
+  {
+   "headline": "2027 NFL mock drafts: Latest player, team pick predictions",
+   "summary": "Check out our experts' NFL mock drafts for the 2027 cycle, including projected landing spots for all the top quarterbacks.",
+   "published": "2026-12-16",
+   "url": "https://www.espn.com/nfl/draft2027/story/_/id/50772386/2027-nfl-mock-drafts-predictions-kiper-yates-reid-jeremiah",
+   "players": []
+  },
+  {
+   "headline": "2027 NFL draft rankings: Top players at every position from Kiper, Reid, Yates",
+   "summary": "Who are the best draft prospects at every position? Our analysts give their top-fives, plus their combined overall top-10 ranking for the 2027 class.",
+   "published": "2026-12-16",
+   "url": "https://www.espn.com/nfl/draft2027/story/_/id/50771977/2027-nfl-draft-rankings-top-prospects-position-board",
+   "players": []
+  },
+  {
+   "headline": "2027 NFL mock draft: Yates predicts all 32 first-round picks, QB landing spots",
+   "summary": "With the College Football Playoff on deck, Field Yates is projecting which NFL draft prospects could go in Round 1 -- including four QBs in the top 10.",
+   "published": "2026-12-16",
+   "url": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions",
+   "players": []
+  },
+  {
+   "headline": "NFL Week 15 latest intel, buzz questions, news, fantasy tips: What we're hearing",
+   "summary": "Will the Eagles really move on from Nick Sirianni? Which coordinators could get head coach interest? And could the Commanders jump the Giants?",
+   "published": "2026-12-16",
+   "url": "https://www.espn.com/nfl/story/_/id/50789628/week-15-buzz-fantasy-predictions-graziano-fowler-2026",
+   "players": []
+  },
+  {
+   "headline": "Rams need to fix mental errors if expecting playoff run",
+   "summary": "Los Angeles knows it has to fix it -- and fast -- down the stretch before a playoff spot slips out of reach.",
+   "published": "2026-12-16",
+   "url": "https://www.espn.com/nfl/story/_/id/50790048/los-angeles-rams-fix-mental-errors-playoff-run",
+   "players": [
+    "Matthew Stafford"
+   ]
+  },
+  {
+   "headline": "Dolphins' Hafley, Willis, Sullivan bring 'Green Bay South' to Lambeau vs. Packers",
+   "summary": "Coach Jeff Hafley and GM Jon-Eric Sullivan are building the Dolphins in the image of their former employer.",
+   "published": "2026-12-16",
+   "url": "https://www.espn.com/nfl/story/_/id/50784567/dolphins-hafley-willis-green-bay-packers-return",
+   "players": [
+    "Malik Willis"
+   ]
+  },
   {
    "headline": "Saints QB Tyler Shough says shoulder responding well, mum on return",
    "summary": "Saints QB Tyler Shough said his shoulder has been responding well to treatment but it's too early to say if he can avoid getting season-ending surgery.",
@@ -296,65 +358,6 @@
    "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
    "published": "2026-12-15",
    "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50786140/nfl-fantasy-football-rankings-2026-idp",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 15: Kicker",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-15",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50786086/nfl-fantasy-football-rankings-2026-k-kicker",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 15: D/ST",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-15",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785986/nfl-fantasy-football-rankings-2026-dst-defense",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 15: Tight end",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-15",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785709/nfl-fantasy-football-rankings-2026-te-tight-end",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 15: Wide receiver",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-15",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785565/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 15: Running back",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-15",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785259/nfl-fantasy-football-rankings-2026-rb-running-back",
-   "players": []
-  },
-  {
-   "headline": "Why Stephen A. hopes Steelers miss playoffs",
-   "summary": "Why Stephen A. hopes Steelers miss playoffs",
-   "published": "2026-12-15",
-   "url": "https://www.espn.com/video/clip/_/id/50789565/why-stephen-hopes-steelers-miss-playoffs",
-   "players": [
-    "Mason Rudolph",
-    "Aaron Rodgers"
-   ]
-  },
-  {
-   "headline": "Fantasy football rankings for Week 15: Quarterback",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-15",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785050/nfl-fantasy-football-rankings-2026-qb-quarterback",
-   "players": []
-  },
-  {
-   "headline": "2026 expected fantasy points against (xFPA) by position",
-   "summary": "Measuring the best defenses against specific positions by using expected points vs. actual fantasy production.",
-   "published": "2026-12-15",
-   "url": "https://www.espn.com/fantasy/football/story/_/id/49869463/2026-fantasy-football-expected-points-xfpa-position-qb-rb-wr-te",
    "players": []
   }
  ]
