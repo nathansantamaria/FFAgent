@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-12-15T16:23:16+00:00",
+ "fetched_at": "2026-12-16T04:56:19+00:00",
  "adds": [
   {
-   "name": "Raheim Sanders",
-   "count": 671440
-  },
-  {
-   "name": "Cade Otton",
-   "count": 377280
-  },
-  {
-   "name": "Ted Hurst III",
-   "count": 285882
-  },
-  {
-   "name": "Tommy Tremble",
-   "count": 198432
-  },
-  {
-   "name": "Jason Sanders",
-   "count": 187490
-  },
-  {
-   "name": "Quentin Johnston",
-   "count": 154252
-  },
-  {
-   "name": "Isiah Pacheco",
-   "count": 152168
-  },
-  {
-   "name": "Washington Commanders",
-   "count": 130746
-  },
-  {
    "name": "Sean Tucker",
-   "count": 125316
+   "count": 3499623
   },
   {
-   "name": "Tyler Higbee",
-   "count": 122301
-  },
-  {
-   "name": "Pat Bryant",
-   "count": 104240
-  },
-  {
-   "name": "Xavier Hutchinson",
-   "count": 93989
-  },
-  {
-   "name": "Tampa Bay Buccaneers",
-   "count": 92210
-  },
-  {
-   "name": "Shedeur Sanders",
-   "count": 70232
-  },
-  {
-   "name": "Green Bay Packers",
-   "count": 63075
-  },
-  {
-   "name": "Justice Hill",
-   "count": 62334
-  },
-  {
-   "name": "Spencer Rattler",
-   "count": 55776
-  },
-  {
-   "name": "Jonnu Smith",
-   "count": 53410
-  },
-  {
-   "name": "San Francisco 49ers",
-   "count": 50247
-  },
-  {
-   "name": "Omar Cooper Jr.",
-   "count": 47632
+   "name": "Raheim Sanders",
+   "count": 1233296
   },
   {
    "name": "Josh Williams",
-   "count": 45666
+   "count": 1034001
+  },
+  {
+   "name": "Ted Hurst III",
+   "count": 660564
+  },
+  {
+   "name": "Cade Otton",
+   "count": 650244
+  },
+  {
+   "name": "Tommy Tremble",
+   "count": 401664
+  },
+  {
+   "name": "Jason Sanders",
+   "count": 373735
+  },
+  {
+   "name": "Quentin Johnston",
+   "count": 365484
+  },
+  {
+   "name": "Washington Commanders",
+   "count": 342020
+  },
+  {
+   "name": "Tyler Higbee",
+   "count": 204300
+  },
+  {
+   "name": "Pat Bryant",
+   "count": 191560
+  },
+  {
+   "name": "Tampa Bay Buccaneers",
+   "count": 186980
+  },
+  {
+   "name": "Isiah Pacheco",
+   "count": 183808
+  },
+  {
+   "name": "Xavier Hutchinson",
+   "count": 172186
+  },
+  {
+   "name": "Jonnu Smith",
+   "count": 149100
+  },
+  {
+   "name": "Green Bay Packers",
+   "count": 127269
+  },
+  {
+   "name": "Justice Hill",
+   "count": 125595
+  },
+  {
+   "name": "Shedeur Sanders",
+   "count": 118864
+  },
+  {
+   "name": "Spencer Rattler",
+   "count": 92328
   },
   {
    "name": "Kaelon Black",
-   "count": 44590
+   "count": 88158
   },
   {
-   "name": "Gunnar Helm",
-   "count": 41090
+   "name": "Omar Cooper Jr.",
+   "count": 87032
   },
   {
-   "name": "Matthew Stafford",
-   "count": 37791
+   "name": "San Francisco 49ers",
+   "count": 85155
   },
   {
    "name": "Khalil Shakir",
-   "count": 36630
+   "count": 84123
+  },
+  {
+   "name": "Matthew Stafford",
+   "count": 82458
+  },
+  {
+   "name": "New York Jets",
+   "count": 81924
   }
  ]
 }
