@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-17T17:04:28+00:00",
+ "fetched_at": "2026-12-18T16:36:57+00:00",
  "week": 15,
  "games": [
   {
    "name": "SF @ LAC",
-   "status": "Scheduled",
+   "status": "Final",
    "date": "2026-12-18",
    "score": {
-    "LAC": "0",
-    "SF": "0"
+    "LAC": "21",
+    "SF": "31"
    }
   },
   {
