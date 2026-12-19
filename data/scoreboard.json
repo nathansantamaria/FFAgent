@@ -1,16 +1,7 @@
 {
- "fetched_at": "2026-12-18T16:36:57+00:00",
+ "fetched_at": "2026-12-19T15:40:59+00:00",
  "week": 15,
  "games": [
-  {
-   "name": "SF @ LAC",
-   "status": "Final",
-   "date": "2026-12-18",
-   "score": {
-    "LAC": "21",
-    "SF": "31"
-   }
-  },
   {
    "name": "SEA @ PHI",
    "status": "Scheduled",
@@ -27,6 +18,15 @@
    "score": {
     "BUF": "0",
     "CHI": "0"
+   }
+  },
+  {
+   "name": "SF @ LAC",
+   "status": "Final",
+   "date": "2026-12-18",
+   "score": {
+    "LAC": "21",
+    "SF": "31"
    }
   },
   {
