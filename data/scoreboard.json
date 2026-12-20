@@ -1,104 +1,104 @@
 {
- "fetched_at": "2026-12-20T19:49:49+00:00",
+ "fetched_at": "2026-12-20T22:58:35+00:00",
  "week": 15,
  "games": [
   {
-   "name": "MIA @ GB",
+   "name": "NYJ @ ARI",
    "status": "In Progress",
    "date": "2026-12-20",
    "score": {
-    "GB": "14",
+    "ARI": "0",
+    "NYJ": "17"
+   }
+  },
+  {
+   "name": "DEN @ LV",
+   "status": "Halftime",
+   "date": "2026-12-20",
+   "score": {
+    "LV": "20",
+    "DEN": "17"
+   }
+  },
+  {
+   "name": "DAL @ LAR",
+   "status": "In Progress",
+   "date": "2026-12-20",
+   "score": {
+    "LAR": "7",
+    "DAL": "13"
+   }
+  },
+  {
+   "name": "MIA @ GB",
+   "status": "Final",
+   "date": "2026-12-20",
+   "score": {
+    "GB": "28",
     "MIA": "7"
    }
   },
   {
    "name": "IND @ TEN",
-   "status": "Halftime",
+   "status": "Final",
    "date": "2026-12-20",
    "score": {
     "TEN": "20",
-    "IND": "7"
+    "IND": "14"
    }
   },
   {
    "name": "CLE @ NYG",
-   "status": "In Progress",
+   "status": "Final",
    "date": "2026-12-20",
    "score": {
-    "NYG": "0",
-    "CLE": "10"
+    "NYG": "21",
+    "CLE": "13"
    }
   },
   {
    "name": "BAL @ PIT",
-   "status": "In Progress",
+   "status": "Final",
    "date": "2026-12-20",
    "score": {
-    "PIT": "10",
-    "BAL": "7"
+    "PIT": "13",
+    "BAL": "13"
    }
   },
   {
    "name": "NO @ TB",
-   "status": "In Progress",
+   "status": "Final",
    "date": "2026-12-20",
    "score": {
-    "TB": "10",
-    "NO": "6"
+    "TB": "20",
+    "NO": "32"
    }
   },
   {
    "name": "ATL @ WSH",
-   "status": "In Progress",
+   "status": "Final",
    "date": "2026-12-20",
    "score": {
-    "WSH": "7",
-    "ATL": "6"
+    "WSH": "21",
+    "ATL": "22"
    }
   },
   {
    "name": "CIN @ CAR",
-   "status": "Halftime",
+   "status": "Final",
    "date": "2026-12-20",
    "score": {
-    "CAR": "31",
-    "CIN": "13"
+    "CAR": "45",
+    "CIN": "20"
    }
   },
   {
    "name": "JAX @ HOU",
-   "status": "Halftime",
+   "status": "Final",
    "date": "2026-12-20",
    "score": {
-    "HOU": "3",
-    "JAX": "13"
-   }
-  },
-  {
-   "name": "NYJ @ ARI",
-   "status": "Scheduled",
-   "date": "2026-12-20",
-   "score": {
-    "ARI": "0",
-    "NYJ": "0"
-   }
-  },
-  {
-   "name": "DEN @ LV",
-   "status": "Scheduled",
-   "date": "2026-12-20",
-   "score": {
-    "LV": "0",
-    "DEN": "0"
-   }
-  },
-  {
-   "name": "DAL @ LAR",
-   "status": "Scheduled",
-   "date": "2026-12-20",
-   "score": {
-    "LAR": "0",
-    "DAL": "0"
+    "HOU": "10",
+    "JAX": "16"
    }
   },
   {
