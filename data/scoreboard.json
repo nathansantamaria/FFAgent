@@ -1,77 +1,77 @@
 {
- "fetched_at": "2026-12-20T15:56:57+00:00",
+ "fetched_at": "2026-12-20T19:49:49+00:00",
  "week": 15,
  "games": [
   {
    "name": "MIA @ GB",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-12-20",
    "score": {
-    "GB": "0",
-    "MIA": "0"
+    "GB": "14",
+    "MIA": "7"
    }
   },
   {
    "name": "IND @ TEN",
-   "status": "Scheduled",
+   "status": "Halftime",
    "date": "2026-12-20",
    "score": {
-    "TEN": "0",
-    "IND": "0"
+    "TEN": "20",
+    "IND": "7"
    }
   },
   {
    "name": "CLE @ NYG",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-12-20",
    "score": {
     "NYG": "0",
-    "CLE": "0"
+    "CLE": "10"
    }
   },
   {
    "name": "BAL @ PIT",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-12-20",
    "score": {
-    "PIT": "0",
-    "BAL": "0"
+    "PIT": "10",
+    "BAL": "7"
    }
   },
   {
    "name": "NO @ TB",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-12-20",
    "score": {
-    "TB": "0",
-    "NO": "0"
+    "TB": "10",
+    "NO": "6"
    }
   },
   {
    "name": "ATL @ WSH",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-12-20",
    "score": {
-    "WSH": "0",
-    "ATL": "0"
+    "WSH": "7",
+    "ATL": "6"
    }
   },
   {
    "name": "CIN @ CAR",
-   "status": "Scheduled",
+   "status": "Halftime",
    "date": "2026-12-20",
    "score": {
-    "CAR": "0",
-    "CIN": "0"
+    "CAR": "31",
+    "CIN": "13"
    }
   },
   {
    "name": "JAX @ HOU",
-   "status": "Scheduled",
+   "status": "Halftime",
    "date": "2026-12-20",
    "score": {
-    "HOU": "0",
-    "JAX": "0"
+    "HOU": "3",
+    "JAX": "13"
    }
   },
   {

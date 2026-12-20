@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-12-20T15:56:57+00:00",
+ "fetched_at": "2026-12-20T19:49:49+00:00",
  "adds": [
   {
    "name": "Raheim Sanders",
-   "count": 312048
+   "count": 337416
   },
   {
    "name": "Tommy Tremble",
-   "count": 215312
+   "count": 236176
   },
   {
    "name": "Emanuel Wilson",
-   "count": 145557
-  },
-  {
-   "name": "Josh Williams",
-   "count": 84231
-  },
-  {
-   "name": "Washington Commanders",
-   "count": 80612
+   "count": 162297
   },
   {
    "name": "Jason Sanders",
-   "count": 68335
-  },
-  {
-   "name": "Sean Tucker",
-   "count": 60993
-  },
-  {
-   "name": "Quinn Ewers",
-   "count": 58482
-  },
-  {
-   "name": "Ted Hurst III",
-   "count": 51948
-  },
-  {
-   "name": "Shedeur Sanders",
-   "count": 51248
-  },
-  {
-   "name": "Cade Otton",
-   "count": 48204
+   "count": 123305
   },
   {
    "name": "Brandon McManus",
-   "count": 36704
+   "count": 101560
   },
   {
-   "name": "Seth McGowan",
-   "count": 33104
+   "name": "Josh Williams",
+   "count": 95841
   },
   {
-   "name": "Konata Mumpfield",
-   "count": 29772
+   "name": "Washington Commanders",
+   "count": 89964
   },
   {
-   "name": "Caleb Douglas",
-   "count": 27448
+   "name": "Sean Tucker",
+   "count": 67131
+  },
+  {
+   "name": "Shedeur Sanders",
+   "count": 63552
+  },
+  {
+   "name": "Quinn Ewers",
+   "count": 62910
+  },
+  {
+   "name": "Ted Hurst III",
+   "count": 61638
+  },
+  {
+   "name": "Cade Otton",
+   "count": 55032
+  },
+  {
+   "name": "Trey Smack",
+   "count": 43160
   },
   {
    "name": "Tyler Higbee",
-   "count": 26955
+   "count": 38502
+  },
+  {
+   "name": "Seth McGowan",
+   "count": 37744
+  },
+  {
+   "name": "Caleb Douglas",
+   "count": 36064
+  },
+  {
+   "name": "Konata Mumpfield",
+   "count": 35514
   },
   {
    "name": "Houston Texans",
-   "count": 26950
+   "count": 32425
+  },
+  {
+   "name": "Matt Gay",
+   "count": 29030
   },
   {
    "name": "Pat Bryant",
-   "count": 24464
-  },
-  {
-   "name": "Tampa Bay Buccaneers",
-   "count": 22570
-  },
-  {
-   "name": "Spencer Rattler",
-   "count": 22400
+   "count": 27952
   },
   {
    "name": "Matthew Stafford",
-   "count": 21915
-  },
-  {
-   "name": "Khalil Shakir",
-   "count": 20682
-  },
-  {
-   "name": "Cleveland Browns",
-   "count": 18830
+   "count": 26694
   },
   {
    "name": "Tyler Allgeier",
-   "count": 18665
+   "count": 26620
   },
   {
-   "name": "Anthony Gould",
-   "count": 17990
+   "name": "Spencer Rattler",
+   "count": 25736
+  },
+  {
+   "name": "Wil Lutz",
+   "count": 24995
+  },
+  {
+   "name": "Tampa Bay Buccaneers",
+   "count": 24740
   }
  ]
 }
