@@ -1,34 +1,7 @@
 {
- "fetched_at": "2026-12-19T15:40:59+00:00",
+ "fetched_at": "2026-12-20T15:56:57+00:00",
  "week": 15,
  "games": [
-  {
-   "name": "SEA @ PHI",
-   "status": "Scheduled",
-   "date": "2026-12-19",
-   "score": {
-    "PHI": "0",
-    "SEA": "0"
-   }
-  },
-  {
-   "name": "CHI @ BUF",
-   "status": "Scheduled",
-   "date": "2026-12-20",
-   "score": {
-    "BUF": "0",
-    "CHI": "0"
-   }
-  },
-  {
-   "name": "SF @ LAC",
-   "status": "Final",
-   "date": "2026-12-18",
-   "score": {
-    "LAC": "21",
-    "SF": "31"
-   }
-  },
   {
    "name": "MIA @ GB",
    "status": "Scheduled",
@@ -135,6 +108,33 @@
    "score": {
     "MIN": "0",
     "DET": "0"
+   }
+  },
+  {
+   "name": "SF @ LAC",
+   "status": "Final",
+   "date": "2026-12-18",
+   "score": {
+    "LAC": "21",
+    "SF": "31"
+   }
+  },
+  {
+   "name": "SEA @ PHI",
+   "status": "Final",
+   "date": "2026-12-19",
+   "score": {
+    "PHI": "17",
+    "SEA": "25"
+   }
+  },
+  {
+   "name": "CHI @ BUF",
+   "status": "Final",
+   "date": "2026-12-20",
+   "score": {
+    "BUF": "34",
+    "CHI": "28"
    }
   },
   {
