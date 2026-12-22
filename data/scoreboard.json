@@ -1,16 +1,7 @@
 {
- "fetched_at": "2026-12-22T03:39:47+00:00",
+ "fetched_at": "2026-12-22T17:50:51+00:00",
  "week": 15,
  "games": [
-  {
-   "name": "NE @ KC",
-   "status": "In Progress",
-   "date": "2026-12-22",
-   "score": {
-    "KC": "20",
-    "NE": "13"
-   }
-  },
   {
    "name": "SF @ LAC",
    "status": "Final",
@@ -144,6 +135,15 @@
    "score": {
     "MIN": "24",
     "DET": "27"
+   }
+  },
+  {
+   "name": "NE @ KC",
+   "status": "Final",
+   "date": "2026-12-22",
+   "score": {
+    "KC": "20",
+    "NE": "23"
    }
   }
  ]
