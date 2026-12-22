@@ -1,6 +1,113 @@
 {
- "fetched_at": "2026-12-21T20:03:57+00:00",
+ "fetched_at": "2026-12-22T03:39:47+00:00",
  "articles": [
+  {
+   "headline": "Denim and Santa suits: Kelce brothers headline NFL Week 15 arrivals",
+   "summary": "NFL players set the tone in Week 15 by arriving in style.",
+   "published": "2026-12-22",
+   "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15",
+   "players": []
+  },
+  {
+   "headline": "Cardinals to start Carson Beck at QB for Saints game",
+   "summary": "Cardinals rookie quarterback Carson Beck will start Sunday against the Saints as Kedon Slovis recovers from an abdomen injury, coach Mike LaFleur said Monday.",
+   "published": "2026-12-22",
+   "url": "https://www.espn.com/nfl/story/_/id/50852404/cardinals-qb-carson-beck-start-vs-saints",
+   "players": [
+    "Carson Beck",
+    "Kedon Slovis"
+   ]
+  },
+  {
+   "headline": "Sources: Lions WR St. Brown gets good news on injury, has chance to face Giants",
+   "summary": "Lions WR Amon-Ra St. Brown received good news as testing on his ribs revealed he doesn't have a long-term injury, sources told NFL Network's Ian Rapoport.",
+   "published": "2026-12-21",
+   "url": "https://www.espn.com/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury",
+   "players": [
+    "Amon-Ra St Brown"
+   ]
+  },
+  {
+   "headline": "California files lawsuit against DraftKings over daily fantasy sports contests",
+   "summary": "California attorney general Rob Bonta on Monday announced a lawsuit against DraftKings, accusing the company of offering daily fantasy sports contests, options that constitute \"unlawful bookmaking, pool setting, and other gambling related activities.\"",
+   "published": "2026-12-21",
+   "url": "https://www.espn.com/nfl/story/_/id/50852123/california-sues-draftkings-offering-daily-fantasy-contests",
+   "players": []
+  },
+  {
+   "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+   "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+   "published": "2026-12-21",
+   "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+   "players": [
+    "Drake Maye"
+   ]
+  },
+  {
+   "headline": "Ravens' Rashod Bateman indicted by Georgia grand jury in domestic violence case",
+   "summary": "Ravens wide receiver Rashod Bateman was indicted Friday by a Georgia grand jury in a domestic violence case involving the mother of his child.",
+   "published": "2026-12-22",
+   "url": "https://www.espn.com/nfl/story/_/id/50851930/ravens-rashod-bateman-indicted-domestic-violence-case",
+   "players": [
+    "Rashod Bateman"
+   ]
+  },
+  {
+   "headline": "Top safety prospect Ty 'Buck' Benefield declares for NFL draft",
+   "summary": "LSU safety Ty \"Buck\" Benefield told ESPN on Monday that he is forgoing his eligibility to be part of the NFL draft in the spring of 2027.",
+   "published": "2026-12-21",
+   "url": "https://www.espn.com/nfl/story/_/id/50851834/top-safety-prospect-benefield-declares-nfl-draft",
+   "players": [
+    "Ty Benefield"
+   ]
+  },
+  {
+   "headline": "Commanders put K Drew Stevens on IR, may be without WR Treylon Burks vs. Vikings",
+   "summary": "The Commanders placed kicker Drew Stevens on injured reserve on Monday and claimed Riley Patterson off waivers from the Ravens.",
+   "published": "2026-12-21",
+   "url": "https://www.espn.com/nfl/story/_/id/50851683/commanders-put-k-stevens-ir-wr-burks",
+   "players": [
+    "Drew Stevens",
+    "Riley Patterson"
+   ]
+  },
+  {
+   "headline": "Panthers' Tetairoa McMillan: No way Dave Canales resting me down stretch",
+   "summary": "Panthers WR Tetairoa McMillan isn't interested in resting during the final three games of the regular season, even with the Panthers clinching the division.",
+   "published": "2026-12-21",
+   "url": "https://www.espn.com/nfl/story/_/id/50851503/panthers-tetairoa-mcmillan-says-rest-stretch",
+   "players": [
+    "Tetairoa McMillan"
+   ]
+  },
+  {
+   "headline": "Patriots place 1st-round pick OT Caleb Lomu (knee) on injured reserve",
+   "summary": "The Patriots have placed first-round draft pick Caleb Lomu on injured reserve with a right knee injury, ending the offensive tackle's regular season.",
+   "published": "2026-12-21",
+   "url": "https://www.espn.com/nfl/story/_/id/50851497/patriots-place-1st-round-pick-caleb-lomu-injured-reserve",
+   "players": [
+    "Caleb Lomu"
+   ]
+  },
+  {
+   "headline": "Can Will Howard carry the Steelers past the Panthers?",
+   "summary": "Can Will Howard carry the Steelers past the Panthers? ",
+   "published": "2026-12-21",
+   "url": "https://www.espn.com/video/clip/_/id/50851230/can-howard-carry-steelers-panthers",
+   "players": [
+    "Will Howard"
+   ]
+  },
+  {
+   "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
+   "summary": "The Steelers will start Will Howard at quarterback on Sunday against the Panthers, coach Mike McCarthy announced Monday.",
+   "published": "2026-12-22",
+   "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
+   "players": [
+    "Will Howard",
+    "Mason Rudolph"
+   ]
+  },
   {
    "headline": "Fantasy football pickups: Mendoza, Wilson lead the way for Week 16",
    "summary": "Eric Karabell lists the top available players worth adding for the week ahead.",
@@ -88,6 +195,13 @@
    "summary": "Which Week 16 lines offered immediate value once odds came out? Here are the games we're jumping on now.",
    "published": "2026-12-21",
    "url": "https://www.espn.com/espn/betting/story/_/id/50845526/nfl-week-16-betting-odds-props-early-picks-predictions",
+   "players": []
+  },
+  {
+   "headline": "Football brought these Chiefs fans happiness during hardships",
+   "summary": "Football brought these Chiefs fans happiness during hardships",
+   "published": "2026-12-22",
+   "url": "https://www.espn.com/video/clip/_/id/50849204/football-brought-chiefs-fans-happiness-hardships",
    "players": []
   },
   {
@@ -261,141 +375,6 @@
    "published": "2026-12-21",
    "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
    "players": []
-  },
-  {
-   "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-   "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
-   "published": "2026-12-21",
-   "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
-   "players": [
-    "Drake Maye"
-   ]
-  },
-  {
-   "headline": "Detroit Lions vs. Minnesota Vikings: Game Highlights",
-   "summary": "Detroit Lions vs. Minnesota Vikings: Game Highlights",
-   "published": "2026-12-21",
-   "url": "https://www.espn.com/video/clip/_/id/50845520/game-highlights",
-   "players": [
-    "Jahmyr Gibbs",
-    "Jordan Addison",
-    "Kirk Cousins",
-    "Justin Jefferson"
-   ]
-  },
-  {
-   "headline": "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears",
-   "summary": "\u2014 The Detroit Lions got yet another gritty win under coach Dan Campbell.",
-   "published": "2026-12-21",
-   "url": "http://www.espn.com/nfl/recap?gameId=401873138",
-   "players": []
-  },
-  {
-   "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
-   "summary": "Check here for top moments and TDs from Week 15.",
-   "published": "2026-12-21",
-   "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026",
-   "players": []
-  },
-  {
-   "headline": "Lions' Amon-Ra St. Brown to have rib injury reevaluated Monday",
-   "summary": "Lions wide receiver Amon-Ra St. Brown was ruled out of Sunday night's win over the Vikings because of a rib injury.",
-   "published": "2026-12-21",
-   "url": "https://www.espn.com/nfl/story/_/id/50845031/lions-amon-ra-st-brown-ribs-ruled-vs-vikings",
-   "players": [
-    "Amon-Ra St Brown"
-   ]
-  },
-  {
-   "headline": "Prescott 'frustrated' after Cowboys clinch another losing record",
-   "summary": "Dak Prescott reflected on a \"very, very frustrating\" year that began with him putting Super Bowl expectations on the team and ended with a losing record.",
-   "published": "2026-12-21",
-   "url": "https://www.espn.com/nfl/story/_/id/50844796/qb-prescott-frustrated-cowboys-clinch-losing-record",
-   "players": [
-    "Dak Prescott"
-   ]
-  },
-  {
-   "headline": "Broncos grasp for answers to tackling woes as issue sours close call vs. Raiders",
-   "summary": "Against the Raiders, the Broncos missed 10 more tackles, upping their league-worst total to 95, 17 more than the next-worst team, the Dolphins, after Sunday's play.",
-   "published": "2026-12-21",
-   "url": "https://www.espn.com/nfl/story/_/id/50844783/broncos-grasp-answers-tackling-woes",
-   "players": []
-  },
-  {
-   "headline": "Tracking Jaguars CB/WR Travis Hunter's 2026 season: Snaps on offense, defense",
-   "summary": "Every week, we will look at how many snaps the two-way corner/receiver plays on offense and defense. Is there a trend in his usage?",
-   "published": "2026-12-21",
-   "url": "https://www.espn.com/nfl/story/_/id/50043976/jacksonville-jaguars-travis-hunter-stats-snaps-tracker",
-   "players": [
-    "Travis Hunter"
-   ]
-  },
-  {
-   "headline": "Rams' Myles Garrett: Baited Cowboys' Terence Steele into head-butt on 4th down",
-   "summary": "Myles Garrett has been around the league long enough to know when it's time to try a veteran move.",
-   "published": "2026-12-21",
-   "url": "https://www.espn.com/nfl/story/_/id/50844635/rams-myles-garrett-baited-cowboys-terence-steele-headbutt-fourth-down",
-   "players": [
-    "Myles Garrett",
-    "Terence Steele"
-   ]
-  },
-  {
-   "headline": "Betting buzz: Late CFP, NFL overs cause chaos at sportsbooks",
-   "summary": "A flurry of points in the second half of two games on Saturday night had an enormous impact on sportsbooks.",
-   "published": "2026-12-21",
-   "url": "https://www.espn.com/espn/betting/story/_/id/49466506/nfl-betting-buzz-odds-updates-line-moves-spreads",
-   "players": []
-  },
-  {
-   "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
-   "summary": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
-   "published": "2026-12-21",
-   "url": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late",
-   "players": []
-  },
-  {
-   "headline": "Fantasy winners and losers: Panthers deliver in big way; Taylor, Warren go quiet",
-   "summary": "Tetairoa McMillian, Caleb Williams and Josh Allen propelled fantasy teams in Week 15, while CeeDee Lamb, Jonathan Taylor and Jaylen Warren were among the biggest disappointments.",
-   "published": "2026-12-21",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50841695/nfl-week-15-fantasy-football-winners-losers-injuries-rankings-more",
-   "players": [
-    "Chuba Hubbard",
-    "Baker Mayfield",
-    "Carnell Tate",
-    "Bryce Young",
-    "Josh Allen",
-    "Tetairoa McMillan",
-    "Caleb Williams",
-    "Jordan Love",
-    "Malik Nabers",
-    "Sean Tucker",
-    "Matthew Golden",
-    "Jonathan Taylor",
-    "Emeka Egbuka",
-    "Jaylen Warren",
-    "Jayden Daniels",
-    "Ashton Jeanty",
-    "Blake Corum",
-    "CeeDee Lamb",
-    "Dak Prescott",
-    "Fernando Mendoza",
-    "Javonte Williams"
-   ]
-  },
-  {
-   "headline": "Judging overreactions to NFL Week 15: Panthers, Packers could get hot?",
-   "summary": "Are the Panthers set for a playoff run? Are the Jets a year away from crashing the party? Could the Bucs move on from Baker Mayfield? Let's overreact.",
-   "published": "2026-12-21",
-   "url": "https://www.espn.com/nfl/story/_/id/50838826/week-15-overreactions-2026-graziano-panthers-mayfield-jets",
-   "players": [
-    "Elic Ayomanor",
-    "Blake Corum",
-    "Caleb Williams",
-    "Jaylen Warren",
-    "Tommy Tremble"
-   ]
   }
  ]
 }

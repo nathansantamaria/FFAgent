@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-12-21T20:03:57+00:00",
+ "fetched_at": "2026-12-22T03:39:47+00:00",
  "adds": [
   {
    "name": "Emanuel Wilson",
-   "count": 220320
-  },
-  {
-   "name": "Tommy Tremble",
-   "count": 142560
+   "count": 283032
   },
   {
    "name": "Brian Robinson Jr.",
-   "count": 108354
+   "count": 130398
+  },
+  {
+   "name": "Tommy Tremble",
+   "count": 107852
   },
   {
    "name": "Fernando Mendoza",
-   "count": 90920
+   "count": 83672
   },
   {
    "name": "Elic Ayomanor",
-   "count": 80676
-  },
-  {
-   "name": "Gunnar Helm",
-   "count": 77497
+   "count": 83536
   },
   {
    "name": "New Orleans Saints",
-   "count": 76100
+   "count": 82350
   },
   {
-   "name": "Raheim Sanders",
-   "count": 58296
+   "name": "Will Howard",
+   "count": 81865
+  },
+  {
+   "name": "Gunnar Helm",
+   "count": 77189
   },
   {
    "name": "Jordan Addison",
-   "count": 48924
-  },
-  {
-   "name": "Sean Tucker",
-   "count": 41022
-  },
-  {
-   "name": "Pat Bryant",
-   "count": 40408
-  },
-  {
-   "name": "Detroit Lions",
-   "count": 40122
-  },
-  {
-   "name": "Khalil Shakir",
-   "count": 38430
-  },
-  {
-   "name": "Houston Texans",
-   "count": 28690
+   "count": 46746
   },
   {
    "name": "Matt Gay",
-   "count": 28530
+   "count": 39370
+  },
+  {
+   "name": "Detroit Lions",
+   "count": 39141
+  },
+  {
+   "name": "Pat Bryant",
+   "count": 34632
+  },
+  {
+   "name": "Raheim Sanders",
+   "count": 31960
+  },
+  {
+   "name": "Houston Texans",
+   "count": 29815
+  },
+  {
+   "name": "Sean Tucker",
+   "count": 29313
+  },
+  {
+   "name": "Khalil Shakir",
+   "count": 28098
   },
   {
    "name": "Quentin Johnston",
-   "count": 26432
+   "count": 27559
   },
   {
    "name": "Kyle Pitts Sr.",
-   "count": 23443
-  },
-  {
-   "name": "Braelon Allen",
-   "count": 21832
-  },
-  {
-   "name": "Colby Parkinson",
-   "count": 21474
-  },
-  {
-   "name": "Konata Mumpfield",
-   "count": 21456
+   "count": 21371
   },
   {
    "name": "Spencer Rattler",
-   "count": 20408
+   "count": 20568
   },
   {
    "name": "Jason Sanders",
-   "count": 19380
+   "count": 20435
   },
   {
-   "name": "Audric Estime",
-   "count": 16038
+   "name": "Tanner McKee",
+   "count": 18928
   },
   {
-   "name": "Seth McGowan",
-   "count": 15456
+   "name": "Braelon Allen",
+   "count": 18264
   },
   {
-   "name": "Tyler Higbee",
-   "count": 15363
+   "name": "Samaje Perine",
+   "count": 17100
+  },
+  {
+   "name": "Isaac TeSlaa",
+   "count": 16216
+  },
+  {
+   "name": "Xavier Restrepo",
+   "count": 14574
   }
  ]
 }
