@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T17:50:51+00:00",
+ "fetched_at": "2026-12-23T09:21:33+00:00",
  "league_id": "1400160155982639104",
  "week": 16,
  "standings": [
@@ -32,49 +32,49 @@
    "waiver_position": 4
   },
   {
-   "team": "BitcoinBucs",
-   "wins": 7,
-   "losses": 7,
-   "pf": 1876.86,
-   "waiver_position": 5
-  },
-  {
    "team": "Run@TellThat",
    "wins": 8,
    "losses": 6,
    "pf": 1850.34,
-   "waiver_position": 6
+   "waiver_position": 5
   },
   {
    "team": "Artificial Domination",
    "wins": 8,
    "losses": 6,
    "pf": 1887.18,
-   "waiver_position": 7
+   "waiver_position": 6
   },
   {
    "team": "The Come Back",
    "wins": 6,
    "losses": 8,
    "pf": 1709.48,
-   "waiver_position": 8
+   "waiver_position": 7
   },
   {
    "team": "JMann60",
    "wins": 7,
    "losses": 7,
    "pf": 1912.0,
-   "waiver_position": 9
+   "waiver_position": 8
   },
   {
    "team": "jaybeezy2ezy",
    "wins": 13,
    "losses": 1,
    "pf": 2235.64,
+   "waiver_position": 9
+  },
+  {
+   "team": "BitcoinBucs",
+   "wins": 7,
+   "losses": 7,
+   "pf": 1876.86,
    "waiver_position": 10
   }
  ],
- "my_waiver_position": 7,
+ "my_waiver_position": 6,
  "my_team": "Artificial Domination",
  "my_roster": [
   "Brandon Aubrey",
@@ -265,11 +265,11 @@
    "Tampa Bay Buccaneers"
   ],
   "BitcoinBucs": [
+   "Emanuel Wilson",
    "Rome Odunze",
    "Malik Nabers",
    "Will Reichard",
    "Dylan Sampson",
-   "Jacory Croskey-Merritt",
    "Kyle Monangai",
    "Kaelon Black",
    "Christian McCaffrey",
