@@ -1,16 +1,7 @@
 {
- "fetched_at": "2026-12-24T17:32:55+00:00",
+ "fetched_at": "2026-12-25T17:29:27+00:00",
  "week": 16,
  "games": [
-  {
-   "name": "HOU @ PHI",
-   "status": "Scheduled",
-   "date": "2026-12-25",
-   "score": {
-    "PHI": "0",
-    "HOU": "0"
-   }
-  },
   {
    "name": "GB @ CHI",
    "status": "Scheduled",
@@ -36,6 +27,15 @@
    "score": {
     "SEA": "0",
     "LAR": "0"
+   }
+  },
+  {
+   "name": "HOU @ PHI",
+   "status": "Final",
+   "date": "2026-12-25",
+   "score": {
+    "PHI": "13",
+    "HOU": "17"
    }
   },
   {

@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-12-24T17:32:55+00:00",
+ "fetched_at": "2026-12-25T17:29:27+00:00",
  "adds": [
   {
    "name": "Tank Bigsby",
-   "count": 987287
-  },
-  {
-   "name": "New Orleans Saints",
-   "count": 414100
+   "count": 430185
   },
   {
    "name": "Emanuel Wilson",
-   "count": 333738
+   "count": 384165
+  },
+  {
+   "name": "New Orleans Saints",
+   "count": 240475
   },
   {
    "name": "Brian Robinson Jr.",
-   "count": 289392
+   "count": 167892
   },
   {
    "name": "Fernando Mendoza",
-   "count": 257376
+   "count": 150856
   },
   {
    "name": "Gunnar Helm",
-   "count": 228186
+   "count": 148785
   },
   {
    "name": "Sean Tucker",
-   "count": 215172
-  },
-  {
-   "name": "Detroit Lions",
-   "count": 161757
-  },
-  {
-   "name": "Elic Ayomanor",
-   "count": 143476
-  },
-  {
-   "name": "Matt Gay",
-   "count": 138755
-  },
-  {
-   "name": "Spencer Rattler",
-   "count": 128160
-  },
-  {
-   "name": "Houston Texans",
-   "count": 127645
-  },
-  {
-   "name": "Justice Hill",
-   "count": 122805
+   "count": 132741
   },
   {
    "name": "Charlie Smyth",
-   "count": 119144
+   "count": 108952
   },
   {
-   "name": "Tommy Tremble",
-   "count": 110528
-  },
-  {
-   "name": "Pat Bryant",
-   "count": 98872
-  },
-  {
-   "name": "Baltimore Ravens",
-   "count": 79395
-  },
-  {
-   "name": "Brenton Strange",
-   "count": 75636
-  },
-  {
-   "name": "Quentin Johnston",
-   "count": 70161
-  },
-  {
-   "name": "Tanner McKee",
-   "count": 69496
-  },
-  {
-   "name": "Jake Bates",
-   "count": 67784
+   "name": "Detroit Lions",
+   "count": 107370
   },
   {
    "name": "Isaac TeSlaa",
-   "count": 61976
+   "count": 98760
   },
   {
-   "name": "Will Howard",
-   "count": 61775
+   "name": "Spencer Rattler",
+   "count": 96808
+  },
+  {
+   "name": "Elic Ayomanor",
+   "count": 84504
+  },
+  {
+   "name": "Matt Gay",
+   "count": 79330
+  },
+  {
+   "name": "Tommy Tremble",
+   "count": 67156
+  },
+  {
+   "name": "Justice Hill",
+   "count": 65205
+  },
+  {
+   "name": "Pat Bryant",
+   "count": 65152
+  },
+  {
+   "name": "Baltimore Ravens",
+   "count": 55785
+  },
+  {
+   "name": "Joe Mixon",
+   "count": 53614
+  },
+  {
+   "name": "Brenton Strange",
+   "count": 52641
+  },
+  {
+   "name": "Tampa Bay Buccaneers",
+   "count": 50675
+  },
+  {
+   "name": "Jake Bates",
+   "count": 47384
+  },
+  {
+   "name": "Houston Texans",
+   "count": 47215
   },
   {
    "name": "Caleb Douglas",
-   "count": 59864
+   "count": 46408
+  },
+  {
+   "name": "Quentin Johnston",
+   "count": 44324
   },
   {
    "name": "Jason Myers",
-   "count": 51325
+   "count": 40000
   }
  ]
 }
