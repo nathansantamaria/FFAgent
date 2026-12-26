@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-12-25T17:29:27+00:00",
+ "fetched_at": "2026-12-26T16:45:58+00:00",
  "adds": [
   {
-   "name": "Tank Bigsby",
-   "count": 430185
-  },
-  {
-   "name": "Emanuel Wilson",
-   "count": 384165
-  },
-  {
-   "name": "New Orleans Saints",
-   "count": 240475
-  },
-  {
    "name": "Brian Robinson Jr.",
-   "count": 167892
-  },
-  {
-   "name": "Fernando Mendoza",
-   "count": 150856
-  },
-  {
-   "name": "Gunnar Helm",
-   "count": 148785
-  },
-  {
-   "name": "Sean Tucker",
-   "count": 132741
-  },
-  {
-   "name": "Charlie Smyth",
-   "count": 108952
-  },
-  {
-   "name": "Detroit Lions",
-   "count": 107370
-  },
-  {
-   "name": "Isaac TeSlaa",
-   "count": 98760
-  },
-  {
-   "name": "Spencer Rattler",
-   "count": 96808
+   "count": 735036
   },
   {
    "name": "Elic Ayomanor",
-   "count": 84504
+   "count": 229452
   },
   {
-   "name": "Matt Gay",
-   "count": 79330
+   "name": "Isaac TeSlaa",
+   "count": 136992
   },
   {
-   "name": "Tommy Tremble",
-   "count": 67156
+   "name": "Emanuel Wilson",
+   "count": 119538
+  },
+  {
+   "name": "Gunnar Helm",
+   "count": 102928
+  },
+  {
+   "name": "New Orleans Saints",
+   "count": 99195
+  },
+  {
+   "name": "Jahan Dotson",
+   "count": 91977
+  },
+  {
+   "name": "Sean Tucker",
+   "count": 88092
+  },
+  {
+   "name": "Fernando Mendoza",
+   "count": 70040
+  },
+  {
+   "name": "Charlie Smyth",
+   "count": 69648
+  },
+  {
+   "name": "Xavier Restrepo",
+   "count": 69012
   },
   {
    "name": "Justice Hill",
-   "count": 65205
-  },
-  {
-   "name": "Pat Bryant",
-   "count": 65152
-  },
-  {
-   "name": "Baltimore Ravens",
-   "count": 55785
-  },
-  {
-   "name": "Joe Mixon",
-   "count": 53614
-  },
-  {
-   "name": "Brenton Strange",
-   "count": 52641
-  },
-  {
-   "name": "Tampa Bay Buccaneers",
-   "count": 50675
-  },
-  {
-   "name": "Jake Bates",
-   "count": 47384
-  },
-  {
-   "name": "Houston Texans",
-   "count": 47215
+   "count": 68238
   },
   {
    "name": "Caleb Douglas",
-   "count": 46408
+   "count": 64792
+  },
+  {
+   "name": "Joe Mixon",
+   "count": 62286
   },
   {
    "name": "Quentin Johnston",
-   "count": 44324
+   "count": 55482
   },
   {
-   "name": "Jason Myers",
-   "count": 40000
+   "name": "Keenan Allen",
+   "count": 54460
+  },
+  {
+   "name": "Detroit Lions",
+   "count": 53361
+  },
+  {
+   "name": "Savion Williams",
+   "count": 50568
+  },
+  {
+   "name": "Pat Bryant",
+   "count": 48552
+  },
+  {
+   "name": "Spencer Rattler",
+   "count": 45096
+  },
+  {
+   "name": "Samaje Perine",
+   "count": 38008
+  },
+  {
+   "name": "Tommy Tremble",
+   "count": 36532
+  },
+  {
+   "name": "Jordan Addison",
+   "count": 36108
+  },
+  {
+   "name": "Tampa Bay Buccaneers",
+   "count": 35385
+  },
+  {
+   "name": "Rico Dowdle",
+   "count": 32175
   }
  ]
 }

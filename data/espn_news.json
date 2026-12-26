@@ -1,320 +1,362 @@
 {
- "fetched_at": "2026-12-25T17:29:27+00:00",
+ "fetched_at": "2026-12-26T16:45:58+00:00",
  "articles": [
   {
-   "headline": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
+   "headline": "This young fan is stoked to get an Amon-Ra St. Brown jersey for Christmas",
+   "summary": "This young fan is stoked to get an Amon-Ra St. Brown jersey for Christmas",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/video/clip/_/id/50884613/this-young-fan-stoked-get-amon-ra-st-brown-jersey-christmas",
+   "players": [
+    "Amon-Ra St Brown"
+   ]
+  },
+  {
+   "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
+   "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
+   "players": []
+  },
+  {
+   "headline": "Best bets and top prop plays for Saturday's Commanders-Vikings game",
+   "summary": "Odds, analysis and picks to help you bet Commanders-Vikings on Saturday night.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50873046/nfl-week-16-odds-commanders-vikings-betting-preview",
+   "players": [
+    "Jayden Daniels"
+   ]
+  },
+  {
+   "headline": "Best bets and top prop plays for Saturday's Bengals-Colts game",
+   "summary": "Odds, analysis and picks to help you bet Bengals-Colts on Saturday afternoon.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50873890/nfl-week-16-odds-bengals-colts-betting-preview",
+   "players": [
+    "Anthony Richardson Sr",
+    "Tyler Warren",
+    "Joe Burrow"
+   ]
+  },
+  {
+   "headline": "Fantasy football flex and superflex rankings for Week 16",
+   "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50850544/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+   "players": []
+  },
+  {
+   "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+   "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+   "players": []
+  },
+  {
+   "headline": "Nakobe Dean on the state of the Raiders' defense, his health in 2026",
+   "summary": "We spoke with Nakobe Dean about his return to health and his first season in Las Vegas.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50871065/las-vegas-raiders-nakobe-dean-leader-defense",
+   "players": [
+    "Nakobe Dean"
+   ]
+  },
+  {
+   "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
+   "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 16, and Chargers-Dolphins will impact the No. 1 pick race.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+   "players": []
+  },
+  {
+   "headline": "Titans' Anthony Hill Jr. having impressive rookie campaign",
+   "summary": "The middle linebacker is being groomed to be the quarterback of Robert Saleh's defense.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50866874/titans-anthony-hill-impressive-rookie-season-2026",
+   "players": [
+    "Anthony Hill Jr"
+   ]
+  },
+  {
+   "headline": "2026 NFL playoff picture: Chances to make it, risers and fallers in Week 16",
+   "summary": "We're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+   "players": []
+  },
+  {
+   "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+   "summary": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ]
+  },
+  {
+   "headline": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+   "summary": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss",
+   "players": []
+  },
+  {
+   "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+   "summary": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas",
+   "players": []
+  },
+  {
+   "headline": "JSN's performance helps lift Seahawks to win, hurting Rams' playoff hopes",
+   "summary": "Can the Rams still make the playoffs? Has Seattle found its winning formula? What to know after Friday night's game.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50882023/rams-seahawks-christmas-playoffs-darnold-jsn-stafford",
+   "players": [
+    "Sam Darnold",
+    "Jaxon Smith-Njigba",
+    "Matthew Stafford"
+   ]
+  },
+  {
+   "headline": "Seahawks capitalize on Rams' costly fourth-down gamble to strengthen playoff position",
+   "summary": "\u2014 Jarran Reed and Byron Murphy II stuffed Matthew Stafford on a fourth-down quarterback sneak, and Sam Darnold connected with Jaxon Smith-Njigba for the go-ahead touchdown on the next play as the Seattle Seahawks defeated the Los Angeles Rams 20-13 on...",
+   "published": "2026-12-26",
+   "url": "http://www.espn.com/nfl/recap?gameId=401873143",
+   "players": []
+  },
+  {
+   "headline": "Jaxon Smith-Njigba's pace to break NFL receiving record: First WR to 2,000 yards?",
+   "summary": "JSN has 1,734 receiving yards through 15 games. We are tracking how close he comes to breaking Calvin Johnson's record of 1,964 yards.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50646627/receiving-record-jaxon-smith-njigba-calvin-johnson",
+   "players": [
+    "Jaxon Smith-Njigba"
+   ]
+  },
+  {
+   "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
+   "summary": "Check here for top moments and TDs from Week 16.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
+   "players": []
+  },
+  {
+   "headline": "Seahawks take down Rams to secure third straight 10-win season",
+   "summary": "Seahawks take down Rams to secure third straight 10-win season",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/video/clip/_/id/50882037/seahawks-take-rams-secure-third-straight-10-win-season",
+   "players": [
+    "AJ Barner",
+    "Sam Darnold",
+    "Blake Corum",
+    "Devon Witherspoon",
+    "Matthew Stafford"
+   ]
+  },
+  {
+   "headline": "NFL Week 16 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+   "summary": "Get ready for 49ers-Chiefs, Giants-Lions, Panthers-Steelers and more. We have picks, predictions and more for 12 remaining games this week.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
+   "players": []
+  },
+  {
+   "headline": "Bills' DJ Moore returns from injury scare to catch game-winning TD",
+   "summary": "DJ Moore bounced back from what looked like a terrible injury to catch the game-deciding TD off a 46-yard heave from Josh Allen.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td",
+   "players": [
+    "DJ Moore",
+    "Josh Allen"
+   ]
+  },
+  {
+   "headline": "Broncos' Pat Bryant owns late fumble, Bo Nix expresses faith in WR",
+   "summary": "Pat Bryant took responsibility after his fumble ended a late Broncos rally in a loss to the Bills and QB Bo Nix said he'll have no hesitation going back to Bryant in a big moment.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50881598/broncos-bryant-owns-late-fumble-nix-expresses-faith-wr",
+   "players": [
+    "Pat Bryant",
+    "Bo Nix"
+   ]
+  },
+  {
+   "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+   "summary": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
+   "players": []
+  },
+  {
+   "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes",
+   "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+   "players": [
+    "Drake Maye"
+   ]
+  },
+  {
+   "headline": "Packers not happy with calls, mistakes after loss to Bears",
+   "summary": "The loss put the Packers on the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney",
+   "players": [
+    "Xavier McKinney"
+   ]
+  },
+  {
+   "headline": "Buffalo Bills vs. Denver Broncos Game Highlights",
+   "summary": "Buffalo Bills vs. Denver Broncos Game Highlights",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/video/clip/_/id/50881136/buffalo-bills-vs-denver-broncos-game-highlights",
+   "players": [
+    "Josh Allen",
+    "Bo Nix",
+    "Terrel Bernard"
+   ]
+  },
+  {
+   "headline": "Bills clear path to No. 1 seed with thrilling win over Broncos",
+   "summary": "Buffalo just needs one win or a Denver loss in the final two games to wrap up the top seed.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50880329/broncos-bills-christmas-day-afc-top-seed",
+   "players": [
+    "Josh Allen",
+    "Bo Nix",
+    "DJ Moore",
+    "James Cook III",
+    "Jonah Coleman",
+    "Troy Franklin",
+    "Pat Surtain II"
+   ]
+  },
+  {
+   "headline": "Josh Allen\u2019s late 46-yard TD stuns the Broncos, snapping Denver\u2019s 18-game one-score streak",
+   "summary": "\u2014 Bo Nix and the Denver Broncos don't own the fourth-quarter magic anymore and neither do they have the inside track at the AFC's top playoff seed, which belongs to Josh Allen and the Buffalo Bills, who rallied for a 24-20 Christmas Day win in the...",
+   "published": "2026-12-26",
+   "url": "http://www.espn.com/nfl/recap?gameId=401873142",
+   "players": []
+  },
+  {
+   "headline": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
    "summary": "NFL players set the tone in Week 16 by arriving in style.",
    "published": "2026-12-25",
    "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
    "players": []
   },
   {
-   "headline": "Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance",
-   "summary": "The Packers' Micah Parsons seemed to reaffirm his anti-Santa stance when he arrived for the Christmas Day game against the Chicago Bears wearing a Grinch mask.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/nfl/story/_/id/50878816/packers-micah-parsons-goes-grinch-reaffirms-anti-santa",
+   "headline": "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+   "summary": "Packers LB Zaire Franklin was adamant he didn't twist RB Kyle Monangai's leg in a play that many Bears players called dirty and that resulted in a knee injury.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
    "players": [
-    "Micah Parsons"
+    "Zaire Franklin",
+    "Kyle Monangai"
    ]
   },
   {
-   "headline": "Micah Parsons arrives as the Grinch to pivotal Packers' matchup in Chicago",
-   "summary": "Micah Parsons arrives as the Grinch to pivotal Packers' matchup in Chicago",
+   "headline": "Schottenheimer: Cowboys' scout team cards found, not game plan",
+   "summary": "Cowboys coach Brian Schottenheimer said the team left a packet of scout team cards inside Ford Field, not their game plan, as had been previously reported.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50880331/schottenheimer-cowboys-scout-team-cards-found-not-game-plan",
+   "players": []
+  },
+  {
+   "headline": "Zaire Franklin defends himself after Kyle Monangai's injury",
+   "summary": "Zaire Franklin defends himself after Kyle Monangai's injury",
    "published": "2026-12-25",
-   "url": "https://www.espn.com/video/clip/_/id/50878745/micah-parsons-arrives-grinch-pivotal-packers-matchup-chicago",
+   "url": "https://www.espn.com/video/clip/_/id/50880246/zaire-franklin-defends-kyle-monangai-injury",
    "players": [
-    "Micah Parsons"
+    "Zaire Franklin"
    ]
   },
   {
-   "headline": "'First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record",
-   "summary": "'First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/video/clip/_/id/50878577/first-take-crew-criticizes-sirianni-ertz-get-eagles-record",
-   "players": []
-  },
-  {
-   "headline": "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-   "summary": "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/video/clip/_/id/50878404/why-tannenbaum-whitner-expect-chiefs-one-done-playoffs",
+   "headline": "Seahawks elevate RB Joe Mixon off practice squad, plays vs. Rams",
+   "summary": "Seahawks elevated RB Joe Mixon off their practice squad, and he played against the Rams on Friday night.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50880005/seahawks-elevate-mixon-practice-squad-play-vs-rams",
    "players": [
-    "Kenneth Walker III",
-    "Patrick Mahomes",
-    "Travis Kelce"
+    "Joe Mixon"
    ]
   },
   {
-   "headline": "Fantasy football flex and superflex rankings for Week 16",
-   "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/fantasy/football/story/_/id/50850544/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 16: Wide receiver",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850471/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings Week 16: PPR and superflex",
-   "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 16: Running back",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850321/nfl-fantasy-football-rankings-2026-rb-running-back",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 16: Tight end",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50854954/nfl-fantasy-football-rankings-2026-te-tight-end",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 16: D/ST",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855167/nfl-fantasy-football-rankings-2026-dst-defense",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 16: Quarterback",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850131/nfl-fantasy-football-rankings-2026-qb-quarterback",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 16: IDP",
-   "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855235/nfl-fantasy-football-rankings-2026-idp",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 16: Kicker",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855070/nfl-fantasy-football-rankings-2026-k-kicker",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Friday's games",
-   "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
-   "players": []
-  },
-  {
-   "headline": "Fantasy playbook: Week 16's lineup locks and projected scores for each game",
-   "summary": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/fantasy/football/story/_/id/50857690/fantasy-playbook-projections-lineup-locks-week-16-shadow",
-   "players": []
-  },
-  {
-   "headline": "Texans snap 3-game skid on Stroud's late TD toss to ex-Buckeyes buddy Harrison",
-   "summary": "On a gloomy wet night, C.J. Stroud saved his best for last, throwing the game-winning touchdown pass in the Texans' 17-13 win over the Eagles, snapping a three-game losing streak.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/nfl/story/_/id/50877980/texans-snap-3-game-skid-stroud-late-td-toss-harrison",
+   "headline": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
+   "summary": "The 49ers will be without four key starters for Sunday afternoon's game against the Chiefs, including receivers Mike Evans and Deebo Samuel.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
    "players": [
-    "CJ Stroud"
+    "Mike Evans",
+    "Deebo Samuel Sr",
+    "Dominick Puni",
+    "Deommodore Lenoir"
    ]
   },
   {
-   "headline": "NFL Christmas Day, Week 16 predictions: Upsets, stat lines, TD scorers, more",
-   "summary": "Four sacks for the Bills? Touchdowns for T.J. Hockenson and Isaiah Likely? An upset for the Steelers? Let's predict 12 things for Week 16.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/nfl/story/_/id/50867345/week-16-predictions-upsets-touchdowns-stats-2026",
+   "headline": "Swift scores 2 TDs as the Bears beat the Packers 21-19 to clinch playoff spot",
+   "summary": "\u2014 Caleb Williams and the Chicago Bears are going to the playoffs for the second straight year. And they want more.",
+   "published": "2026-12-26",
+   "url": "http://www.espn.com/nfl/recap?gameId=401873141",
    "players": []
   },
   {
-   "headline": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
-   "summary": "Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for 15 remaining games this week -- including three Christmas Day matchups.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
-   "players": []
-  },
-  {
-   "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-   "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
-   "players": []
-  },
-  {
-   "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
-   "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 16, and Chargers-Dolphins will impact the No. 1 pick race.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-   "players": []
-  },
-  {
-   "headline": "NFL holiday gift exchanges: The rules, best gifts and quarterbacks who spend big",
-   "summary": "Whether playing it for fun or sentiment, NFL gift exchanges can mean a lot to a locker room.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents",
+   "headline": "Bears clinch playoff berth with wild win over Packers",
+   "summary": "The Bears took an early lead but had to hold on by denying a 2-point conversion attempt.",
+   "published": "2026-12-26",
+   "url": "https://www.espn.com/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love",
    "players": [
-    "Nick Allegretti",
-    "Cooper Beebe",
-    "Bo Nix",
-    "Patrick Mahomes",
-    "Aaron Rodgers",
-    "Mike Jackson"
+    "Caleb Williams",
+    "Jordan Love"
    ]
   },
   {
-   "headline": "2026 NFL playoff picture: Chances to make it, risers and fallers in Week 16",
-   "summary": "With Week 16 underway, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+   "headline": "Green Bay Packers vs. Chicago Bears Game Highlights",
+   "summary": "Green Bay Packers vs. Chicago Bears Game Highlights",
    "published": "2026-12-25",
-   "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
-   "players": []
-  },
-  {
-   "headline": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale",
-   "summary": "Eagles coach Nick Sirianni took the heat after tight end Zach Ertz, who needed one catch to set the franchise career receptions record, was inexplicably blanked in Thursday's 17-13 loss to the Texans.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
+   "url": "https://www.espn.com/video/clip/_/id/50879793/green-bay-packers-vs-chicago-bears-game-highlights",
    "players": [
-    "Zach Ertz"
+    "Caleb Williams",
+    "D'Andre Swift",
+    "Jordan Love",
+    "Matthew Golden"
    ]
   },
   {
-   "headline": "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly",
-   "summary": "\u2014 A chance to win on the road in a dreary, sloppy game in front of not much more than a few thousand fans was there for the Texans.",
+   "headline": "Browns RB Judkins to return from 2-game absence vs. Ravens",
+   "summary": "Browns running back Quinshon Judkins will return to the lineup and play in Sunday's road game against the Ravens after missing the last two games because of a concussion.",
    "published": "2026-12-25",
-   "url": "http://www.espn.com/nfl/recap?gameId=401873140",
-   "players": []
-  },
-  {
-   "headline": "Texans score late to beat Eagles in sloppy Christmas Eve game",
-   "summary": "Houston snapped a three-game losing streak in a comeback win over Philadelphia. Here's what we learned.\ufeff",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve",
+   "url": "https://www.espn.com/nfl/story/_/id/50879760/browns-rb-judkins-return-2-game-absence-vs-ravens",
    "players": [
-    "CJ Stroud"
+    "Quinshon Judkins"
    ]
   },
   {
-   "headline": "Houston Texans vs. Philadelphia Eagles: Game Highlights",
-   "summary": "Houston Texans vs. Philadelphia Eagles: Game Highlights",
+   "headline": "Falcons without star RB Bijan Robinson, WR Drake London vs. Buccaneers",
+   "summary": "Running back Bijan Robinson and wide receiver Drake London have both been ruled out for the  Falcons for their game Sunday against the Buccaneers.",
    "published": "2026-12-25",
-   "url": "https://www.espn.com/video/clip/_/id/50876954/game-highlights",
+   "url": "https://www.espn.com/nfl/story/_/id/50879618/falcons-star-rb-robinson-wr-london-vs-buccaneers",
    "players": [
-    "Tank Bigsby",
-    "Marvin Harrison Jr",
-    "Foster Moreau",
-    "Derek Stingley Jr"
+    "Bijan Robinson",
+    "Drake London"
    ]
   },
   {
-   "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
-   "summary": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
+   "headline": "Ravens sack leader Green ruled out vs. Browns with foot injury",
+   "summary": "Ravens sacks leader Mike Green has been ruled out for Sunday's game against the Browns.",
    "published": "2026-12-25",
-   "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
-   "players": []
-  },
-  {
-   "headline": "Eagles LB Jeremiah Trotter Jr. carted off with knee injury, ruled out vs. Texans",
-   "summary": "Eagles linebacker Jeremiah Trotter Jr. was carted off after injuring a knee in the second quarter of Thursday night's game against the Texans.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/nfl/story/_/id/50876393/eagles-lb-jeremiah-trotter-carted-knee-injury-vs-texans",
+   "url": "https://www.espn.com/nfl/story/_/id/50879594/ravens-sack-leader-green-ruled-vs-browns-foot-injury",
    "players": [
-    "Jeremiah Trotter Jr"
+    "Mike Green"
    ]
   },
   {
-   "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-   "summary": "Check here for top moments and TDs from Week 16, starting with Thursday's Houston at Philadelphia game.",
+   "headline": "Titans rookie WR Carnell Tate ruled out vs. Raiders with ankle injury",
+   "summary": "The Titans will be without rookie wide receiver Carnell Tate when they face the Raiders on Sunday. Tate was ruled out after missing practice this week due to an ankle injury.",
    "published": "2026-12-25",
-   "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
-   "players": []
-  },
-  {
-   "headline": "Titans' Cam Ward faces Raiders' Fernando Mendoza in a rare matchup of No. 1 pick QBs",
-   "summary": "\u2014 If their college history is any indication, Sunday's meeting involving quarterbacks Cam Ward of Tennessee and Fernando Mendoza of Las Vegas should make for quite an offensive show.",
-   "published": "2026-12-24",
-   "url": "http://www.espn.com/nfl/preview?gameId=401873152",
-   "players": []
-  },
-  {
-   "headline": "Buccaneers are looking to complete sweep as Falcons turn to QB Daniel Jones with an eye on 2027",
-   "summary": "\u2014 An Atlanta Falcons team with four wins will unveil its fourth starting quarterback of the season when Daniel...",
-   "published": "2026-12-24",
-   "url": "http://www.espn.com/nfl/preview?gameId=401873146",
-   "players": []
-  },
-  {
-   "headline": "Seahawks and Rams set for Christmas Day showdown with playoff implications",
-   "summary": "\u2014 The Los Angeles Rams and Seattle Seahawks will face each other twice in the final three games of the regular season \u2014 beginning on Christmas Day \u2014 in matchups with major playoff implications.",
-   "published": "2026-12-24",
-   "url": "http://www.espn.com/nfl/preview?gameId=401873143",
-   "players": []
-  },
-  {
-   "headline": "Cardinals' Jeremiyah Love activated from IR, might return Sunday vs. Saints",
-   "summary": "Cardinals running back Jeremiyah Love was a limited participant at Thursday's practice and could return from a six-game absence Sunday against the Saints.",
-   "published": "2026-12-24",
-   "url": "https://www.espn.com/nfl/story/_/id/50875333/cardinals-jeremiyah-love-activated-ir-return-vs-saints",
+   "url": "https://www.espn.com/nfl/story/_/id/50879568/titans-rookie-wr-carnell-tate-ruled-ankle-injury",
    "players": [
-    "Jeremiyah Love"
+    "Carnell Tate"
    ]
-  },
-  {
-   "headline": "Lions' Amon-Ra St. Brown hopes to play through broken rib against Giants",
-   "summary": "Lions receiver Amon-Ra St. Brown said he suffered a broken rib last week against the Vikings but will \"do everything I can to be out there\" Monday night against the Giants.",
-   "published": "2026-12-25",
-   "url": "https://www.espn.com/nfl/story/_/id/50875230/lions-amon-ra-st-brown-hopes-play-broken-rib-vs-giants",
-   "players": [
-    "Amon-Ra St Brown"
-   ]
-  },
-  {
-   "headline": "Dolphins, Chargers set to play Sunday in a game with big draft implications",
-   "summary": "\u2014 The Miami Dolphins have the NFL's worst record at 1-13. The Los Angeles Chargers have the NFL's second-worst record at 2-12.",
-   "published": "2026-12-24",
-   "url": "http://www.espn.com/nfl/preview?gameId=401873150",
-   "players": []
-  },
-  {
-   "headline": "Lions, Giants meet on Monday night in Motown, both hoping to take step toward winning division title",
-   "summary": "\u2014 The Detroit Lions have put themselves in position to potentially win the NFC North for the third time in four years despite losing some of their best players to injuries, with All-Pro receiver ",
-   "published": "2026-12-25",
-   "url": "http://www.espn.com/nfl/preview?gameId=401873155",
-   "players": []
-  },
-  {
-   "headline": "Trevor Lawrence is set to return as Jaguars play rare Sunday night road game at Cowboys",
-   "summary": "\u2014 Trevor Lawrence is expected to return for the Jacksonville Jaguars after spending more than a week in concussion protocol, which...",
-   "published": "2026-12-24",
-   "url": "http://www.espn.com/nfl/preview?gameId=401873154",
-   "players": []
-  },
-  {
-   "headline": "Charbonnet out for Seahawks vs. Rams; Wilson set to lead backfield",
-   "summary": "The Seattle Seahawks ruled out running back Zach Charbonnet on Thursday for their Christmas Day matchup against the Los Angeles Rams because of a concussion.",
-   "published": "2026-12-24",
-   "url": "https://www.espn.com/nfl/story/_/id/50875170/seahawks-rule-charbonnet-jobe-christmas-game-rams",
-   "players": [
-    "Zach Charbonnet",
-    "Josh Jobe"
-   ]
-  },
-  {
-   "headline": "Tommy DeVito and Patriots will try to keep playoff push going when they face Geno Smith and Jets",
-   "summary": "\u2014 Geno Smith is not at all surprised by how Tommy DeVito has stepped in for the New England Patriots at quarterback and kept them in the thick of the AFC...",
-   "published": "2026-12-24",
-   "url": "http://www.espn.com/nfl/preview?gameId=401873151",
-   "players": []
   }
  ]
 }
