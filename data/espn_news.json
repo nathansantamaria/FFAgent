@@ -1,6 +1,247 @@
 {
- "fetched_at": "2026-12-27T20:26:13+00:00",
+ "fetched_at": "2026-12-27T23:23:55+00:00",
  "articles": [
+  {
+   "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
+   "summary": "Check here for top moments and TDs from Week 16.",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
+   "players": []
+  },
+  {
+   "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+   "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+   "players": []
+  },
+  {
+   "headline": "Dolphins, on cusp of clinching No. 1 pick, express urgency to win",
+   "summary": "Now one loss away from clinching the No. 1 pick in the 2027 draft, Dolphins players expressed an urgency to win after letting victory slip vs. the Chargers.",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/nfl/story/_/id/50895354/dolphins-cusp-securing-no-1-pick-preach-urgency-win",
+   "players": []
+  },
+  {
+   "headline": "Falcons QB Daniel Jones expected to start in Week 17 against Saints",
+   "summary": "QB Daniel Jones got his first start under his belt for the Falcons on Sunday and the expectation is he will start again in Week 17 against the Saints.",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/nfl/story/_/id/50895352/falcons-qb-daniel-jones-expected-start-week-17",
+   "players": [
+    "Daniel Jones"
+   ]
+  },
+  {
+   "headline": "Panthers players face tough fantasy matchup with Seahawks in Week 17",
+   "summary": "Panthers players face tough fantasy matchup with Seahawks in Week 17",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/video/clip/_/id/50895347/panthers-players-face-tough-fantasy-matchup-seahawks-week-17",
+   "players": [
+    "Bryce Young",
+    "Chuba Hubbard",
+    "Tetairoa McMillan",
+    "Jalen Coker",
+    "Tommy Tremble"
+   ]
+  },
+  {
+   "headline": "Can Omarion Hampton be trusted in fantasy lineups in Week 17?",
+   "summary": "Can Omarion Hampton be trusted in fantasy lineups in Week 17?",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/video/clip/_/id/50895293/can-omarion-hampton-trusted-fantasy-lineups-week-17",
+   "players": [
+    "Omarion Hampton"
+   ]
+  },
+  {
+   "headline": "Patriots' Williams defends rep after hit on Smith: 'I don't play this game dirty'",
+   "summary": "Patriots defensive tackle Milton Williams passionately defended his reputation after his roughing-the-passer penalty for a play on Jets quarterback Geno Smith.",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/nfl/story/_/id/50895285/patriots-dt-williams-defends-reputation-hit-qb-smith",
+   "players": [
+    "Milton Williams",
+    "Geno Smith"
+   ]
+  },
+  {
+   "headline": "Why Khalil Shakir has been feasting in the fantasy playoffs",
+   "summary": "Why Khalil Shakir has been feasting in the fantasy playoffs",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/video/clip/_/id/50895216/why-khalil-shakir-feasting-fantasy-playoffs",
+   "players": [
+    "Khalil Shakir"
+   ]
+  },
+  {
+   "headline": "Why Caleb Douglas is a viable starter in the fantasy championship",
+   "summary": "Why Caleb Douglas is a viable starter in the fantasy championship",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/video/clip/_/id/50895206/why-caleb-douglas-viable-starter-fantasy-championship",
+   "players": [
+    "Caleb Douglas"
+   ]
+  },
+  {
+   "headline": "NFL Week 16: Big takeaways, questions and fantasy spin from every weekend game",
+   "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out this weekend's games.",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
+   "players": []
+  },
+  {
+   "headline": "Carolina Panthers vs. Pittsburgh Steelers Game Highlights",
+   "summary": "Carolina Panthers vs. Pittsburgh Steelers Game Highlights",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights",
+   "players": [
+    "Devin Lloyd",
+    "Chuba Hubbard",
+    "Bryce Young",
+    "Will Lee III"
+   ]
+  },
+  {
+   "headline": "How active NFL players continue to redefine all-time sack list",
+   "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+   "players": [
+    "Myles Garrett",
+    "TJ Watt",
+    "Aaron Donald",
+    "Von Miller",
+    "Cameron Jordan",
+    "Calais Campbell",
+    "Danielle Hunter",
+    "Khalil Mack"
+   ]
+  },
+  {
+   "headline": "Los Angeles Chargers vs. Miami Dolphins: Game Highlights",
+   "summary": "Los Angeles Chargers vs. Miami Dolphins: Game Highlights",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/video/clip/_/id/50894729/game-highlights",
+   "players": [
+    "Daniel Carlson",
+    "Justin Herbert",
+    "Ollie Gordon II",
+    "Kaytron Allen"
+   ]
+  },
+  {
+   "headline": "Ravens blow another late lead, but this time they prevail 23-20 in overtime against Browns",
+   "summary": "\u2014 As poorly as they've played in the fourth quarter, the Baltimore Ravens aren't so bad once they get to overtime.",
+   "published": "2026-12-27",
+   "url": "http://www.espn.com/nfl/recap?gameId=401873149",
+   "players": []
+  },
+  {
+   "headline": "Tampa Bay Buccaneers vs. Atlanta Falcons: Game Highlight",
+   "summary": "Tampa Bay Buccaneers vs. Atlanta Falcons: Game Highlight",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/video/clip/_/id/50894613/game-highlight",
+   "players": [
+    "Jake Moody",
+    "Emeka Egbuka",
+    "Sean Tucker",
+    "Ayden Garnes"
+   ]
+  },
+  {
+   "headline": "Ravens pick up first win since October in wild one over the Browns",
+   "summary": "Ravens pick up first win since October in wild one over the Browns",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/video/clip/_/id/50894607/ravens-pick-first-win-october-wild-one-browns",
+   "players": [
+    "Tyler Loop",
+    "Denzel Ward",
+    "Denzel Boston",
+    "Justice Hill",
+    "Elijah Sarratt",
+    "Ja'Kobi Lane"
+   ]
+  },
+  {
+   "headline": "New England Patriots vs New York Jets: Game Highlights",
+   "summary": "New England Patriots vs New York Jets: Game Highlights",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/video/clip/_/id/50894556/game-highlights",
+   "players": [
+    "Cade Klubnik",
+    "Omar Cooper Jr",
+    "Geno Smith",
+    "Garrett Wilson",
+    "Braelon Allen"
+   ]
+  },
+  {
+   "headline": "Spencer Rattler's 293 yards and 3 TDs lead the Saints to a 41-16 victory over the Cardinals",
+   "summary": "\u2014 Spencer Rattler passed for 293 yards and three touchdowns, Saints defenders forced Cardinals rookie Carson Beck into four turnovers, and New Orleans defeated Arizona 41-16 on Sunday.",
+   "published": "2026-12-27",
+   "url": "http://www.espn.com/nfl/recap?gameId=401873148",
+   "players": []
+  },
+  {
+   "headline": "Fantasy football buzz: Leading scorers in Week 16 through Sunday's early games",
+   "summary": "The leading scorers in fantasy football for Week 16.",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+   "players": [
+    "Samaje Perine",
+    "Jaxon Smith-Njigba",
+    "Pat Bryant"
+   ]
+  },
+  {
+   "headline": "Panthers make life miserable for new Steelers QB Will Howard during ugly 16-6 victory",
+   "summary": "\u2014 The Carolina Panthers defense spent most of the past two months largely doing just enough to get by while Bryce Young and the offense powered them to a second straight NFC South title.",
+   "published": "2026-12-27",
+   "url": "http://www.espn.com/nfl/recap?gameId=401873144",
+   "players": []
+  },
+  {
+   "headline": "Saints win big over the Cardinals at home",
+   "summary": "Saints win big over the Cardinals at home",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/video/clip/_/id/50894395/saints-win-big-cardinals-home",
+   "players": [
+    "Alvin Kamara",
+    "Chris Olave",
+    "Tyler Allgeier",
+    "Juwan Johnson",
+    "Audric Estime"
+   ]
+  },
+  {
+   "headline": "Jets soar past Patriots 34-0 as Cade Klubnik steps in after Geno Smith injures knee",
+   "summary": "\u2014 Geno Smith went down, Cade Klubnik stepped in and the New York Jets rolled to a rare \u2014 and stunning \u2014 blowout victory over the New England Patriots.",
+   "published": "2026-12-27",
+   "url": "http://www.espn.com/nfl/recap?gameId=401873151",
+   "players": []
+  },
+  {
+   "headline": "Chargers find a way at the end, beat Dolphins 22-20 in matchup of teams with NFL's worst records",
+   "summary": "\u2014 By winning on Sunday, the Los Angeles Chargers almost certainly won\u2019t end up with the No. 1 pick in next year\u2019s NFL draft.",
+   "published": "2026-12-27",
+   "url": "http://www.espn.com/nfl/recap?gameId=401873150",
+   "players": []
+  },
+  {
+   "headline": "Mayfield completes first 14 passes as Buccaneers shut down Falcons 26-9 to complete season sweep",
+   "summary": "\u2014 Baker Mayfield said there was \u201cnothing fancy\u201d involved in his hot start for Tampa Bay against Atlanta.",
+   "published": "2026-12-27",
+   "url": "http://www.espn.com/nfl/recap?gameId=401873146",
+   "players": []
+  },
+  {
+   "headline": "Titans CB Alontae Taylor sustains concussion in pregame collision",
+   "summary": "Titans CB Alontae Taylor was ruled out of Sunday's game against the Raiders after he suffered a concussion from colliding with another Titans player pregame.",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/nfl/story/_/id/50894271/titans-cb-alontae-taylor-sustains-concussion-pregame-collision",
+   "players": [
+    "Alontae Taylor"
+   ]
+  },
   {
    "headline": "Fantasy football Week 16 inactives: Who is playing, who is out?",
    "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
@@ -51,13 +292,6 @@
    "players": [
     "Tyler Warren"
    ]
-  },
-  {
-   "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-   "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
-   "players": []
   },
   {
    "headline": "Source: Bengals DE Shemar Stewart week-to-week with knee injury",
@@ -137,209 +371,6 @@
    "players": [
     "Penei Sewell"
    ]
-  },
-  {
-   "headline": "Fantasy football rankings for Week 16: Wide receiver",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850471/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 16: Running back",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850321/nfl-fantasy-football-rankings-2026-rb-running-back",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 16: Quarterback",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850131/nfl-fantasy-football-rankings-2026-qb-quarterback",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 16: Kicker",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855070/nfl-fantasy-football-rankings-2026-k-kicker",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 16: Tight end",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50854954/nfl-fantasy-football-rankings-2026-te-tight-end",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 16: D/ST",
-   "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855167/nfl-fantasy-football-rankings-2026-dst-defense",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings for Week 16: IDP",
-   "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855235/nfl-fantasy-football-rankings-2026-idp",
-   "players": []
-  },
-  {
-   "headline": "Fantasy football rankings Week 16: PPR and superflex",
-   "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
-   "players": []
-  },
-  {
-   "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
-   "summary": "The upcoming offseason could be the busiest in NFL history in terms of quarterback movement.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
-   "players": [
-    "Lamar Jackson",
-    "Jalen Hurts",
-    "Matthew Stafford",
-    "Kirk Cousins",
-    "Joe Burrow",
-    "Justin Herbert",
-    "Dak Prescott",
-    "Geno Smith",
-    "Tyler Shough",
-    "Shedeur Sanders",
-    "JJ McCarthy",
-    "Jaxson Dart",
-    "Malik Willis",
-    "Sam Darnold",
-    "Bryce Young",
-    "CJ Stroud",
-    "Caleb Williams",
-    "Jayden Daniels",
-    "Drake Maye",
-    "Bo Nix"
-   ]
-  },
-  {
-   "headline": "Fantasy football flex and superflex rankings for Week 16",
-   "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/fantasy/football/story/_/id/50850544/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-   "players": []
-  },
-  {
-   "headline": "Sources: Drake Maye likely to practice next week, could play for Pats in Week 18",
-   "summary": "Patriots QB Drake Maye is likely to begin practicing next week and could return to play in Week 18, sources told NFL Network.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/nfl/story/_/id/50885553/sources-patriots-drake-maye-likely-practice-next-week",
-   "players": [
-    "Drake Maye",
-    "Tommy DeVito"
-   ]
-  },
-  {
-   "headline": "Sources shed light on embattled Mike McCarthy's clock management sequence",
-   "summary": "Sources described to NFL Network the thought process behind Mike McCarthy's late-game clock management sequence that led to frustration among Steelers players.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/nfl/story/_/id/50888493/sources-shed-light-mike-mccarthy-late-game-sequence",
-   "players": []
-  },
-  {
-   "headline": "Buccaneers RB Bucky Irving not expected to play again this season, sources say",
-   "summary": "Buccaneers running back Bucky Irving is not expected to play again this season, league sources told ESPN.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/nfl/story/_/id/50890541/sources-bucky-irving-not-expected-play-again-season",
-   "players": [
-    "Bucky Irving"
-   ]
-  },
-  {
-   "headline": "Best bets and top prop plays for Sunday night's Jaguars-Cowboys game",
-   "summary": "Odds, analysis and recommended plays to help you bet Sunday night's Jaguars-Cowboys game.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/espn/betting/story/_/id/50672943/nfl-week-16-odds-jaguars-cowboys-betting-preview-props",
-   "players": []
-  },
-  {
-   "headline": "Top 10 iconic Super Bowl photos: John Elway, Joe Namath, David Tyree, more",
-   "summary": "The greatest moments captured in photos, including a pair each from the Patriots and Steelers. Who's No. 1?",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/nfl/story/_/id/50874631/top-10-iconic-photos-super-bowl-history-helmet-catch",
-   "players": []
-  },
-  {
-   "headline": "NFL Week 16 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-   "summary": "Get ready for 49ers-Chiefs, Giants-Lions, Panthers-Steelers and more. We have picks, predictions and more for 10 remaining games this week.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
-   "players": []
-  },
-  {
-   "headline": "Opponents praise Jets' Bailey as he inches closer to Kearse's rookie sack record",
-   "summary": "The No. 2 pick needs two sacks in three games to equal Kearse's 14.5 sacks set in 1999.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/nfl/story/_/id/50876133/david-bailey-pursues-jevon-kearse-rookie-sack-record",
-   "players": [
-    "David Bailey"
-   ]
-  },
-  {
-   "headline": "Patriots-Jets features two breakout rookie LBs: Gabe Jacas and David Bailey",
-   "summary": "Bailey is up for Defensive Rookie of the Year, but Jacas has been a key part of the Patriots' defense with 5.5 sacks.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/nfl/story/_/id/50885376/patriots-jets-week-16-gabe-jacas-david-bailey",
-   "players": [
-    "Tommy DeVito",
-    "Gabe Jacas"
-   ]
-  },
-  {
-   "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
-   "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 16, and Chargers-Dolphins will impact the No. 1 pick race.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-   "players": []
-  },
-  {
-   "headline": "2026 NFL playoff picture: Chances to make it, risers and fallers in Week 16",
-   "summary": "We're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
-   "players": []
-  },
-  {
-   "headline": "Sonny Styles sparks another victory as Commanders stay alive in NFC East",
-   "summary": "For the second time in three weeks, Washington linebacker Sonny Styles made significant plays that impacted a win -- this time a 17-10 victory over the Vikings that kept the 7-7-1 Commanders' playoff hopes alive.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/nfl/story/_/id/50889784/commanders-laud-sonny-styles-fueling-upset-vikings",
-   "players": [
-    "Sonny Styles"
-   ]
-  },
-  {
-   "headline": "Kirk Cousins hears boos after late INT costs Vikings shot to clinch playoff spot",
-   "summary": "Vikings fans booed Kirk Cousins and the offense after his late interception cost Minnesota a second straight chance to clinch a playoff berth.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/nfl/story/_/id/50889752/kirk-cousins-late-int-costs-vikings-shot-clinch-playoff-berth",
-   "players": [
-    "Kirk Cousins"
-   ]
-  },
-  {
-   "headline": "NFL Week 16: Big takeaways, questions and fantasy spin from Saturday games",
-   "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of both games Saturday.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
-   "players": []
-  },
-  {
-   "headline": "Commanders get late stop in 17-10 win to keep Vikings from clinching",
-   "summary": "\u2014 The Washington Commanders added two more takeaways to their NFL -leading total, and this time their defense got the late stop they needed.",
-   "published": "2026-12-27",
-   "url": "http://www.espn.com/nfl/recap?gameId=401873147",
-   "players": []
   }
  ]
 }

@@ -1,77 +1,77 @@
 {
- "fetched_at": "2026-12-27T20:26:13+00:00",
+ "fetched_at": "2026-12-27T23:23:55+00:00",
  "week": 16,
  "games": [
   {
-   "name": "TB @ ATL",
+   "name": "TEN @ LV",
    "status": "In Progress",
    "date": "2026-12-27",
    "score": {
+    "LV": "16",
+    "TEN": "3"
+   }
+  },
+  {
+   "name": "SF @ KC",
+   "status": "In Progress",
+   "date": "2026-12-27",
+   "score": {
+    "KC": "13",
+    "SF": "6"
+   }
+  },
+  {
+   "name": "TB @ ATL",
+   "status": "Final",
+   "date": "2026-12-27",
+   "score": {
     "ATL": "9",
-    "TB": "23"
+    "TB": "26"
    }
   },
   {
    "name": "LAC @ MIA",
-   "status": "In Progress",
+   "status": "Final",
    "date": "2026-12-27",
    "score": {
-    "MIA": "10",
-    "LAC": "19"
+    "MIA": "20",
+    "LAC": "22"
    }
   },
   {
    "name": "ARI @ NO",
-   "status": "In Progress",
+   "status": "Final",
    "date": "2026-12-27",
    "score": {
-    "NO": "31",
+    "NO": "41",
     "ARI": "16"
    }
   },
   {
    "name": "NE @ NYJ",
-   "status": "In Progress",
+   "status": "Final",
    "date": "2026-12-27",
    "score": {
-    "NYJ": "31",
+    "NYJ": "34",
     "NE": "0"
    }
   },
   {
    "name": "CAR @ PIT",
-   "status": "End of Period",
+   "status": "Final",
    "date": "2026-12-27",
    "score": {
-    "PIT": "0",
-    "CAR": "10"
+    "PIT": "6",
+    "CAR": "16"
    }
   },
   {
    "name": "CLE @ BAL",
-   "status": "In Progress",
+   "status": "Final",
    "date": "2026-12-27",
    "score": {
-    "BAL": "20",
-    "CLE": "6"
-   }
-  },
-  {
-   "name": "TEN @ LV",
-   "status": "Scheduled",
-   "date": "2026-12-27",
-   "score": {
-    "LV": "0",
-    "TEN": "0"
-   }
-  },
-  {
-   "name": "SF @ KC",
-   "status": "Scheduled",
-   "date": "2026-12-27",
-   "score": {
-    "KC": "0",
-    "SF": "0"
+    "BAL": "23",
+    "CLE": "20"
    }
   },
   {
