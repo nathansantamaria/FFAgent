@@ -1,61 +1,7 @@
 {
- "fetched_at": "2026-12-26T16:45:58+00:00",
+ "fetched_at": "2026-12-27T17:15:50+00:00",
  "week": 16,
  "games": [
-  {
-   "name": "CIN @ IND",
-   "status": "Scheduled",
-   "date": "2026-12-26",
-   "score": {
-    "IND": "0",
-    "CIN": "0"
-   }
-  },
-  {
-   "name": "WSH @ MIN",
-   "status": "Scheduled",
-   "date": "2026-12-27",
-   "score": {
-    "MIN": "0",
-    "WSH": "0"
-   }
-  },
-  {
-   "name": "HOU @ PHI",
-   "status": "Final",
-   "date": "2026-12-25",
-   "score": {
-    "PHI": "13",
-    "HOU": "17"
-   }
-  },
-  {
-   "name": "GB @ CHI",
-   "status": "Final",
-   "date": "2026-12-25",
-   "score": {
-    "CHI": "21",
-    "GB": "19"
-   }
-  },
-  {
-   "name": "BUF @ DEN",
-   "status": "Final",
-   "date": "2026-12-25",
-   "score": {
-    "DEN": "20",
-    "BUF": "24"
-   }
-  },
-  {
-   "name": "LAR @ SEA",
-   "status": "Final",
-   "date": "2026-12-26",
-   "score": {
-    "SEA": "20",
-    "LAR": "13"
-   }
-  },
   {
    "name": "TB @ ATL",
    "status": "Scheduled",
@@ -135,6 +81,60 @@
    "score": {
     "DAL": "0",
     "JAX": "0"
+   }
+  },
+  {
+   "name": "HOU @ PHI",
+   "status": "Final",
+   "date": "2026-12-25",
+   "score": {
+    "PHI": "13",
+    "HOU": "17"
+   }
+  },
+  {
+   "name": "GB @ CHI",
+   "status": "Final",
+   "date": "2026-12-25",
+   "score": {
+    "CHI": "21",
+    "GB": "19"
+   }
+  },
+  {
+   "name": "BUF @ DEN",
+   "status": "Final",
+   "date": "2026-12-25",
+   "score": {
+    "DEN": "20",
+    "BUF": "24"
+   }
+  },
+  {
+   "name": "LAR @ SEA",
+   "status": "Final",
+   "date": "2026-12-26",
+   "score": {
+    "SEA": "20",
+    "LAR": "13"
+   }
+  },
+  {
+   "name": "CIN @ IND",
+   "status": "Final",
+   "date": "2026-12-26",
+   "score": {
+    "IND": "23",
+    "CIN": "41"
+   }
+  },
+  {
+   "name": "WSH @ MIN",
+   "status": "Final",
+   "date": "2026-12-27",
+   "score": {
+    "MIN": "10",
+    "WSH": "17"
    }
   },
   {

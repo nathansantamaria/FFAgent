@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-12-26T16:45:58+00:00",
+ "fetched_at": "2026-12-27T17:15:50+00:00",
  "adds": [
   {
    "name": "Brian Robinson Jr.",
-   "count": 735036
-  },
-  {
-   "name": "Elic Ayomanor",
-   "count": 229452
+   "count": 287946
   },
   {
    "name": "Isaac TeSlaa",
-   "count": 136992
-  },
-  {
-   "name": "Emanuel Wilson",
-   "count": 119538
-  },
-  {
-   "name": "Gunnar Helm",
-   "count": 102928
-  },
-  {
-   "name": "New Orleans Saints",
-   "count": 99195
-  },
-  {
-   "name": "Jahan Dotson",
-   "count": 91977
-  },
-  {
-   "name": "Sean Tucker",
-   "count": 88092
-  },
-  {
-   "name": "Fernando Mendoza",
-   "count": 70040
-  },
-  {
-   "name": "Charlie Smyth",
-   "count": 69648
-  },
-  {
-   "name": "Xavier Restrepo",
-   "count": 69012
-  },
-  {
-   "name": "Justice Hill",
-   "count": 68238
-  },
-  {
-   "name": "Caleb Douglas",
-   "count": 64792
-  },
-  {
-   "name": "Joe Mixon",
-   "count": 62286
-  },
-  {
-   "name": "Quentin Johnston",
-   "count": 55482
-  },
-  {
-   "name": "Keenan Allen",
-   "count": 54460
-  },
-  {
-   "name": "Detroit Lions",
-   "count": 53361
-  },
-  {
-   "name": "Savion Williams",
-   "count": 50568
-  },
-  {
-   "name": "Pat Bryant",
-   "count": 48552
-  },
-  {
-   "name": "Spencer Rattler",
-   "count": 45096
+   "count": 200504
   },
   {
    "name": "Samaje Perine",
-   "count": 38008
+   "count": 157796
+  },
+  {
+   "name": "Gunnar Helm",
+   "count": 148148
+  },
+  {
+   "name": "Elic Ayomanor",
+   "count": 100152
+  },
+  {
+   "name": "Quentin Johnston",
+   "count": 76804
+  },
+  {
+   "name": "Justice Hill",
+   "count": 57942
+  },
+  {
+   "name": "Keenan Allen",
+   "count": 52244
+  },
+  {
+   "name": "Kyle Pitts Sr.",
+   "count": 46711
+  },
+  {
+   "name": "Brenton Strange",
+   "count": 44487
+  },
+  {
+   "name": "New Orleans Saints",
+   "count": 44270
+  },
+  {
+   "name": "Fernando Mendoza",
+   "count": 43000
+  },
+  {
+   "name": "Sean Tucker",
+   "count": 42957
+  },
+  {
+   "name": "Xavier Restrepo",
+   "count": 42176
+  },
+  {
+   "name": "Charlie Smyth",
+   "count": 41608
   },
   {
    "name": "Tommy Tremble",
-   "count": 36532
+   "count": 36052
   },
   {
-   "name": "Jordan Addison",
-   "count": 36108
+   "name": "Spencer Rattler",
+   "count": 33160
   },
   {
-   "name": "Tampa Bay Buccaneers",
-   "count": 35385
+   "name": "Jahan Dotson",
+   "count": 32871
+  },
+  {
+   "name": "Caleb Douglas",
+   "count": 31480
+  },
+  {
+   "name": "Detroit Lions",
+   "count": 29367
+  },
+  {
+   "name": "Darnell Washington",
+   "count": 28060
   },
   {
    "name": "Rico Dowdle",
-   "count": 32175
+   "count": 25640
+  },
+  {
+   "name": "Josh Williams",
+   "count": 24273
+  },
+  {
+   "name": "Khalil Herbert",
+   "count": 23571
+  },
+  {
+   "name": "Savion Williams",
+   "count": 23289
   }
  ]
 }
