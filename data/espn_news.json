@@ -1,6 +1,81 @@
 {
- "fetched_at": "2026-12-27T17:15:50+00:00",
+ "fetched_at": "2026-12-27T20:26:13+00:00",
  "articles": [
+  {
+   "headline": "Fantasy football Week 16 inactives: Who is playing, who is out?",
+   "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
+   "players": []
+  },
+  {
+   "headline": "Jets QB Geno Smith suffers knee injury on low hit by Patriots' Milton Williams",
+   "summary": "Jets quarterback Geno Smith injured his left knee on a low hit late in the first quarter against the Patriots and was ruled out for the second half.",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/nfl/story/_/id/50893338/jets-qb-geno-smith-suffers-knee-injury-ruled-out",
+   "players": [
+    "Geno Smith",
+    "Milton Williams"
+   ]
+  },
+  {
+   "headline": "Panthers lose LG Damien Lewis to knee injury vs. Steelers",
+   "summary": "Panthers starting left guard Damien Lewis was bent backward awkwardly in the second quarter and immediately grabbed his right leg on the ground before being ruled out with a knee injury.",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/nfl/story/_/id/50893247/panthers-g-damien-lewis-injures-knee-vs-steelers-ruled-out",
+   "players": [
+    "Damien Lewis"
+   ]
+  },
+  {
+   "headline": "Cold weather, bold fashion: Grant Delpit, Cleveland Browns lead NFL Week 16 arrivals",
+   "summary": "NFL players set the tone in Week 16 by arriving in style.",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+   "players": []
+  },
+  {
+   "headline": "Why Adam Rank expects Caleb Williams to bounce back in Week 17",
+   "summary": "Why Adam Rank expects Caleb Williams to bounce back in Week 17",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/video/clip/_/id/50893089/why-adam-rank-expects-caleb-williams-bounce-back-week-17",
+   "players": [
+    "Caleb Williams"
+   ]
+  },
+  {
+   "headline": "Why Tyler Warren should be in fantasy championship lineups",
+   "summary": "Why Tyler Warren should be in fantasy championship lineups",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/video/clip/_/id/50893018/why-tyler-warren-fantasy-championship-lineups",
+   "players": [
+    "Tyler Warren"
+   ]
+  },
+  {
+   "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+   "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+   "players": []
+  },
+  {
+   "headline": "Source: Bengals DE Shemar Stewart week-to-week with knee injury",
+   "summary": "Bengals defensive end Shemar Stewart is considered week-to-week with a knee injury, a source told NFL Network's Ian Rapoport.",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/nfl/story/_/id/50892704/bengals-de-shemar-stewart-week-week-knee-injury",
+   "players": [
+    "Shemar Stewart",
+    "Bud Dupree"
+   ]
+  },
+  {
+   "headline": "Superdome crew repaints hashmarks before Saints' game after alignment error",
+   "summary": "The field crew at the Caesars Superdome had to repaint the hashmarks on Sunday morning before the Saints' game against the Cardinals.",
+   "published": "2026-12-27",
+   "url": "https://www.espn.com/nfl/story/_/id/50892515/superdome-crew-repaints-hashmarks-alignment-error",
+   "players": []
+  },
   {
    "headline": "Schefter: This could be a 'potentially historic quarterback offseason'",
    "summary": "Schefter: This could be a 'potentially historic quarterback offseason'",
@@ -13,20 +88,6 @@
     "Kirk Cousins",
     "Matthew Stafford"
    ]
-  },
-  {
-   "headline": "Fantasy football Week 16 inactives: Who is playing, who is out?",
-   "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
-   "players": []
-  },
-  {
-   "headline": "Cold weather, bold fashion: Geno Smith leads NFL Week 16 arrivals",
-   "summary": "NFL players set the tone in Week 16 by arriving in style.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
-   "players": []
   },
   {
    "headline": "Tedy Bruschi on Packers: 'This team's not tough and it's not smart'",
@@ -179,13 +240,6 @@
    ]
   },
   {
-   "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-   "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
-   "players": []
-  },
-  {
    "headline": "Sources shed light on embattled Mike McCarthy's clock management sequence",
    "summary": "Sources described to NFL Network the thought process behind Mike McCarthy's late-game clock management sequence that led to frustration among Steelers players.",
    "published": "2026-12-27",
@@ -286,67 +340,6 @@
    "published": "2026-12-27",
    "url": "http://www.espn.com/nfl/recap?gameId=401873147",
    "players": []
-  },
-  {
-   "headline": "Commanders score 17 unanswered points to stun Vikings\u00a017-10",
-   "summary": "Commanders score 17 unanswered points to stun Vikings\u00a017-10",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/video/clip/_/id/50888941/commanders-score-17-unanswered-points-stun-vikings17-10",
-   "players": [
-    "Jacory Croskey-Merritt",
-    "Myles Price",
-    "Jayden Daniels",
-    "Kirk Cousins",
-    "Sonny Styles"
-   ]
-  },
-  {
-   "headline": "Anthony Richardson's progress stalls in Colts' turnover-filled loss to Bengals",
-   "summary": "Indianapolis quarterback Anthony Richardson Sr., making his fourth start of the season, authored a five-turnover game in a 41-23 loss to the Cincinnati Bengals on Saturday, but he told reporters afterward he does not plan to back down and change his game.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/nfl/story/_/id/50888793/colts-qb-richardson-keep-trying-turnover-laced-loss",
-   "players": [
-    "Anthony Richardson Sr"
-   ]
-  },
-  {
-   "headline": "Samaje Perine sparks Bengals' win with career performance",
-   "summary": "Samaje Perine rushed for a career-high 137 yards and had two total touchdowns to help key the Bengals' 41-23 win over the Colts on Saturday.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/nfl/story/_/id/50888491/samaje-perine-sparks-bengals-win-career-performance",
-   "players": [
-    "Samaje Perine"
-   ]
-  },
-  {
-   "headline": "Perine's strong running gives AFC North-leading Bengals boost in crucial 41-23 victory over Colts",
-   "summary": "\u2014 When the Cincinnati Bengals needed a boost Saturday night, Samaje Perine provided a jolt of energy.",
-   "published": "2026-12-27",
-   "url": "http://www.espn.com/nfl/recap?gameId=401873145",
-   "players": []
-  },
-  {
-   "headline": "Cincinnati Bengals vs. Indianapolis Colts: Game Highlights",
-   "summary": "Cincinnati Bengals vs. Indianapolis Colts: Game Highlights",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/video/clip/_/id/50887739/game-highlights",
-   "players": [
-    "Tee Higgins",
-    "Mike Gesicki",
-    "Samaje Perine",
-    "Anthony Richardson Sr",
-    "Ja'Marr Chase"
-   ]
-  },
-  {
-   "headline": "Bengals lose Shemar Stewart, Dax Hill to injuries in Saturday's game vs. Colt",
-   "summary": "Bengals defensive end Shemar Stewart went down with a left knee injury and cornerback Dax Hill left with a concussion in Saturday's game against the Colts.",
-   "published": "2026-12-27",
-   "url": "https://www.espn.com/nfl/story/_/id/50887446/bengals-shemar-stewart-exits-colts-left-knee-injury",
-   "players": [
-    "Shemar Stewart",
-    "Dax Hill"
-   ]
   }
  ]
 }

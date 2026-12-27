@@ -1,59 +1,59 @@
 {
- "fetched_at": "2026-12-27T17:15:50+00:00",
+ "fetched_at": "2026-12-27T20:26:13+00:00",
  "week": 16,
  "games": [
   {
    "name": "TB @ ATL",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-12-27",
    "score": {
-    "ATL": "0",
-    "TB": "0"
+    "ATL": "9",
+    "TB": "23"
    }
   },
   {
    "name": "LAC @ MIA",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-12-27",
    "score": {
-    "MIA": "0",
-    "LAC": "0"
+    "MIA": "10",
+    "LAC": "19"
    }
   },
   {
    "name": "ARI @ NO",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-12-27",
    "score": {
-    "NO": "0",
-    "ARI": "0"
+    "NO": "31",
+    "ARI": "16"
    }
   },
   {
    "name": "NE @ NYJ",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-12-27",
    "score": {
-    "NYJ": "0",
+    "NYJ": "31",
     "NE": "0"
    }
   },
   {
    "name": "CAR @ PIT",
-   "status": "Scheduled",
+   "status": "End of Period",
    "date": "2026-12-27",
    "score": {
     "PIT": "0",
-    "CAR": "0"
+    "CAR": "10"
    }
   },
   {
    "name": "CLE @ BAL",
-   "status": "Scheduled",
+   "status": "In Progress",
    "date": "2026-12-27",
    "score": {
-    "BAL": "0",
-    "CLE": "0"
+    "BAL": "20",
+    "CLE": "6"
    }
   },
   {
