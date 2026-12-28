@@ -1,86 +1,14 @@
 {
- "fetched_at": "2026-12-27T23:23:55+00:00",
+ "fetched_at": "2026-12-28T21:21:38+00:00",
  "week": 16,
  "games": [
   {
-   "name": "TEN @ LV",
-   "status": "In Progress",
-   "date": "2026-12-27",
-   "score": {
-    "LV": "16",
-    "TEN": "3"
-   }
-  },
-  {
-   "name": "SF @ KC",
-   "status": "In Progress",
-   "date": "2026-12-27",
-   "score": {
-    "KC": "13",
-    "SF": "6"
-   }
-  },
-  {
-   "name": "TB @ ATL",
-   "status": "Final",
-   "date": "2026-12-27",
-   "score": {
-    "ATL": "9",
-    "TB": "26"
-   }
-  },
-  {
-   "name": "LAC @ MIA",
-   "status": "Final",
-   "date": "2026-12-27",
-   "score": {
-    "MIA": "20",
-    "LAC": "22"
-   }
-  },
-  {
-   "name": "ARI @ NO",
-   "status": "Final",
-   "date": "2026-12-27",
-   "score": {
-    "NO": "41",
-    "ARI": "16"
-   }
-  },
-  {
-   "name": "NE @ NYJ",
-   "status": "Final",
-   "date": "2026-12-27",
-   "score": {
-    "NYJ": "34",
-    "NE": "0"
-   }
-  },
-  {
-   "name": "CAR @ PIT",
-   "status": "Final",
-   "date": "2026-12-27",
-   "score": {
-    "PIT": "6",
-    "CAR": "16"
-   }
-  },
-  {
-   "name": "CLE @ BAL",
-   "status": "Final",
-   "date": "2026-12-27",
-   "score": {
-    "BAL": "23",
-    "CLE": "20"
-   }
-  },
-  {
-   "name": "JAX @ DAL",
+   "name": "NYG @ DET",
    "status": "Scheduled",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "score": {
-    "DAL": "0",
-    "JAX": "0"
+    "DET": "0",
+    "NYG": "0"
    }
   },
   {
@@ -138,12 +66,84 @@
    }
   },
   {
-   "name": "NYG @ DET",
-   "status": "Scheduled",
-   "date": "2026-12-29",
+   "name": "TB @ ATL",
+   "status": "Final",
+   "date": "2026-12-27",
    "score": {
-    "DET": "0",
-    "NYG": "0"
+    "ATL": "9",
+    "TB": "26"
+   }
+  },
+  {
+   "name": "LAC @ MIA",
+   "status": "Final",
+   "date": "2026-12-27",
+   "score": {
+    "MIA": "20",
+    "LAC": "22"
+   }
+  },
+  {
+   "name": "ARI @ NO",
+   "status": "Final",
+   "date": "2026-12-27",
+   "score": {
+    "NO": "41",
+    "ARI": "16"
+   }
+  },
+  {
+   "name": "NE @ NYJ",
+   "status": "Final",
+   "date": "2026-12-27",
+   "score": {
+    "NYJ": "34",
+    "NE": "0"
+   }
+  },
+  {
+   "name": "CAR @ PIT",
+   "status": "Final",
+   "date": "2026-12-27",
+   "score": {
+    "PIT": "6",
+    "CAR": "16"
+   }
+  },
+  {
+   "name": "CLE @ BAL",
+   "status": "Final",
+   "date": "2026-12-27",
+   "score": {
+    "BAL": "23",
+    "CLE": "20"
+   }
+  },
+  {
+   "name": "TEN @ LV",
+   "status": "Final",
+   "date": "2026-12-27",
+   "score": {
+    "LV": "16",
+    "TEN": "10"
+   }
+  },
+  {
+   "name": "SF @ KC",
+   "status": "Final",
+   "date": "2026-12-27",
+   "score": {
+    "KC": "20",
+    "SF": "9"
+   }
+  },
+  {
+   "name": "JAX @ DAL",
+   "status": "Final",
+   "date": "2026-12-28",
+   "score": {
+    "DAL": "24",
+    "JAX": "30"
    }
   }
  ]
