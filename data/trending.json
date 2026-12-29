@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-12-29T04:32:18+00:00",
+ "fetched_at": "2026-12-29T18:30:40+00:00",
  "adds": [
   {
-   "name": "Cade Klubnik",
-   "count": 133200
-  },
-  {
-   "name": "Isaac TeSlaa",
-   "count": 88504
-  },
-  {
    "name": "Audric Estime",
-   "count": 71592
+   "count": 245580
+  },
+  {
+   "name": "Cade Klubnik",
+   "count": 208863
   },
   {
    "name": "Spencer Rattler",
-   "count": 62304
+   "count": 192816
   },
   {
    "name": "Savion Williams",
-   "count": 57463
-  },
-  {
-   "name": "Justice Hill",
-   "count": 53784
-  },
-  {
-   "name": "Drew Allar",
-   "count": 51363
+   "count": 175553
   },
   {
    "name": "Cleveland Browns",
-   "count": 37450
+   "count": 170324
   },
   {
    "name": "Las Vegas Raiders",
-   "count": 33474
+   "count": 135612
   },
   {
-   "name": "Malachi Fields",
-   "count": 33020
+   "name": "Drew Allar",
+   "count": 112032
   },
   {
-   "name": "Samaje Perine",
-   "count": 29896
+   "name": "Konata Mumpfield",
+   "count": 108081
   },
   {
-   "name": "Caleb Douglas",
-   "count": 29112
+   "name": "Justice Hill",
+   "count": 100953
   },
   {
    "name": "Sione Vaki",
-   "count": 22456
-  },
-  {
-   "name": "Fernando Mendoza",
-   "count": 17824
-  },
-  {
-   "name": "Khalil Shakir",
-   "count": 17433
+   "count": 77175
   },
   {
    "name": "San Francisco 49ers",
-   "count": 16866
+   "count": 67533
   },
   {
-   "name": "Jacory Croskey-Merritt",
-   "count": 16011
-  },
-  {
-   "name": "Quentin Johnston",
-   "count": 15540
-  },
-  {
-   "name": "Emanuel Wilson",
-   "count": 15498
-  },
-  {
-   "name": "Tay Martin",
-   "count": 15288
+   "name": "Fernando Mendoza",
+   "count": 66936
   },
   {
    "name": "Buffalo Bills",
-   "count": 14131
+   "count": 66424
+  },
+  {
+   "name": "Caleb Douglas",
+   "count": 53872
   },
   {
    "name": "Antonio Williams",
-   "count": 13789
+   "count": 49304
+  },
+  {
+   "name": "Ryan Flournoy",
+   "count": 47736
+  },
+  {
+   "name": "Jacksonville Jaguars",
+   "count": 43422
+  },
+  {
+   "name": "Khalil Shakir",
+   "count": 42957
+  },
+  {
+   "name": "Justin Tucker",
+   "count": 38598
+  },
+  {
+   "name": "Isaac TeSlaa",
+   "count": 38288
+  },
+  {
+   "name": "Samaje Perine",
+   "count": 36500
+  },
+  {
+   "name": "Emanuel Wilson",
+   "count": 33255
+  },
+  {
+   "name": "Jacory Croskey-Merritt",
+   "count": 32193
   },
   {
    "name": "Tyrone Tracy Jr.",
-   "count": 13736
+   "count": 30918
   },
   {
-   "name": "Pat Bryant",
-   "count": 13216
-  },
-  {
-   "name": "Tank Bigsby",
-   "count": 13160
+   "name": "Chase McLaughlin",
+   "count": 29576
   }
  ]
 }

@@ -1,16 +1,7 @@
 {
- "fetched_at": "2026-12-29T04:32:18+00:00",
+ "fetched_at": "2026-12-29T18:30:40+00:00",
  "week": 16,
  "games": [
-  {
-   "name": "NYG @ DET",
-   "status": "Final",
-   "date": "2026-12-29",
-   "score": {
-    "DET": "17",
-    "NYG": "10"
-   }
-  },
   {
    "name": "HOU @ PHI",
    "status": "Final",
@@ -144,6 +135,15 @@
    "score": {
     "DAL": "24",
     "JAX": "30"
+   }
+  },
+  {
+   "name": "NYG @ DET",
+   "status": "Final",
+   "date": "2026-12-29",
+   "score": {
+    "DET": "17",
+    "NYG": "10"
    }
   }
  ]
