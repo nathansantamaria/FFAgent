@@ -1,6 +1,128 @@
 {
- "fetched_at": "2026-12-30T10:05:46+00:00",
+ "fetched_at": "2026-12-30T18:17:00+00:00",
  "articles": [
+  {
+   "headline": "Why Mad Dog has more questions about about the Bears than the Lions",
+   "summary": "Why Mad Dog has more questions about about the Bears than the Lions",
+   "published": "2026-12-30",
+   "url": "https://www.espn.com/video/clip/_/id/50920497/why-mad-dog-more-questions-bears-lions",
+   "players": []
+  },
+  {
+   "headline": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more",
+   "summary": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
+   "published": "2026-12-30",
+   "url": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026",
+   "players": []
+  },
+  {
+   "headline": "Jordan Rodgers calls for the Giants to sign his brother Aaron",
+   "summary": "Jordan Rodgers calls for the Giants to sign his brother Aaron ",
+   "published": "2026-12-30",
+   "url": "https://www.espn.com/video/clip/_/id/50920185/jordan-rodgers-calls-giants-sign-brother-aaron",
+   "players": [
+    "Aaron Rodgers"
+   ]
+  },
+  {
+   "headline": "Jordan Rodgers: Cowboys should hire Kirby Smart as head coach",
+   "summary": "Jordan Rodgers: Cowboys should hire Kirby Smart as head coach",
+   "published": "2026-12-30",
+   "url": "https://www.espn.com/video/clip/_/id/50920079/cowboys-hire-kirby-smart-head-coach",
+   "players": []
+  },
+  {
+   "headline": "Does Eli Manning deserve to be in the Hall of Fame?",
+   "summary": "Does Eli Manning deserve to be in the Hall of Fame?",
+   "published": "2026-12-30",
+   "url": "https://www.espn.com/video/clip/_/id/50920049/does-eli-manning-deserve-the-hall-fame",
+   "players": [
+    "Eli Manning"
+   ]
+  },
+  {
+   "headline": "Week 17 odds for every game: Bears early favorites over Lions",
+   "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
+   "published": "2026-12-30",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals",
+   "players": []
+  },
+  {
+   "headline": "Who's most to blame for Vikings' offensive struggles?",
+   "summary": "Who's most to blame for Vikings' offensive struggles?",
+   "published": "2026-12-30",
+   "url": "https://www.espn.com/video/clip/_/id/50919824/most-blame-vikings-offensive-struggles",
+   "players": [
+    "Kirk Cousins"
+   ]
+  },
+  {
+   "headline": "Facts vs. Feelings: Caleb Williams among seven players giving championship vibes",
+   "summary": "Liz Loza provides the facts to guide your feelings as you set the most important lineup of your season.",
+   "published": "2026-12-30",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50919810/facts-feelings-fantasy-advice-week-17",
+   "players": [
+    "Caleb Williams",
+    "Shedeur Sanders",
+    "Jeremiyah Love",
+    "RJ Harvey",
+    "Marvin Harrison Jr",
+    "Antonio Williams",
+    "Tyler Warren"
+   ]
+  },
+  {
+   "headline": "Sources: Aaron Rodgers among contingency QBs considered by injury-plagued Giants",
+   "summary": "The New York Giants are considering all options in their pursuit to add another quarterback, with Aaron Rodgers among them, a sources told ESPN and NFL Network.",
+   "published": "2026-12-30",
+   "url": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
+   "players": [
+    "Aaron Rodgers",
+    "JJ McCarthy",
+    "Jameis Winston"
+   ]
+  },
+  {
+   "headline": "Fantasy football matchup ranks: Burrow, Douglas in good spots; what about Hubbard?",
+   "summary": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
+   "published": "2026-12-30",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50913977/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
+   "players": [
+    "Caleb Williams",
+    "Caleb Douglas",
+    "Joe Burrow",
+    "Ja'Marr Chase",
+    "Justin Jefferson",
+    "Brian Robinson Jr",
+    "Bijan Robinson",
+    "Chuba Hubbard"
+   ]
+  },
+  {
+   "headline": "Wildest bets of 2026: Big bets on big games, small bets on long shots made for some big winners (and losers)",
+   "summary": "Let's take a look at some of the wildest bets of 2026, from small bets that paid off big and even a few big bets that went awry.",
+   "published": "2026-12-30",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50903752/wildest-bets-2026-longshots-favorites-parlays",
+   "players": []
+  },
+  {
+   "headline": "Kirk Cousins' 'critical errors' leave Vikings in tough spot",
+   "summary": "Cousins' bad plays at critical times are causing the Vikings to search for answers as the postseason nears.",
+   "published": "2026-12-30",
+   "url": "https://www.espn.com/nfl/story/_/id/50914950/vikings-quarterback-kirk-cousins-turnovers",
+   "players": [
+    "Kirk Cousins"
+   ]
+  },
+  {
+   "headline": "Why the Cowboys' offense isn't as good as you might think",
+   "summary": "Dallas has piled up a lot of offensive stats, but it hasn't come through when needed most.",
+   "published": "2026-12-30",
+   "url": "https://www.espn.com/nfl/story/_/id/50915244/cowboys-offense-dak-prescott-brian-schottenheimer",
+   "players": [
+    "Dak Prescott"
+   ]
+  },
   {
    "headline": "Will the New York Jets be able to hold onto Enagbare in the NFL offseason?",
    "summary": "The New York Jets may be out of postseason contention, but Kingsley Enagbare's stock is only going up after a huge performance in a comfortable win over the New England Patriots.",
@@ -59,7 +181,7 @@
   {
    "headline": "Goodell applauds Fins, Bolts playing to win despite No. 1 pick closer with loss",
    "summary": "NFL commissioner Roger Goodell wrote in a memo that \"Week 16 was one of the proudest moments\" of the season for him because of the intensity of the competition.",
-   "published": "2026-12-29",
+   "published": "2026-12-30",
    "url": "https://www.espn.com/nfl/story/_/id/50913905/goodell-applauds-dolphins-chargers-trying-win-game",
    "players": []
   },
@@ -83,7 +205,7 @@
    ]
   },
   {
-   "headline": "Miami QB Darian Mensah, a projected top-10 pick, weighing 5th season vs. NFL draft",
+   "headline": "Miami QB Darian Mensah, projected top-10 pick, weighing 5th season vs. NFL draft",
    "summary": "Miami Hurricanes quarterback Darian Mensah said Tuesday he is still weighing whether to return to the Hurricanes for his fifth collegiate season or leave for the NFL.",
    "published": "2026-12-30",
    "url": "https://www.espn.com/college-football/story/_/id/50913354/miami-qb-darian-mensah-undecided-5th-season-vs-nfl-draft",
@@ -103,7 +225,7 @@
   {
    "headline": "Source: Former All-Pro LB Matt Milano signs with Bears on practice squad",
    "summary": "Former All-Pro linebacker Matt Milano has signed with the Bears on their practice squad, a source told ESPN's Adam Schefter on Tuesday.",
-   "published": "2026-12-29",
+   "published": "2026-12-30",
    "url": "https://www.espn.com/nfl/story/_/id/50912996/source-lb-matt-milano-signs-bears-practice-squad",
    "players": [
     "Matt Milano"
@@ -142,7 +264,7 @@
   {
    "headline": "Gibbs, Hubbard among most common players on rosters of fantasy football finalists",
    "summary": "Tristan H. Cockcroft highlights the players found on the highest percentage of teams in ESPN Fantasy championships.",
-   "published": "2026-12-29",
+   "published": "2026-12-30",
    "url": "https://www.espn.com/fantasy/football/story/_/id/50911352/most-common-players-fantasy-football-playoff-final-team",
    "players": [
     "Jahmyr Gibbs",
@@ -248,131 +370,6 @@
    "published": "2026-12-29",
    "url": "https://www.espn.com/fantasy/football/story/_/id/50117108/fantasy-football-2026-strength-schedule-rest-season",
    "players": []
-  },
-  {
-   "headline": "Chiefs sign S Justin Reid to practice squad, reuniting with 2-time SB winner",
-   "summary": "The Chiefs are signing Justin Reid to their practice squad, reuniting with the veteran safety who was part of two Super Bowl wins in Kansas City.",
-   "published": "2026-12-29",
-   "url": "https://www.espn.com/nfl/story/_/id/50911893/chiefs-bring-back-s-justin-reid-add-veteran-practice-squad",
-   "players": [
-    "Justin Reid"
-   ]
-  },
-  {
-   "headline": "Eli Manning among 3 to not return to final voting round for Hall of Fame",
-   "summary": "Former Giants QB Eli Manning was among the most notable players to not make it to the final round of voting for the Pro Football Hall of Fame's Class of 2027.",
-   "published": "2026-12-29",
-   "url": "https://www.espn.com/nfl/story/_/id/50911695/eli-manning-3-not-return-hall-fame-final-vote",
-   "players": []
-  },
-  {
-   "headline": "Draymond Green latest among athletes to suit up far from where they became stars",
-   "summary": "Draymond Green wearing a uniform other than the Warriors' doesn't feel quite right. It wouldn't be the first time.",
-   "published": "2026-12-29",
-   "url": "https://www.espn.com/nfl/story/_/id/28925920/nba-nhl-nfl-wnba-stars-left-iconic-teams",
-   "players": [
-    "Tom Brady",
-    "Brett Favre",
-    "Michael Jordan",
-    "Tony Parker",
-    "Martin Brodeur",
-    "Russell Wilson",
-    "Aaron Rodgers",
-    "Damian Lillard",
-    "Klay Thompson",
-    "Giannis Antetokounmpo",
-    "Draymond Green"
-   ]
-  },
-  {
-   "headline": "Why Cardinals firing GM Monti Ossenfort felt 'inevitable' to Pat McAfee",
-   "summary": "Why Cardinals firing GM Monti Ossenfort felt 'inevitable' to Pat McAfee",
-   "published": "2026-12-29",
-   "url": "https://www.espn.com/video/clip/_/id/50911521/why-cardinals-firing-gm-monti-ossenfort-felt-inevitable-pat-mcafee",
-   "players": [
-    "Pat McAfee"
-   ]
-  },
-  {
-   "headline": "Why the Raiders' glaring WR struggles is cause for concern this season",
-   "summary": "The Raiders' glaring wide receiver struggles are at the top of the franchises' to-do list this offseason.",
-   "published": "2026-12-29",
-   "url": "https://www.espn.com/nfl/story/_/id/50910993/las-vegas-raiders-wide-receiver-struggles-mendoza",
-   "players": [
-    "Fernando Mendoza",
-    "Jalen Nailor"
-   ]
-  },
-  {
-   "headline": "Cardinals fire GM Monti Ossenfort after going 19-47 in his four seasons",
-   "summary": "The Cardinals have fired general manager Monti Ossenfort, the team announced Tuesday.",
-   "published": "2026-12-29",
-   "url": "https://www.espn.com/nfl/story/_/id/50911343/cardinals-fire-gm-monti-ossenfort-four-seasons",
-   "players": []
-  },
-  {
-   "headline": "NFL Week 17 playoff picture: Clinching scenarios for postseason spots, divisions",
-   "summary": "It's possible all 14 playoff spots could be secured in Week 17, as well as the 1-seeds in both conferences. Here's how it could all happen.",
-   "published": "2026-12-29",
-   "url": "https://www.espn.com/nfl/story/_/id/50910070/nfl-playoff-picture-2026-clinching-scenarios-week-17",
-   "players": []
-  },
-  {
-   "headline": "Lions safety Branch avoids major injury after collision vs. Giants",
-   "summary": "Lions safety Brian Branch avoided a major injury after a collision that necessitated a trip to the hospital during Monday night's 17-10 win over the New York Giants, coach Dan Campbell said on Tuesday.",
-   "published": "2026-12-29",
-   "url": "https://www.espn.com/nfl/story/_/id/50910974/lions-safety-branch-avoids-major-injury-collision-vs-giants",
-   "players": [
-    "Brian Branch"
-   ]
-  },
-  {
-   "headline": "Fantasy football flex and superflex rankings for Week 17",
-   "summary": "Deciding between a couple of closely-ranked players at different positions this week? Eric Karabell's ranks are here to help.",
-   "published": "2026-12-29",
-   "url": "https://www.espn.com/fantasy/football/story/_/id/50910582/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-   "players": []
-  },
-  {
-   "headline": "Can the Giants stay afloat with J.J. McCarthy injured?",
-   "summary": "Can the Giants stay afloat with J.J. McCarthy injured?",
-   "published": "2026-12-29",
-   "url": "https://www.espn.com/video/clip/_/id/50910766/can-giants-stay-afloat-jj-mccarthy-injured",
-   "players": [
-    "JJ McCarthy"
-   ]
-  },
-  {
-   "headline": "Roethlisberger, Gronkowski, Adrian Peterson, Richard Sherman among HOF finalists",
-   "summary": "First-time eligibles Ben Roethlisberger, Adrian Peterson, Rob Gronkowski and Richard Sherman are among the 13 ex-players in the running for the HOF's 2027 class.",
-   "published": "2026-12-29",
-   "url": "https://www.espn.com/nfl/story/_/id/50910655/roethlisberger-gronkowski-hall-fame-finalists",
-   "players": [
-    "Ben Roethlisberger",
-    "Adrian Peterson",
-    "Adrian Peterson",
-    "Rob Gronkowski",
-    "Richard Sherman"
-   ]
-  },
-  {
-   "headline": "Tennessee DT Xavier Gilliam, a projected 1st-round pick, to declare for NFL draft",
-   "summary": "Tennessee All-America DT Xavier Gilliam, the top interior defensive lineman in college football, will declare for the NFL draft, reports ESPN's Adam Schefter and Pete Thamel.",
-   "published": "2026-12-29",
-   "url": "https://www.espn.com/college-football/story/_/id/50910559/vols-gilliam-espn-top-ranked-dt-declare-nfl-draft",
-   "players": [
-    "Xavier Gilliam"
-   ]
-  },
-  {
-   "headline": "Giants QB J.J. McCarthy has fractured thumb, to miss a 'few weeks'",
-   "summary": "Giants QB J.J. McCarthy has a fractured right thumb that will sideline him a \"few weeks,\" coach John Harbaugh said Tuesday.",
-   "published": "2026-12-29",
-   "url": "https://www.espn.com/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb",
-   "players": [
-    "JJ McCarthy",
-    "Jameis Winston"
-   ]
   }
  ]
 }

@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-12-30T10:05:46+00:00",
+ "fetched_at": "2026-12-30T18:17:00+00:00",
  "adds": [
   {
    "name": "Savion Williams",
-   "count": 416794
-  },
-  {
-   "name": "Audric Estime",
-   "count": 410748
-  },
-  {
-   "name": "Spencer Rattler",
-   "count": 371664
+   "count": 513646
   },
   {
    "name": "Cleveland Browns",
-   "count": 370230
+   "count": 463428
+  },
+  {
+   "name": "Spencer Rattler",
+   "count": 426552
   },
   {
    "name": "Justice Hill",
-   "count": 286416
+   "count": 418446
+  },
+  {
+   "name": "Audric Estime",
+   "count": 361953
   },
   {
    "name": "Konata Mumpfield",
-   "count": 277083
-  },
-  {
-   "name": "Cade Klubnik",
-   "count": 248427
+   "count": 325917
   },
   {
    "name": "Las Vegas Raiders",
-   "count": 235200
+   "count": 282474
   },
   {
    "name": "Sione Vaki",
-   "count": 188846
+   "count": 220255
   },
   {
-   "name": "Drew Allar",
-   "count": 163827
+   "name": "Cade Klubnik",
+   "count": 208701
   },
   {
    "name": "Fernando Mendoza",
-   "count": 124728
+   "count": 165568
+  },
+  {
+   "name": "Drew Allar",
+   "count": 157419
   },
   {
    "name": "Ryan Flournoy",
-   "count": 119816
-  },
-  {
-   "name": "Buffalo Bills",
-   "count": 107368
-  },
-  {
-   "name": "San Francisco 49ers",
-   "count": 104247
+   "count": 136648
   },
   {
    "name": "Tyrone Tracy Jr.",
-   "count": 93998
+   "count": 127530
   },
   {
-   "name": "Antonio Williams",
-   "count": 86236
+   "name": "Buffalo Bills",
+   "count": 108857
   },
   {
-   "name": "Jameis Winston",
-   "count": 80393
+   "name": "San Francisco 49ers",
+   "count": 105555
   },
   {
    "name": "Justin Tucker",
-   "count": 73932
+   "count": 105450
   },
   {
-   "name": "Khalil Shakir",
-   "count": 66879
+   "name": "Jameis Winston",
+   "count": 94016
   },
   {
-   "name": "Jacksonville Jaguars",
-   "count": 62550
-  },
-  {
-   "name": "Caleb Douglas",
-   "count": 60344
-  },
-  {
-   "name": "Jordyn Tyson",
-   "count": 55216
+   "name": "Antonio Williams",
+   "count": 79525
   },
   {
    "name": "Shedeur Sanders",
-   "count": 55216
+   "count": 76000
   },
   {
-   "name": "Emanuel Wilson",
-   "count": 47151
+   "name": "Khalil Shakir",
+   "count": 74385
+  },
+  {
+   "name": "Jason Myers",
+   "count": 66800
+  },
+  {
+   "name": "Jacksonville Jaguars",
+   "count": 64476
+  },
+  {
+   "name": "Jordyn Tyson",
+   "count": 58536
   },
   {
    "name": "Tyler Bass",
-   "count": 45600
+   "count": 58275
+  },
+  {
+   "name": "Caleb Douglas",
+   "count": 54624
   }
  ]
 }
