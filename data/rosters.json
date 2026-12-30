@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T18:30:40+00:00",
+ "fetched_at": "2026-12-30T10:05:46+00:00",
  "league_id": "1400160155982639104",
  "week": 17,
  "standings": [
@@ -60,17 +60,17 @@
    "waiver_position": 8
   },
   {
-   "team": "jaybeezy2ezy",
-   "wins": 13,
-   "losses": 1,
-   "pf": 2235.64,
-   "waiver_position": 9
-  },
-  {
    "team": "BitcoinBucs",
    "wins": 7,
    "losses": 7,
    "pf": 1876.86,
+   "waiver_position": 9
+  },
+  {
+   "team": "jaybeezy2ezy",
+   "wins": 13,
+   "losses": 1,
+   "pf": 2235.64,
    "waiver_position": 10
   }
  ],
@@ -180,9 +180,9 @@
    "Blake Corum",
    "Brock Bowers",
    "Kirk Cousins",
-   "Emeka Egbuka",
    "Tetairoa McMillan",
    "Stefon Diggs",
+   "Samaje Perine",
    "Joe Burrow",
    "Chuba Hubbard",
    "Rhamondre Stevenson",

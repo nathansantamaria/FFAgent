@@ -1,149 +1,149 @@
 {
- "fetched_at": "2026-12-29T18:30:40+00:00",
- "week": 16,
+ "fetched_at": "2026-12-30T10:05:46+00:00",
+ "week": 17,
  "games": [
   {
-   "name": "HOU @ PHI",
-   "status": "Final",
-   "date": "2026-12-25",
+   "name": "BAL @ CIN",
+   "status": "Scheduled",
+   "date": "2027-01-01",
    "score": {
-    "PHI": "13",
-    "HOU": "17"
+    "CIN": "0",
+    "BAL": "0"
    }
   },
   {
-   "name": "GB @ CHI",
-   "status": "Final",
-   "date": "2026-12-25",
+   "name": "WSH @ JAX",
+   "status": "Scheduled",
+   "date": "2027-01-02",
    "score": {
-    "CHI": "21",
-    "GB": "19"
+    "JAX": "0",
+    "WSH": "0"
    }
   },
   {
-   "name": "BUF @ DEN",
-   "status": "Final",
-   "date": "2026-12-25",
+   "name": "KC @ LAC",
+   "status": "Scheduled",
+   "date": "2027-01-03",
    "score": {
-    "DEN": "20",
-    "BUF": "24"
+    "LAC": "0",
+    "KC": "0"
    }
   },
   {
-   "name": "LAR @ SEA",
-   "status": "Final",
-   "date": "2026-12-26",
+   "name": "NO @ ATL",
+   "status": "Scheduled",
+   "date": "2027-01-03",
    "score": {
-    "SEA": "20",
-    "LAR": "13"
+    "ATL": "0",
+    "NO": "0"
    }
   },
   {
-   "name": "CIN @ IND",
-   "status": "Final",
-   "date": "2026-12-26",
+   "name": "IND @ CLE",
+   "status": "Scheduled",
+   "date": "2027-01-03",
    "score": {
-    "IND": "23",
-    "CIN": "41"
+    "CLE": "0",
+    "IND": "0"
    }
   },
   {
-   "name": "WSH @ MIN",
-   "status": "Final",
-   "date": "2026-12-27",
+   "name": "NYG @ DAL",
+   "status": "Scheduled",
+   "date": "2027-01-03",
    "score": {
-    "MIN": "10",
-    "WSH": "17"
+    "DAL": "0",
+    "NYG": "0"
    }
   },
   {
-   "name": "TB @ ATL",
-   "status": "Final",
-   "date": "2026-12-27",
+   "name": "PIT @ TEN",
+   "status": "Scheduled",
+   "date": "2027-01-03",
    "score": {
-    "ATL": "9",
-    "TB": "26"
+    "TEN": "0",
+    "PIT": "0"
    }
   },
   {
-   "name": "LAC @ MIA",
-   "status": "Final",
-   "date": "2026-12-27",
+   "name": "BUF @ MIA",
+   "status": "Scheduled",
+   "date": "2027-01-03",
    "score": {
-    "MIA": "20",
-    "LAC": "22"
+    "MIA": "0",
+    "BUF": "0"
    }
   },
   {
-   "name": "ARI @ NO",
-   "status": "Final",
-   "date": "2026-12-27",
+   "name": "MIN @ NYJ",
+   "status": "Scheduled",
+   "date": "2027-01-03",
    "score": {
-    "NO": "41",
-    "ARI": "16"
+    "NYJ": "0",
+    "MIN": "0"
    }
   },
   {
-   "name": "NE @ NYJ",
-   "status": "Final",
-   "date": "2026-12-27",
+   "name": "LAR @ TB",
+   "status": "Scheduled",
+   "date": "2027-01-03",
    "score": {
-    "NYJ": "34",
-    "NE": "0"
+    "TB": "0",
+    "LAR": "0"
    }
   },
   {
-   "name": "CAR @ PIT",
-   "status": "Final",
-   "date": "2026-12-27",
+   "name": "SEA @ CAR",
+   "status": "Scheduled",
+   "date": "2027-01-03",
    "score": {
-    "PIT": "6",
-    "CAR": "16"
+    "CAR": "0",
+    "SEA": "0"
    }
   },
   {
-   "name": "CLE @ BAL",
-   "status": "Final",
-   "date": "2026-12-27",
+   "name": "LV @ ARI",
+   "status": "Scheduled",
+   "date": "2027-01-03",
    "score": {
-    "BAL": "23",
-    "CLE": "20"
+    "ARI": "0",
+    "LV": "0"
    }
   },
   {
-   "name": "TEN @ LV",
-   "status": "Final",
-   "date": "2026-12-27",
+   "name": "DET @ CHI",
+   "status": "Scheduled",
+   "date": "2027-01-03",
    "score": {
-    "LV": "16",
-    "TEN": "10"
+    "CHI": "0",
+    "DET": "0"
    }
   },
   {
-   "name": "SF @ KC",
-   "status": "Final",
-   "date": "2026-12-27",
+   "name": "PHI @ SF",
+   "status": "Scheduled",
+   "date": "2027-01-03",
    "score": {
-    "KC": "20",
-    "SF": "9"
+    "SF": "0",
+    "PHI": "0"
    }
   },
   {
-   "name": "JAX @ DAL",
-   "status": "Final",
-   "date": "2026-12-28",
+   "name": "DEN @ NE",
+   "status": "Scheduled",
+   "date": "2027-01-04",
    "score": {
-    "DAL": "24",
-    "JAX": "30"
+    "NE": "0",
+    "DEN": "0"
    }
   },
   {
-   "name": "NYG @ DET",
-   "status": "Final",
-   "date": "2026-12-29",
+   "name": "HOU @ GB",
+   "status": "Scheduled",
+   "date": "2027-01-05",
    "score": {
-    "DET": "17",
-    "NYG": "10"
+    "GB": "0",
+    "HOU": "0"
    }
   }
  ]
