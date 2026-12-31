@@ -1,105 +1,105 @@
 {
- "fetched_at": "2026-12-30T18:17:00+00:00",
+ "fetched_at": "2026-12-31T18:24:53+00:00",
  "adds": [
   {
    "name": "Savion Williams",
-   "count": 513646
+   "count": 239596
   },
   {
    "name": "Cleveland Browns",
-   "count": 463428
-  },
-  {
-   "name": "Spencer Rattler",
-   "count": 426552
-  },
-  {
-   "name": "Justice Hill",
-   "count": 418446
-  },
-  {
-   "name": "Audric Estime",
-   "count": 361953
+   "count": 214564
   },
   {
    "name": "Konata Mumpfield",
-   "count": 325917
+   "count": 189252
+  },
+  {
+   "name": "Justice Hill",
+   "count": 179424
+  },
+  {
+   "name": "Spencer Rattler",
+   "count": 179000
   },
   {
    "name": "Las Vegas Raiders",
-   "count": 282474
-  },
-  {
-   "name": "Sione Vaki",
-   "count": 220255
-  },
-  {
-   "name": "Cade Klubnik",
-   "count": 208701
+   "count": 139176
   },
   {
    "name": "Fernando Mendoza",
-   "count": 165568
-  },
-  {
-   "name": "Drew Allar",
-   "count": 157419
-  },
-  {
-   "name": "Ryan Flournoy",
-   "count": 136648
-  },
-  {
-   "name": "Tyrone Tracy Jr.",
-   "count": 127530
-  },
-  {
-   "name": "Buffalo Bills",
-   "count": 108857
-  },
-  {
-   "name": "San Francisco 49ers",
-   "count": 105555
+   "count": 89848
   },
   {
    "name": "Justin Tucker",
-   "count": 105450
+   "count": 80220
   },
   {
-   "name": "Jameis Winston",
-   "count": 94016
+   "name": "Ryan Flournoy",
+   "count": 76936
   },
   {
-   "name": "Antonio Williams",
-   "count": 79525
+   "name": "Audric Estime",
+   "count": 71565
   },
   {
-   "name": "Shedeur Sanders",
-   "count": 76000
+   "name": "Drew Allar",
+   "count": 64539
   },
   {
-   "name": "Khalil Shakir",
-   "count": 74385
+   "name": "Demarcus Robinson",
+   "count": 51246
+  },
+  {
+   "name": "San Francisco 49ers",
+   "count": 50937
+  },
+  {
+   "name": "Sione Vaki",
+   "count": 45598
   },
   {
    "name": "Jason Myers",
-   "count": 66800
+   "count": 44050
+  },
+  {
+   "name": "Khalil Shakir",
+   "count": 43704
+  },
+  {
+   "name": "Shedeur Sanders",
+   "count": 38928
+  },
+  {
+   "name": "Cade Klubnik",
+   "count": 38772
+  },
+  {
+   "name": "Buffalo Bills",
+   "count": 38236
+  },
+  {
+   "name": "Brenton Strange",
+   "count": 37206
+  },
+  {
+   "name": "Matt Gay",
+   "count": 36510
+  },
+  {
+   "name": "Pat Bryant",
+   "count": 35904
+  },
+  {
+   "name": "Jameis Winston",
+   "count": 33157
+  },
+  {
+   "name": "Jeremiyah Love",
+   "count": 32675
   },
   {
    "name": "Jacksonville Jaguars",
-   "count": 64476
-  },
-  {
-   "name": "Jordyn Tyson",
-   "count": 58536
-  },
-  {
-   "name": "Tyler Bass",
-   "count": 58275
-  },
-  {
-   "name": "Caleb Douglas",
-   "count": 54624
+   "count": 32496
   }
  ]
 }
