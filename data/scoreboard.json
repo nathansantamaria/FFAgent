@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-31T18:24:53+00:00",
+ "fetched_at": "2027-01-01T18:44:14+00:00",
  "week": 17,
  "games": [
   {
    "name": "BAL @ CIN",
-   "status": "Scheduled",
+   "status": "Final",
    "date": "2027-01-01",
    "score": {
-    "CIN": "0",
-    "BAL": "0"
+    "CIN": "37",
+    "BAL": "30"
    }
   },
   {
